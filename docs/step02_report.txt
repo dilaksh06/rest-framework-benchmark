@@ -1,0 +1,57 @@
+===== image
+postgres@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
+===== version
+PostgreSQL 18.7 (Debian 18.7-1.pgdg13+5) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+===== table
+                                      Table "public.users"
+    Column     |           Type           | Collation | Nullable |           Default            
+---------------+--------------------------+-----------+----------+------------------------------
+ id            | integer                  |           | not null | generated always as identity
+ name          | character varying(100)   |           | not null | 
+ email         | character varying(255)   |           | not null | 
+ age           | integer                  |           | not null | 
+ password_hash | text                     |           | not null | 
+ created_at    | timestamp with time zone |           | not null | now()
+Indexes:
+    "users_pkey" PRIMARY KEY, btree (id)
+    "users_email_key" UNIQUE CONSTRAINT, btree (email)
+Check constraints:
+    "users_age_check" CHECK (age >= 0 AND age <= 150)
+
+===== data
+ count | min |  max  | count | min | max | count |          min           |          max           
+-------+-----+-------+-------+-----+-----+-------+------------------------+------------------------
+ 10000 |   1 | 10000 | 10000 |  18 |  80 |     1 | 2026-01-01 00:00:00+00 | 2026-01-01 00:00:00+00
+(1 row)
+
+===== user 1
+ id |  name  |       email       | age |      created_at      
+----+--------+-------------------+-----+----------------------
+  1 | User 1 | user1@example.com |  19 | 2026-01-01T00:00:00Z
+(1 row)
+
+===== login plan
+                                  QUERY PLAN                                  
+------------------------------------------------------------------------------
+ Index Scan using users_email_key on users  (cost=0.29..8.30 rows=1 width=65)
+   Index Cond: ((email)::text = 'user1@example.com'::text)
+(2 rows)
+
+===== settings
+100
+128MB
+===== fingerprint (now)
+3951761e2a5d7fdc90da9be16df77f7e
+===== fresh-start test (2.4)
+reset 1: 3951761e2a5d7fdc90da9be16df77f7e  startup 6.59 s
+reset 2: 3951761e2a5d7fdc90da9be16df77f7e  startup 6.60 s
+===== limits
+cpuset=2,6 mem=1073741824 memswap=1073741824
+2,6
+1073741824
+0
+===== stats
+CONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O     PIDS
+0239df783f88   benchmark-db   0.07%     31.88MiB / 1GiB     3.11%     15.6kB / 126B   0B / 76.4MB   9
+===== date
+Mon, 07 Dec 2026 15:11:08 +0530
