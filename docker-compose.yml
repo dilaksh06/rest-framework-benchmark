@@ -48,3 +48,24 @@ services:
       timeout: 5s
       retries: 3
     profiles: [express]
+
+  nestjs:
+    build: ./apis/nestjs-api
+    image: bench-nestjs:1.0
+    container_name: benchmark-api
+    init: true
+    env_file: .env
+    cpuset: "0,4"
+    mem_limit: 1g
+    memswap_limit: 1g
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      start_period: 60s
+      start_interval: 1s
+      interval: 3600s
+      timeout: 5s
+      retries: 3
+    profiles: [nestjs]
