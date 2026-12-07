@@ -1,0 +1,12 @@
+OS:        Ubuntu 26.04.1 LTS
+Kernel:    7.0.0-48-generic
+Docker:    Docker version 29.10.1, build c48360f
+Compose:   Docker Compose version v5.8.1
+Buildx:    github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+Git:       git version 2.53.0
+Node:      v26.13.1
+npm:       11.20.0
+Nest CLI:  12.0.15
+k6:        k6 v2.4.0 (commit/dd9395906d, go1.26.11, linux/amd64)
+Python:    Python 3.14.4
+Analysis:  matplotlib==3.11.2 numpy==2.5.5 pandas==3.1.1 scipy==1.18.1 

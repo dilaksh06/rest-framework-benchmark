@@ -1,0 +1,67 @@
+===== 1.4 frozen updates (expect disabled x3)
+disabled
+disabled
+disabled
+hold: forever
+===== 1.5 docker
+Hello from Docker!
+ Docker Root Dir: /data/docker
+===== 1.6 node
+v26.13.1
+11.20.0
+12.0.15
+===== 1.7 k6
+k6 v2.4.0 (commit/dd9395906d, go1.26.11, linux/amd64)
+===== 1.8 python
+Python 3.14.4
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+===== 1.9 git
+Initialized empty Git repository in /data/rest-framework-benchmark/.git/
+Dilakshan Kamalathasan
+<your email>
+===== 1.10 bench mode ON
+driver: intel_cpufreq  governor: performance  turbo: off  max_freq: 3600000 kHz
+BENCH MODE ON
+===== CHECK 2: one busy CPU (expect CPU 0 ~3590-3600 MHz)
+[1] 10890
+cpu MHz		: 3591.767
+cpu MHz		: 3600.000
+cpu MHz		: 3600.000
+cpu MHz		: 3591.777
+cpu MHz		: 3600.000
+cpu MHz		: 3600.000
+cpu MHz		: 3591.955
+cpu MHz		: 3600.000
+[1]+  Exit 124                   taskset -c 0 timeout 10 sh -c 'while :; do :; done'
+===== CHECK 3: all 8 CPUs busy for 60 s (expect Package < 85 C, all ~3600 MHz)
+[1] 10912
+[2] 10913
+[3] 10914
+[4] 10915
+[5] 10916
+[6] 10917
+[7] 10918
+[8] 10919
+Package id 0:  +66.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 0:        +65.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 1:        +65.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 2:        +67.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 3:        +62.0°C  (high = +80.0°C, crit = +100.0°C)
+cpu MHz		: 3591.770
+cpu MHz		: 3591.747
+cpu MHz		: 3591.781
+cpu MHz		: 3591.795
+cpu MHz		: 3591.771
+cpu MHz		: 3591.743
+cpu MHz		: 3591.777
+cpu MHz		: 3591.773
+[1]   Exit 124                   taskset -c $c timeout 60 sh -c 'while :; do :; done'
+[5]   Exit 124                   taskset -c $c timeout 60 sh -c 'while :; do :; done'
+===== bench mode OFF again
+driver: intel_cpufreq  governor: schedutil  turbo: on  max_freq: 4000000 kHz
+driver: intel_cpufreq  governor: schedutil  turbo: on  max_freq: 4000000 kHz
+===== idle temps after test
+Package id 0:  +43.0°C  (high = +80.0°C, crit = +100.0°C)

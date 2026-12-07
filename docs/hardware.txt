@@ -1,0 +1,40 @@
+== product
+HP ProDesk 400 G2 MT (TPM DP)
+== bios
+L02 v02.45
+07/16/2015
+== cpu
+Model name:                              Intel(R) Core(TM) i7-4790 CPU @ 3.60GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+CPU(s) scaling MHz:                      93%
+CPU max MHz:                             4000.0000
+CPU min MHz:                             800.0000
+L3 cache:                                8 MiB (1 instance)
+== topology
+CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
+  0    0      0    0 0:0:0:0          yes 4000.0000 800.0000 3888.7500
+  1    0      0    1 1:1:1:0          yes 4000.0000 800.0000 3699.4519
+  2    0      0    2 2:2:2:0          yes 4000.0000 800.0000 3752.4221
+  3    0      0    3 3:3:3:0          yes 4000.0000 800.0000 3639.9971
+  4    0      0    0 0:0:0:0          yes 4000.0000 800.0000 3597.4231
+  5    0      0    1 1:1:1:0          yes 4000.0000 800.0000 3646.6179
+  6    0      0    2 2:2:2:0          yes 4000.0000 800.0000 3651.1599
+  7    0      0    3 3:3:3:0          yes 4000.0000 800.0000 3625.2729
+== cpufreq
+intel_cpufreq
+== microcode
+microcode	: 0x28
+== memory
+               total        used        free      shared  buff/cache   available
+Mem:           7.2Gi       2.1Gi       1.8Gi       245Mi       3.8Gi       5.1Gi
+Swap:          4.0Gi          0B       4.0Gi
+== disks
+NAME   SIZE ROTA MODEL
+sda  931.5G    1 WDC WD10EZEX-60WN4A0
+sdb  476.9G    0 Lexar SSD NS100 512GB
+== mounts
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2       915G   18G  851G   3% /
+/dev/sdb1       469G  324M  445G   1% /data
