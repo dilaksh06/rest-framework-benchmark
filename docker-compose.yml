@@ -1,9 +1,9 @@
-# Step 02: database only. The three APIs are added in Steps 03-05.
+# Database + the three systems under test (one at a time, selected by profile).
 # Core plan (i7-4790):  core 0 = CPUs 0,4 -> API   core 2 = CPUs 2,6 -> PostgreSQL
 #                       cores 1,3 = CPUs 1,3,5,7 -> k6 + OS
 services:
   db:
-    image: postgres:18.7            # pinned by digest after the first pull (docs/images.txt)
+    image: postgres:18.7@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328   # pinned (docs/images.txt)
     container_name: benchmark-db
     environment:
       POSTGRES_USER: bench
@@ -16,10 +16,35 @@ services:
     memswap_limit: 1g                          # = mem_limit -> no swap
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U bench -d bench"]   # TCP: not ready until init + seed are done
-      interval: 2s
+      start_period: 60s     # checked every second while starting ...
+      start_interval: 1s
+      interval: 3600s       # ... then not again during a measurement run
       timeout: 5s
-      retries: 30
-      start_period: 5s
+      retries: 3
 # No published port: the APIs reach the database as db:5432 on the Compose
 # network, and checks use "docker exec ... psql". The data directory is an
 # anonymous volume that "docker compose down -v" deletes -> fresh DB every run.
+
+  # ---- systems under test: only ONE runs at a time (profiles) ---------
+  # Started with:  docker compose --profile express up -d --wait
+  # No published port: k6 and the contract check use the container's own IP.
+  express:
+    build: ./apis/express-api
+    image: bench-express:1.0
+    container_name: benchmark-api
+    init: true              # tiny init as PID 1: passes SIGTERM on, so "down" takes <1 s
+    env_file: .env
+    cpuset: "0,4"
+    mem_limit: 1g
+    memswap_limit: 1g
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      start_period: 60s     # checked every second while starting ...
+      start_interval: 1s
+      interval: 3600s       # ... then not again during a measurement run
+      timeout: 5s
+      retries: 3
+    profiles: [express]
