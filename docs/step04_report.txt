@@ -2,7 +2,7 @@
 postgres@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
 node:26.13.1-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5
 bench-express:1.0 sha256:da9787e142982e389a66043e5db572b9b1f7e48c16fa4e8b998c2df439cb9ccb
-bench-nestjs:1.0 sha256:4490f1e2a1798ba1ae131a22a19d1430945ba6f1e74091d5ab4bca5ca1ef057a
+bench-nestjs:1.0 sha256:7e866c92d463c6b6bf399420a1b9500647a5a92095b7048a25d9aeca52d3c665
 ===== node
 v26.13.1
 ===== packages
@@ -27,26 +27,26 @@ nestjs-api@1.0.0 /app
 cpuset=0,4 mem=1073741824 memswap=1073741824 init=true
 ===== procs
 PID                 PSR                 RSS                 COMMAND
-23390               0                   772                 /sbin/docker-init -- docker-entrypoint.sh node dist/main.js
-23416               4                   107704              node dist/main.js
-23425               0                   110472              /usr/local/bin/node /app/dist/main.js
-23426               0                   110480              /usr/local/bin/node /app/dist/main.js
+24391               4                   772                 /sbin/docker-init -- docker-entrypoint.sh node dist/main.js
+24418               4                   46620               node dist/main.js
+24427               0                   115216              /usr/local/bin/node /app/dist/main.js
+24428               0                   114036              /usr/local/bin/node /app/dist/main.js
 ===== idle mem
-CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O     PIDS
-654f3cf4436d   benchmark-api   0.01%     156.1MiB / 1GiB     15.24%    6.11kB / 126B   0B / 0B       22
-728bcff2ed6a   benchmark-db    0.06%     27.31MiB / 1GiB     2.67%     10.4kB / 126B   0B / 76.3MB   9
+CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O     PIDS
+13236690f2e4   benchmark-api   0.01%     123.2MiB / 1GiB     12.03%    53.5kB / 44.8kB   0B / 0B       30
+d179d83993a9   benchmark-db    0.07%     33.46MiB / 1GiB     3.27%     21.6kB / 19kB     0B / 76.4MB   11
 ===== headers
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 Content-Length: 97
-Date: Mon, 07 Dec 2026 10:13:58 GMT
+Date: Mon, 07 Dec 2026 10:15:49 GMT
 Connection: keep-alive
 Keep-Alive: timeout=5
 
 {"id":1,"name":"User 1","email":"user1@example.com","age":19,"created_at":"2026-01-01T00:00:00Z"}===== logs
-worker 17 listening on 8080
 worker 16 listening on 8080
+worker 15 listening on 8080
 ===== diff
 IDENTICAL
 ===== date
-Mon, 07 Dec 2026 15:43:58 +0530
+Mon, 07 Dec 2026 15:45:49 +0530
