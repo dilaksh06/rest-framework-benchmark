@@ -1,0 +1,66 @@
+===== images
+postgres@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
+node:26.13.1-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5
+bench-express:1.0 sha256:da9787e142982e389a66043e5db572b9b1f7e48c16fa4e8b998c2df439cb9ccb
+bench-nestjs:1.0 sha256:7e866c92d463c6b6bf399420a1b9500647a5a92095b7048a25d9aeca52d3c665
+python:3.14.10-slim (pulled as 3.14-slim)@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
+bench-fastapi:1.0 sha256:fd3c778708c6be30ed5e3a8db4cf18e9f49b67bff44377d95dac21d1a11326be
+===== python
+Python 3.14.10
+===== gil
+True
+===== packages
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+asyncpg==0.32.0
+bcrypt==5.1.0
+click==8.5.1
+dnspython==2.9.2
+email-validator==2.4.0
+fastapi==0.165.2
+h11==0.16.0
+httptools==0.9.0
+idna==3.21
+opentelemetry-api==1.46.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+PyJWT==2.15.1
+starlette==1.10.0
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+uvicorn==0.55.0
+uvloop==0.23.0
+===== limits
+cpuset=0,4 mem=1073741824 memswap=1073741824 init=true
+===== procs
+PID                 PSR                 RSS                 COMMAND
+27711               0                   772                 /sbin/docker-init -- uvicorn app.main:app --host 0.0.0.0 --port 8080 --workers 2 --loop uvloop --http httptools --no-access-log --no-server-header
+27736               4                   28904               /usr/local/bin/python3.14 /usr/local/bin/uvicorn app.main:app --host 0.0.0.0 --port 8080 --workers 2 --loop uvloop --http httptools --no-access-log --no-server-header
+27737               0                   13956               /usr/local/bin/python3.14 -c from multiprocessing.resource_tracker import main;main(6)
+27738               0                   59508               /usr/local/bin/python3.14 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=7, pipe_handle=9) --multiprocessing-fork
+27739               0                   59492               /usr/local/bin/python3.14 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=7, pipe_handle=13) --multiprocessing-fork
+===== idle mem
+CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O     PIDS
+c8db24c8dfe2   benchmark-api   0.70%     108.6MiB / 1GiB     10.61%    8.95kB / 126B   0B / 0B       7
+6cfed26a544c   benchmark-db    0.07%     27.21MiB / 1GiB     2.66%     14.7kB / 126B   0B / 76.3MB   9
+===== headers
+HTTP/1.1 200 OK
+date: Mon, 07 Dec 2026 10:28:34 GMT
+content-length: 97
+content-type: application/json
+
+{"id":1,"name":"User 1","email":"user1@example.com","age":19,"created_at":"2026-01-01T00:00:00Z"}===== logs
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+INFO:     Started parent process [7]
+INFO:     Started server process [10]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [9]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+===== diff
+IDENTICAL-express
+IDENTICAL-nestjs
+===== date
+Mon, 07 Dec 2026 15:58:35 +0530
