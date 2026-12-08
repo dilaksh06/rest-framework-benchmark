@@ -23,12 +23,26 @@ preflight
 T0=$(date -Is); TEMP0=$(temp)
 stack_up "$FW"
 
+# identity of the two containers: must be unchanged at the end of the run
+ids() { docker inspect -f '{{.Id}} {{.State.StartedAt}} {{.State.Running}} {{.RestartCount}}' benchmark-api benchmark-db 2>/dev/null | tr '\n' ' '; }
+IDS0=$(ids)
+
+
 # idle memory (API and DB), 5 samples
 taskset -c "$K6_CPUS" python3 scripts/sampler.py "$API_CG" "$DB_CG" "$OUT/idle.res.csv" &
 sp=$!; sleep 5.5; kill -TERM "$sp"; wait "$sp" 2>/dev/null
 
 k6_run "$EP" "$RATE" "$WARM_S" w "$OUT/warmup"  || { stack_down "$FW"; die "warm-up k6 failed"; }
 k6_run "$EP" "$RATE" "$MEAS_S" m "$OUT/measure" || { stack_down "$FW"; die "measure k6 failed"; }
+
+# VALIDITY: same containers still running, and (almost) every 1 s sample present.
+# Otherwise the run is not marked done and is repeated on the next campaign start.
+IDS1=$(ids)
+[ "$IDS0" = "$IDS1" ] || { stack_down "$FW"; die "INVALID: containers changed during the run ($IDS0 -> $IDS1)"; }
+for ph in warmup:$WARM_S measure:$MEAS_S; do
+  n=$(( $(wc -l < "$OUT/${ph%%:*}.res.csv") - 1 ))
+  [ "$n" -ge $(( ${ph##*:} - 3 )) ] || { stack_down "$FW"; die "INVALID: only $n resource samples in ${ph%%:*}"; }
+done
 
 stack_down "$FW"
 T1=$(date -Is); TEMP1=$(temp)
