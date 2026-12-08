@@ -1,0 +1,27 @@
+fw       endpoint      cap_1s cap_250ms  flags at first fail    notes
+express  create_user     4000      4000  API,VU-MAX             
+express  health         14000     14000  LOADGEN?               
+express  list_users      2000      2000  DB,VU-MAX              
+express  login             25        25  API,VU-MAX             
+express  me              6000      6000  API,VU-MAX             
+express  user_by_id     10000     10000  API,VU-MAX             
+nestjs   create_user     4800      4800  API,VU-MAX             
+nestjs   health         14000     14000  LOADGEN?               
+nestjs   list_users      2000      2000  DB,VU-MAX              
+nestjs   login             25        25  API,VU-MAX             
+nestjs   me              5000      5000  API,VU-MAX             
+nestjs   user_by_id      8000      8000  API,VU-MAX             
+fastapi  create_user     2000      2000  API,VU-MAX             
+fastapi  health          7000      7000  API,VU-MAX             
+fastapi  list_users      1600      1600  API,VU-MAX             
+fastapi  login             25        25  API,VU-MAX             
+fastapi  me              2000      2000  API,VU-MAX             
+fastapi  user_by_id      2500      2500  API,VU-MAX             
+
+# Equal-load levels = 25/50/75/100 % of the SLOWEST framework's 250 ms capacity
+health       slowest_cap=  7000  levels=[1750, 3500, 5250, 7000]
+user_by_id   slowest_cap=  2500  levels=[625, 1250, 1875, 2500]
+me           slowest_cap=  2000  levels=[500, 1000, 1500, 2000]
+create_user  slowest_cap=  2000  levels=[500, 1000, 1500, 2000]
+list_users   slowest_cap=  1600  levels=[400, 800, 1200, 1600]
+login        slowest_cap=    25  levels=[6, 12, 19, 25]

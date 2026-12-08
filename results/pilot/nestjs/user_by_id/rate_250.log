@@ -1,0 +1,1 @@
+user_by_id rate=250 reqs=15002 p99=0.87ms dropped=0 vus_max=50/250

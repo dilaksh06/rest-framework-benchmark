@@ -1,0 +1,1 @@
+health rate=500 reqs=15002 p99=0.41ms dropped=0 vus_max=50/500
