@@ -26,11 +26,12 @@ if (!BASE_URL) throw new Error('BASE_URL missing');
 if (!ENDPOINTS.includes(ENDPOINT)) throw new Error(`invalid ENDPOINT ${ENDPOINT}`);
 if (!Number.isInteger(RATE) || RATE <= 0) throw new Error(`invalid RATE ${__ENV.RATE}`);
 
-// Virtual users: enough pre-allocated that k6 rarely has to create VUs during the
-// test (creating them costs CPU and causes dropped iterations), capped so that
-// k6 fits in memory. Reaching MAX_VUS is reported (vus_max) and flagged.
+// Virtual users: ALL are created before the test starts (under 1 s even for
+// 1500), so k6 never has to create VUs during the test - creating them mid-test
+// dropped requests in the pilot even when VUs were to spare. The cap keeps k6
+// in memory. Using all VUs and still dropping requests is flagged (VU-MAX).
 const MAX_VUS = Math.min(1500, Math.max(50, RATE));
-const PRE_VUS = Math.min(MAX_VUS, Math.max(50, Math.ceil(RATE * 0.05)));
+const PRE_VUS = MAX_VUS;
 
 // Only 200 and 201 are successful; everything else counts in http_req_failed.
 http.setResponseCallback(http.expectedStatuses(200, 201));
