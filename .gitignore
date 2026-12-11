@@ -6,3 +6,6 @@ __pycache__/
 results/archive/
 .env
 profiling/out/
+Claude outputs/
+results/.profile.lock
+results/main/.campaign.lock

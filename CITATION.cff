@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it as below."
+title: "Framework Overhead in Practice: A Comparative Performance Study of Express.js, NestJS and FastAPI REST APIs - replication package"
+type: software
+authors:
+  - family-names: Kamalathasan
+    given-names: Dilakshan
+    email: kamalathasandilakshan@gmail.com
+    affiliation: "Department of Information and Communication Technology, University of Vavuniya, Sri Lanka"
+doi: 10.5281/zenodo.25079558
+repository-code: "https://github.com/dilaksh06/rest-framework-benchmark"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - REST API
+  - web frameworks
+  - performance evaluation
+  - Express.js
+  - NestJS
+  - FastAPI
+  - benchmarking
