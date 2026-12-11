@@ -1,0 +1,16 @@
+framework,endpoint,Web framework,HTTP server and I/O,Validation and serialisation,Database driver,JWT,Application code,"Runtime (V8, GC, Python stdlib)"
+express,create_user,16.29,16.78,29.2,7.15,0.0,0.3,30.28
+express,health,23.77,35.54,0.0,0.0,0.0,0.27,40.42
+express,list_users,13.84,26.32,0.0,20.43,0.0,0.73,38.68
+express,me,10.01,26.63,0.02,9.35,6.38,0.73,46.87
+express,user_by_id,17.83,24.85,0.0,13.98,0.0,1.09,42.25
+fastapi,create_user,41.16,20.72,12.19,20.47,0.0,1.35,4.11
+fastapi,health,44.66,50.7,0.1,0.0,0.0,0.08,4.45
+fastapi,list_users,37.52,19.61,15.39,17.73,0.0,7.82,1.93
+fastapi,me,45.09,20.17,3.31,18.15,8.76,1.66,2.87
+fastapi,user_by_id,47.8,23.03,1.41,24.23,0.0,1.38,2.15
+nestjs,create_user,21.92,19.24,12.59,9.49,0.0,0.29,36.47
+nestjs,health,29.56,34.66,0.0,0.0,0.0,0.0,35.78
+nestjs,list_users,17.44,24.46,0.0,19.34,0.0,0.6,38.15
+nestjs,me,13.12,23.9,0.0,8.41,8.49,0.41,45.67
+nestjs,user_by_id,22.83,20.74,0.0,12.4,0.0,0.76,43.27
