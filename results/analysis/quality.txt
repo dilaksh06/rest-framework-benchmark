@@ -1,0 +1,78 @@
+runs: 810  (equal 720, capacity 90); git versions ['e4ffa65', 'f903592']
+resource samples per run: min 181, median 181
+
+EQUAL-LOAD runs (every configuration must be a valid measurement)
+  error rate > 0      : 0 runs, max 0.000 %
+  dropped > 0         : 40 runs, max 9062 (1.521 % of planned)
+  VU-MAX              : 40 runs
+  fail 250 ms (p99)   : 39 runs
+  k6 CPU              : max 150 % of 400 %, median 29 %
+  runs not meeting the 250 ms objective:
+    0014 fastapi  health       100%  rate   7000 thr   6949.7 p99    390.2 ms err 0.00% drop 9062
+    0077 fastapi  health       100%  rate   7000 thr   6996.5 p99    342.7 ms err 0.00% drop 631
+    0179 fastapi  health       100%  rate   7000 thr   6996.5 p99    337.9 ms err 0.00% drop 636
+    0241 fastapi  health       100%  rate   7000 thr   6964.7 p99    381.1 ms err 0.00% drop 6358
+    0299 fastapi  health       100%  rate   7000 thr   6989.0 p99    352.3 ms err 0.00% drop 1979
+    0397 fastapi  health       100%  rate   7000 thr   6990.1 p99    368.6 ms err 0.00% drop 1777
+    0450 fastapi  health       100%  rate   7000 thr   6993.6 p99    364.2 ms err 0.00% drop 1152
+    0576 fastapi  health       100%  rate   7000 thr   6954.9 p99    389.4 ms err 0.00% drop 8122
+    0642 fastapi  health       100%  rate   7000 thr   6987.6 p99    361.5 ms err 0.00% drop 2238
+    0669 fastapi  health       100%  rate   7000 thr   6978.2 p99    360.3 ms err 0.00% drop 4127
+    0059 fastapi  user_by_id   100%  rate   2500 thr   2499.8 p99    549.6 ms err 0.00% drop 44
+    0570 fastapi  user_by_id   100%  rate   2500 thr   2498.2 p99   1478.0 ms err 0.00% drop 320
+    0199 express  create_user  100%  rate   2000 thr   1996.8 p99    399.3 ms err 0.00% drop 584
+    0206 express  create_user  25%   rate    500 thr    500.0 p99    250.0 ms err 0.00% drop 0
+    0095 nestjs   create_user  100%  rate   2000 thr   1969.6 p99   1017.9 ms err 0.00% drop 5475
+    0133 nestjs   create_user  50%   rate   1000 thr    999.1 p99    569.9 ms err 0.00% drop 170
+    0237 nestjs   create_user  75%   rate   1500 thr   1500.0 p99    391.6 ms err 0.00% drop 0
+    0020 fastapi  create_user  100%  rate   2000 thr   1978.1 p99   3777.7 ms err 0.00% drop 3946
+    0119 fastapi  create_user  100%  rate   2000 thr   1990.8 p99   2981.9 ms err 0.00% drop 1656
+    0140 fastapi  create_user  50%   rate   1000 thr   1000.0 p99    518.6 ms err 0.00% drop 0
+    0181 fastapi  create_user  100%  rate   2000 thr   1991.8 p99   2175.6 ms err 0.00% drop 1483
+    0259 fastapi  create_user  100%  rate   2000 thr   1987.6 p99   3600.4 ms err 0.00% drop 2225
+    0296 fastapi  create_user  100%  rate   2000 thr   1999.3 p99   1340.8 ms err 0.00% drop 130
+    0387 fastapi  create_user  100%  rate   2000 thr   2000.0 p99    759.5 ms err 0.00% drop 0
+    0460 fastapi  create_user  100%  rate   2000 thr   1997.4 p99   2055.1 ms err 0.00% drop 475
+    0557 fastapi  create_user  100%  rate   2000 thr   1983.8 p99   3742.5 ms err 0.00% drop 2908
+    0593 fastapi  create_user  100%  rate   2000 thr   1985.7 p99   3435.1 ms err 0.00% drop 2576
+    0708 fastapi  create_user  100%  rate   2000 thr   1985.4 p99   2254.2 ms err 0.00% drop 2634
+    0284 fastapi  login        100%  rate     25 thr     25.0 p99    304.0 ms err 0.00% drop 0
+    0015 fastapi  me           100%  rate   2000 thr   1984.5 p99   4121.8 ms err 0.00% drop 2784
+    0080 fastapi  me           100%  rate   2000 thr   1991.6 p99   3934.9 ms err 0.00% drop 1512
+    0176 fastapi  me           100%  rate   2000 thr   1991.9 p99   3918.5 ms err 0.00% drop 1455
+    0276 fastapi  me           100%  rate   2000 thr   1985.2 p99   4207.4 ms err 0.00% drop 2670
+    0292 fastapi  me           100%  rate   2000 thr   1989.2 p99   4641.0 ms err 0.00% drop 1945
+    0424 fastapi  me           100%  rate   2000 thr   1996.2 p99   2659.5 ms err 0.00% drop 692
+    0477 fastapi  me           100%  rate   2000 thr   1995.9 p99   2806.9 ms err 0.00% drop 744
+    0514 fastapi  me           100%  rate   2000 thr   1989.4 p99   4013.5 ms err 0.00% drop 1910
+    0577 fastapi  me           100%  rate   2000 thr   1990.1 p99   3983.4 ms err 0.00% drop 1789
+    0703 fastapi  me           100%  rate   2000 thr   1998.8 p99   2107.1 ms err 0.00% drop 221
+
+CAPACITY runs
+  express  health       rate  14000  pass250 5/5  thr med  13989.4  p99 med    89.1 ms  k6  238%  api  101%  db    0%  drop max 4715  VU-MAX 5
+  express  user_by_id   rate  10000  pass250 0/5  thr med   8596.1  p99 med   223.5 ms  k6  166%  api  198%  db  123%  drop max 262646  VU-MAX 5
+  express  list_users   rate   2000  pass250 5/5  thr med   2000.0  p99 med     4.6 ms  k6   44%  api   56%  db  157%  drop max 0  VU-MAX 0
+  express  create_user  rate   4000  pass250 0/5  thr med   3983.2  p99 med   413.3 ms  k6   86%  api  142%  db   93%  drop max 3457  VU-MAX 5
+  express  login        rate     25  pass250 5/5  thr med     25.0  p99 med    71.3 ms  k6    1%  api  166%  db    0%  drop max 0  VU-MAX 0
+  express  me           rate   6000  pass250 0/5  thr med   5504.8  p99 med   324.6 ms  k6  119%  api  199%  db   80%  drop max 96442  VU-MAX 5
+  nestjs   health       rate  14000  pass250 5/5  thr med  13991.1  p99 med    89.2 ms  k6  239%  api  122%  db    0%  drop max 2128  VU-MAX 5
+  nestjs   user_by_id   rate   8000  pass250 2/5  thr med   7836.0  p99 med   244.9 ms  k6  145%  api  170%  db  104%  drop max 126474  VU-MAX 5
+  nestjs   list_users   rate   2000  pass250 5/5  thr med   2000.0  p99 med     4.8 ms  k6   44%  api   60%  db  155%  drop max 0  VU-MAX 0
+  nestjs   create_user  rate   4800  pass250 0/5  thr med   4761.0  p99 med   392.1 ms  k6  104%  api  151%  db  113%  drop max 120082  VU-MAX 5
+  nestjs   login        rate     25  pass250 5/5  thr med     25.0  p99 med    71.0 ms  k6    1%  api  166%  db    0%  drop max 0  VU-MAX 0
+  nestjs   me           rate   5000  pass250 0/5  thr med   4861.9  p99 med   355.4 ms  k6  109%  api  199%  db   71%  drop max 28271  VU-MAX 5
+  fastapi  health       rate   7000  pass250 0/5  thr med   6993.4  p99 med   352.3 ms  k6  149%  api  199%  db    0%  drop max 2784  VU-MAX 5
+  fastapi  user_by_id   rate   2500  pass250 2/5  thr med   2500.0  p99 med   572.6 ms  k6   55%  api  189%  db   26%  drop max 103  VU-MAX 1
+  fastapi  list_users   rate   1600  pass250 5/5  thr med   1600.0  p99 med    12.3 ms  k6   37%  api  166%  db  123%  drop max 0  VU-MAX 0
+  fastapi  create_user  rate   2000  pass250 0/5  thr med   1986.3  p99 med  3041.0 ms  k6   52%  api  191%  db   41%  drop max 33096  VU-MAX 5
+  fastapi  login        rate     25  pass250 5/5  thr med     25.0  p99 med    74.1 ms  k6    1%  api  178%  db    0%  drop max 0  VU-MAX 0
+  fastapi  me           rate   2000  pass250 0/5  thr med   1988.7  p99 med  4213.0 ms  k6   50%  api  199%  db   27%  drop max 2368  VU-MAX 5
+
+IDLE MEMORY of the API after start-up (MiB): median, min, max per framework
+  express    71.3   70.0   72.4   outliers (>+25%/<-20%): []
+  nestjs    117.6  115.6  119.3   outliers (>+25%/<-20%): []
+  fastapi   108.0  107.7  117.2   outliers (>+25%/<-20%): []
+
+CPU TEMPERATURE (package, deg C)
+  start: median 40, max 48;  end: median 42, max 51
+  drift of p99 over blocks: Spearman rho per configuration, median -0.16, |rho|>0.7 in 2 of 72 configurations
