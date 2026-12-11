@@ -1,0 +1,15 @@
+# Overlay for Step 09 (profiling) only - never used in measured runs.
+# Loads the V8 sampling profiler into the Node.js processes (started/stopped by
+# signal, see profiling/profiler.js). FastAPI needs nothing: py-spy samples it
+# from the host.  Used via COMPOSE_FILE=docker-compose.yml:docker-compose.profiling.yml
+services:
+  express:
+    environment:
+      NODE_OPTIONS: "--require /prof/profiler.js"
+    volumes:
+      - ./profiling:/prof
+  nestjs:
+    environment:
+      NODE_OPTIONS: "--require /prof/profiler.js"
+    volumes:
+      - ./profiling:/prof

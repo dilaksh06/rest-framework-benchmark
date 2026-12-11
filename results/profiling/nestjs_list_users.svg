@@ -1,0 +1,1092 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="768" font-family="Verdana" font-size="11">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="14" text-anchor="middle" font-size="13">NestJS - GET /users?page= (11501401 samples)</text>
+<g><title>(anonymous) (@nestjs/core/router/router-execution-context.js:70) [NestJS framework] 0.90%</title><rect x="0.06" y="752" width="10.76" height="15" fill="#e45756"/>
+</g>
+<g><title>findPage (dist/users/users.controller.js:29) [Application code] 0.80%</title><rect x="0.06" y="736" width="9.65" height="15" fill="#f58518"/>
+</g>
+<g><title>findPage (dist/users/users.service.js:33) [Application code] 0.75%</title><rect x="0.06" y="720" width="8.98" height="15" fill="#f58518"/>
+</g>
+<g><title>query (pg-pool/index.js:431) [Database driver] 0.55%</title><rect x="0.06" y="704" width="6.65" height="15" fill="#eeca3b"/>
+</g>
+<g><title>connect (pg-pool/index.js:190) [Database driver] 0.35%</title><rect x="0.06" y="688" width="4.21" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_isFull (pg-pool/index.js:119) [Database driver] 0.05%</title><rect x="0.06" y="672" width="0.55" height="15" fill="#eeca3b"/>
+</g>
+<g><title>newClient (pg-pool/index.js:240) [Database driver] 0.06%</title><rect x="0.61" y="672" width="0.75" height="15" fill="#eeca3b"/>
+</g>
+<g><title>connect (pg/lib/client.js:232) [Database driver] 0.06%</title><rect x="0.61" y="656" width="0.75" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_connect (pg/lib/client.js:153) [Database driver] 0.04%</title><rect x="0.61" y="640" width="0.54" height="15" fill="#eeca3b"/>
+</g>
+<g><title>connect (pg/lib/connection.js:40) [Database driver] 0.04%</title><rect x="0.61" y="624" width="0.54" height="15" fill="#eeca3b"/>
+</g>
+<g><title>Socket.connect (node:net:1580) [Node.js HTTP / net / streams] 0.03%</title><rect x="0.61" y="608" width="0.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>lookupAndConnect (node:net:1723) [Node.js HTTP / net / streams] 0.03%</title><rect x="0.61" y="592" width="0.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>defaultTriggerAsyncIdScope (node:internal/async_hooks:465) [Node.js HTTP / net / streams] 0.03%</title><rect x="0.61" y="576" width="0.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (node:net:1825) [Node.js HTTP / net / streams] 0.03%</title><rect x="0.61" y="560" width="0.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>lookupAndConnectMultiple (node:net:1877) [Node.js HTTP / net / streams] 0.03%</title><rect x="0.61" y="544" width="0.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>defaultTriggerAsyncIdScope (node:internal/async_hooks:465) [Node.js HTTP / net / streams] 0.03%</title><rect x="0.61" y="528" width="0.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>emitLookup (node:net:1880) [Node.js HTTP / net / streams] 0.03%</title><rect x="0.61" y="512" width="0.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>lookup (node:dns:143) [Node.js HTTP / net / streams] 0.03%</title><rect x="0.61" y="496" width="0.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>getaddrinfo [V8 / native (program)] 0.03%</title><rect x="0.61" y="480" width="0.33" height="15" fill="#4c78a8"/>
+</g>
+<g><title>nextTick (node:internal/process/task_queues:126) [Node.js HTTP / net / streams] 0.04%</title><rect x="1.36" y="672" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>promisify (pg-pool/index.js:30) [Database driver] 0.10%</title><rect x="4.28" y="688" width="1.22" height="15" fill="#eeca3b"/>
+</g>
+<g><title>(anonymous) (node:net:360) [Node.js HTTP / net / streams] 0.07%</title><rect x="10.83" y="752" width="0.80" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 0.06%</title><rect x="10.83" y="736" width="0.71" height="15" fill="#54a24b"/>
+</g>
+<g><title>socketOnClose (node:_http_server:932) [Node.js HTTP / net / streams] 0.03%</title><rect x="10.94" y="720" width="0.37" height="15" fill="#54a24b"/>
+</g>
+<g><title>(garbage collector) [Garbage collection] 1.86%</title><rect x="11.63" y="752" width="22.37" height="15" fill="#b279a2"/>
+</g>
+<g><title>(program) [V8 / native (program)] 5.36%</title><rect x="34.00" y="752" width="64.36" height="15" fill="#4c78a8"/>
+<text x="36.00" y="764">(program)</text>
+</g>
+<g><title>applyPipes (@nestjs/core/pipes/pipes-consumer.js:16) [NestJS framework] 0.03%</title><rect x="98.70" y="752" width="0.33" height="15" fill="#e45756"/>
+</g>
+<g><title>channel.onread (node:internal/child_process:667) [Node.js HTTP / net / streams] 0.11%</title><rect x="99.25" y="752" width="1.31" height="15" fill="#54a24b"/>
+</g>
+<g><title>parseChannelMessages (node:internal/child_process/serialization:100) [Node.js HTTP / net / streams] 0.10%</title><rect x="99.25" y="736" width="1.16" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 2.36%</title><rect x="100.78" y="752" width="28.26" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (file:///prof/profiler.js:15) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="736" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>post (node:inspector:115) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="720" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>(anonymous) (node:inspector:66) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="704" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>#onMessage (node:inspector:84) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="688" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>(anonymous) (file:///prof/profiler.js:17) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="672" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>post (node:inspector:115) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="656" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>(anonymous) (node:inspector:66) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="640" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>#onMessage (node:inspector:84) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="624" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>(anonymous) (file:///prof/profiler.js:18) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="608" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>post (node:inspector:115) [Profiler itself (inspector session)] 2.36%</title><rect x="100.78" y="592" width="28.26" height="15" fill="#ff9da6"/>
+</g>
+<g><title>onParserExecute (node:_http_server:984) [Node.js HTTP / net / streams] 0.07%</title><rect x="129.49" y="752" width="0.78" height="15" fill="#54a24b"/>
+</g>
+<g><title>_unrefTimer (node:net:800) [Node.js HTTP / net / streams] 0.03%</title><rect x="129.49" y="736" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>onStreamRead (node:internal/stream_base_commons:171) [Node.js HTTP / net / streams] 34.01%</title><rect x="130.27" y="752" width="408.09" height="15" fill="#54a24b"/>
+<text x="132.27" y="764">onStreamRead (node:internal/stream_base_commons:171)</text>
+</g>
+<g><title>FastBuffer (node:internal/buffer:962) [Node.js HTTP / net / streams] 0.10%</title><rect x="130.27" y="736" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable.push (node:internal/streams/readable:411) [Node.js HTTP / net / streams] 33.69%</title><rect x="131.48" y="736" width="404.27" height="15" fill="#54a24b"/>
+<text x="133.48" y="748">Readable.push (node:internal/streams/readable:411)</text>
+</g>
+<g><title>readableAddChunkPushByteMode (node:internal/streams/readable:507) [Node.js HTTP / net / streams] 33.69%</title><rect x="131.48" y="720" width="404.27" height="15" fill="#54a24b"/>
+<text x="133.48" y="732">readableAddChunkPushByteMode (node:internal/streams/readable:5</text>
+</g>
+<g><title>addChunk (node:internal/streams/readable:594) [Node.js HTTP / net / streams] 33.52%</title><rect x="131.48" y="704" width="402.27" height="15" fill="#54a24b"/>
+<text x="133.48" y="716">addChunk (node:internal/streams/readable:594)</text>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 33.38%</title><rect x="131.48" y="688" width="400.52" height="15" fill="#54a24b"/>
+<text x="133.48" y="700">emit (node:events:489)</text>
+</g>
+<g><title>(anonymous) (pg-protocol/dist/index.js:12) [Database driver] 33.35%</title><rect x="131.48" y="672" width="400.19" height="15" fill="#eeca3b"/>
+<text x="133.48" y="684">(anonymous) (pg-protocol/dist/index.js:12)</text>
+</g>
+<g><title>parse (pg-protocol/dist/parser.js:26) [Database driver] 32.22%</title><rect x="131.60" y="656" width="386.62" height="15" fill="#eeca3b"/>
+<text x="133.60" y="668">parse (pg-protocol/dist/parser.js:26)</text>
+</g>
+<g><title>(anonymous) (node:internal/buffer:1022) [Node.js HTTP / net / streams] 0.06%</title><rect x="131.60" y="640" width="0.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>readUInt32BE (node:internal/buffer:312) [Node.js HTTP / net / streams] 0.06%</title><rect x="131.60" y="624" width="0.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (pg/lib/connection.js:138) [Database driver] 13.57%</title><rect x="132.27" y="640" width="162.79" height="15" fill="#eeca3b"/>
+<text x="134.27" y="652">(anonymous) (pg/lib/conne</text>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 13.29%</title><rect x="132.27" y="624" width="159.47" height="15" fill="#54a24b"/>
+<text x="134.27" y="636">emit (node:events:489)</text>
+</g>
+<g><title>_handleCommandComplete (pg/lib/client.js:488) [Database driver] 0.30%</title><rect x="132.41" y="608" width="3.59" height="15" fill="#eeca3b"/>
+</g>
+<g><title>handleCommandComplete (pg/lib/query.js:102) [Database driver] 0.29%</title><rect x="132.41" y="592" width="3.48" height="15" fill="#eeca3b"/>
+</g>
+<g><title>addCommandComplete (pg/lib/result.js:28) [Database driver] 0.29%</title><rect x="132.41" y="576" width="3.48" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_handleDataRow (pg/lib/client.js:455) [Database driver] 7.03%</title><rect x="136.00" y="608" width="84.39" height="15" fill="#eeca3b"/>
+<text x="138.00" y="620">_handleDataR</text>
+</g>
+<g><title>handleDataRow (pg/lib/query.js:82) [Database driver] 6.92%</title><rect x="136.10" y="592" width="83.09" height="15" fill="#eeca3b"/>
+<text x="138.10" y="604">handleDataRo</text>
+</g>
+<g><title>addRow (pg/lib/result.js:78) [Database driver] 0.44%</title><rect x="136.10" y="576" width="5.28" height="15" fill="#eeca3b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 0.13%</title><rect x="141.37" y="576" width="1.56" height="15" fill="#54a24b"/>
+</g>
+<g><title>parseRow (pg/lib/result.js:63) [Database driver] 6.14%</title><rect x="142.94" y="576" width="73.73" height="15" fill="#eeca3b"/>
+<text x="144.94" y="588">parseRow (p</text>
+</g>
+<g><title>noParse (pg-types/index.js:17) [Database driver] 0.30%</title><rect x="142.94" y="560" width="3.55" height="15" fill="#eeca3b"/>
+</g>
+<g><title>parseInteger (pg-types/lib/textParsers.js:109) [Database driver] 2.57%</title><rect x="146.48" y="560" width="30.78" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_handleReadyForQuery (pg/lib/client.js:373) [Database driver] 1.08%</title><rect x="220.60" y="608" width="13.00" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_pulseQueryQueue (pg/lib/client.js:616) [Database driver] 0.05%</title><rect x="220.60" y="592" width="0.56" height="15" fill="#eeca3b"/>
+</g>
+<g><title>handleReadyForQuery (pg/lib/query.js:136) [Database driver] 1.00%</title><rect x="221.16" y="592" width="12.01" height="15" fill="#eeca3b"/>
+</g>
+<g><title>(anonymous) (pg-pool/index.js:467) [Database driver] 1.00%</title><rect x="221.16" y="576" width="12.01" height="15" fill="#eeca3b"/>
+</g>
+<g><title>(anonymous) (pg-pool/index.js:372) [Database driver] 0.55%</title><rect x="221.16" y="560" width="6.59" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_release (pg-pool/index.js:384) [Database driver] 0.50%</title><rect x="221.16" y="544" width="6.05" height="15" fill="#eeca3b"/>
+</g>
+<g><title>addListener (node:events:615) [Node.js HTTP / net / streams] 0.09%</title><rect x="221.27" y="528" width="1.09" height="15" fill="#54a24b"/>
+</g>
+<g><title>_addListener (node:events:545) [Node.js HTTP / net / streams] 0.05%</title><rect x="221.27" y="512" width="0.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>setTimeout (node:timers:123) [Node.js HTTP / net / streams] 0.27%</title><rect x="222.47" y="528" width="3.21" height="15" fill="#54a24b"/>
+</g>
+<g><title>Timeout (node:internal/timers:218) [Node.js HTTP / net / streams] 0.05%</title><rect x="222.47" y="512" width="0.56" height="15" fill="#54a24b"/>
+</g>
+<g><title>insert (node:internal/timers:426) [Node.js HTTP / net / streams] 0.19%</title><rect x="223.03" y="512" width="2.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>append (node:internal/linkedlist:30) [Node.js HTTP / net / streams] 0.06%</title><rect x="223.03" y="496" width="0.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>remove (node:internal/linkedlist:16) [Node.js HTTP / net / streams] 0.03%</title><rect x="223.03" y="480" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>getLibuvNow [V8 / native (program)] 0.07%</title><rect x="223.70" y="496" width="0.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>cb (pg-pool/index.js:36) [Database driver] 0.12%</title><rect x="227.75" y="560" width="1.44" height="15" fill="#eeca3b"/>
+</g>
+<g><title>removeListener (node:events:680) [Node.js HTTP / net / streams] 0.20%</title><rect x="229.19" y="560" width="2.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>_handleRowDescription (pg/lib/client.js:444) [Database driver] 3.33%</title><rect x="233.61" y="608" width="40.02" height="15" fill="#eeca3b"/>
+<text x="235.61" y="620">_handl</text>
+</g>
+<g><title>handleRowDescription (pg/lib/query.js:76) [Database driver] 3.33%</title><rect x="233.61" y="592" width="40.02" height="15" fill="#eeca3b"/>
+<text x="235.61" y="604">handle</text>
+</g>
+<g><title>addFields (pg/lib/result.js:82) [Database driver] 3.20%</title><rect x="233.83" y="576" width="38.40" height="15" fill="#eeca3b"/>
+</g>
+<g><title>TypeOverrides.getTypeParser (pg/lib/type-overrides.js:30) [Database driver] 0.26%</title><rect x="233.83" y="560" width="3.10" height="15" fill="#eeca3b"/>
+</g>
+<g><title>getTypeParser (pg-types/index.js:25) [Database driver] 0.22%</title><rect x="233.94" y="544" width="2.65" height="15" fill="#eeca3b"/>
+</g>
+<g><title>handlePacket (pg-protocol/dist/parser.js:91) [Database driver] 17.73%</title><rect x="295.06" y="640" width="212.72" height="15" fill="#eeca3b"/>
+<text x="297.06" y="652">handlePacket (pg-protocol/dist/p</text>
+</g>
+<g><title>parseCommandCompleteMessage (pg-protocol/dist/parser.js:176) [Database driver] 0.10%</title><rect x="295.28" y="624" width="1.22" height="15" fill="#eeca3b"/>
+</g>
+<g><title>cstring (pg-protocol/dist/buffer-reader.js:40) [Database driver] 0.10%</title><rect x="295.28" y="608" width="1.22" height="15" fill="#eeca3b"/>
+</g>
+<g><title>toString (node:buffer:975) [Node.js HTTP / net / streams] 0.09%</title><rect x="295.28" y="592" width="1.11" height="15" fill="#54a24b"/>
+</g>
+<g><title>utf8Slice [V8 / native (program)] 0.07%</title><rect x="295.28" y="576" width="0.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>parseDataRowMessage (pg-protocol/dist/parser.js:228) [Database driver] 15.07%</title><rect x="296.50" y="624" width="180.79" height="15" fill="#eeca3b"/>
+<text x="298.50" y="636">parseDataRowMessage (pg-pro</text>
+</g>
+<g><title>int16 (pg-protocol/dist/buffer-reader.js:15) [Database driver] 0.10%</title><rect x="296.72" y="608" width="1.21" height="15" fill="#eeca3b"/>
+</g>
+<g><title>(anonymous) (node:internal/buffer:1037) [Node.js HTTP / net / streams] 0.05%</title><rect x="296.72" y="592" width="0.54" height="15" fill="#54a24b"/>
+</g>
+<g><title>readInt16BE (node:internal/buffer:509) [Node.js HTTP / net / streams] 0.05%</title><rect x="296.72" y="576" width="0.54" height="15" fill="#54a24b"/>
+</g>
+<g><title>int32 (pg-protocol/dist/buffer-reader.js:25) [Database driver] 0.47%</title><rect x="297.93" y="608" width="5.67" height="15" fill="#eeca3b"/>
+</g>
+<g><title>(anonymous) (node:internal/buffer:1036) [Node.js HTTP / net / streams] 0.34%</title><rect x="297.93" y="592" width="4.11" height="15" fill="#54a24b"/>
+</g>
+<g><title>readInt32BE (node:internal/buffer:485) [Node.js HTTP / net / streams] 0.34%</title><rect x="297.93" y="576" width="4.11" height="15" fill="#54a24b"/>
+</g>
+<g><title>string (pg-protocol/dist/buffer-reader.js:35) [Database driver] 13.67%</title><rect x="303.60" y="608" width="164.08" height="15" fill="#eeca3b"/>
+<text x="305.60" y="620">string (pg-protocol/dist/</text>
+</g>
+<g><title>toString (node:buffer:975) [Node.js HTTP / net / streams] 13.57%</title><rect x="303.60" y="592" width="162.87" height="15" fill="#54a24b"/>
+<text x="305.60" y="604">toString (node:buffer:975</text>
+</g>
+<g><title>getEncodingOps (node:buffer:860) [Node.js HTTP / net / streams] 0.29%</title><rect x="303.60" y="576" width="3.49" height="15" fill="#54a24b"/>
+</g>
+<g><title>utf8Slice [V8 / native (program)] 8.47%</title><rect x="307.09" y="576" width="101.64" height="15" fill="#4c78a8"/>
+<text x="309.09" y="588">utf8Slice</text>
+</g>
+<g><title>parseParameterStatusMessage (pg-protocol/dist/parser.js:238) [Database driver] 0.34%</title><rect x="477.29" y="624" width="4.06" height="15" fill="#eeca3b"/>
+</g>
+<g><title>parseReadyForQueryMessage (pg-protocol/dist/parser.js:172) [Database driver] 0.08%</title><rect x="481.36" y="624" width="1.00" height="15" fill="#eeca3b"/>
+</g>
+<g><title>string (pg-protocol/dist/buffer-reader.js:35) [Database driver] 0.07%</title><rect x="481.36" y="608" width="0.89" height="15" fill="#eeca3b"/>
+</g>
+<g><title>toString (node:buffer:975) [Node.js HTTP / net / streams] 0.07%</title><rect x="481.36" y="592" width="0.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>utf8Slice [V8 / native (program)] 0.05%</title><rect x="481.36" y="576" width="0.55" height="15" fill="#4c78a8"/>
+</g>
+<g><title>parseRowDescriptionMessage (pg-protocol/dist/parser.js:201) [Database driver] 1.08%</title><rect x="482.35" y="624" width="12.96" height="15" fill="#eeca3b"/>
+</g>
+<g><title>parseField (pg-protocol/dist/parser.js:209) [Database driver] 0.97%</title><rect x="482.35" y="608" width="11.65" height="15" fill="#eeca3b"/>
+</g>
+<g><title>Field (pg-protocol/dist/messages.js:62) [Database driver] 0.03%</title><rect x="482.35" y="592" width="0.33" height="15" fill="#eeca3b"/>
+</g>
+<g><title>cstring (pg-protocol/dist/buffer-reader.js:40) [Database driver] 0.84%</title><rect x="482.68" y="592" width="10.11" height="15" fill="#eeca3b"/>
+</g>
+<g><title>toString (node:buffer:975) [Node.js HTTP / net / streams] 0.75%</title><rect x="482.68" y="576" width="9.01" height="15" fill="#54a24b"/>
+</g>
+<g><title>getEncodingOps (node:buffer:860) [Node.js HTTP / net / streams] 0.03%</title><rect x="482.68" y="560" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>utf8Slice [V8 / native (program)] 0.48%</title><rect x="483.02" y="560" width="5.80" height="15" fill="#4c78a8"/>
+</g>
+<g><title>int16 (pg-protocol/dist/buffer-reader.js:15) [Database driver] 0.04%</title><rect x="492.79" y="592" width="0.45" height="15" fill="#eeca3b"/>
+</g>
+<g><title>int32 (pg-protocol/dist/buffer-reader.js:25) [Database driver] 0.03%</title><rect x="493.24" y="592" width="0.33" height="15" fill="#eeca3b"/>
+</g>
+<g><title>setBuffer (pg-protocol/dist/buffer-reader.js:11) [Database driver] 0.06%</title><rect x="495.31" y="624" width="0.78" height="15" fill="#eeca3b"/>
+</g>
+<g><title>mergeBuffer (pg-protocol/dist/parser.js:57) [Database driver] 0.03%</title><rect x="507.78" y="640" width="0.33" height="15" fill="#eeca3b"/>
+</g>
+<g><title>maybeReadMore (node:internal/streams/readable:926) [Node.js HTTP / net / streams] 0.14%</title><rect x="532.00" y="688" width="1.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>nextTick (node:internal/process/task_queues:126) [Node.js HTTP / net / streams] 0.07%</title><rect x="532.00" y="672" width="0.90" height="15" fill="#54a24b"/>
+</g>
+<g><title>_unrefTimer (node:net:800) [Node.js HTTP / net / streams] 0.03%</title><rect x="535.76" y="736" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>parserOnHeadersComplete (node:_http_common:77) [Node.js HTTP / net / streams] 13.21%</title><rect x="538.36" y="752" width="158.49" height="15" fill="#54a24b"/>
+<text x="540.36" y="764">parserOnHeadersComplete </text>
+</g>
+<g><title>IncomingMessage (node:_http_incoming:58) [Node.js HTTP / net / streams] 0.43%</title><rect x="538.36" y="736" width="5.20" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable (node:internal/streams/readable:344) [Node.js HTTP / net / streams] 0.25%</title><rect x="538.36" y="720" width="2.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>ReadableState (node:internal/streams/readable:280) [Node.js HTTP / net / streams] 0.04%</title><rect x="538.36" y="704" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>Stream (node:internal/streams/legacy:11) [Node.js HTTP / net / streams] 0.18%</title><rect x="538.80" y="704" width="2.21" height="15" fill="#54a24b"/>
+</g>
+<g><title>EventEmitter (node:events:209) [Node.js HTTP / net / streams] 0.18%</title><rect x="538.80" y="688" width="2.21" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (node:events:332) [Node.js HTTP / net / streams] 0.14%</title><rect x="538.80" y="672" width="1.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>get (node:internal/streams/readable:1876) [Node.js HTTP / net / streams] 0.04%</title><rect x="541.34" y="720" width="0.45" height="15" fill="#54a24b"/>
+</g>
+<g><title>parserOnIncoming (node:_http_server:1340) [Node.js HTTP / net / streams] 12.18%</title><rect x="543.78" y="736" width="146.21" height="15" fill="#54a24b"/>
+<text x="545.78" y="748">parserOnIncoming (node</text>
+</g>
+<g><title>ServerResponse (node:_http_server:214) [Node.js HTTP / net / streams] 0.17%</title><rect x="543.78" y="720" width="2.00" height="15" fill="#54a24b"/>
+</g>
+<g><title>OutgoingMessage (node:_http_outgoing:127) [Node.js HTTP / net / streams] 0.14%</title><rect x="543.78" y="704" width="1.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>Stream (node:internal/streams/legacy:11) [Node.js HTTP / net / streams] 0.10%</title><rect x="543.78" y="688" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>EventEmitter (node:events:209) [Node.js HTTP / net / streams] 0.10%</title><rect x="543.78" y="672" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (node:events:332) [Node.js HTTP / net / streams] 0.10%</title><rect x="543.78" y="656" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>addListener (node:events:615) [Node.js HTTP / net / streams] 0.14%</title><rect x="545.77" y="720" width="1.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>_addListener (node:events:545) [Node.js HTTP / net / streams] 0.05%</title><rect x="545.77" y="704" width="0.55" height="15" fill="#54a24b"/>
+</g>
+<g><title>assignSocket (node:_http_server:307) [Node.js HTTP / net / streams] 0.77%</title><rect x="547.43" y="720" width="9.21" height="15" fill="#54a24b"/>
+</g>
+<g><title>_flush (node:_http_outgoing:1405) [Node.js HTTP / net / streams] 0.04%</title><rect x="547.43" y="704" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 0.06%</title><rect x="547.87" y="704" width="0.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>socketListenerWrap (node:_http_server:1514) [Node.js HTTP / net / streams] 0.55%</title><rect x="548.54" y="704" width="6.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable.on (node:internal/streams/readable:1219) [Node.js HTTP / net / streams] 0.15%</title><rect x="548.54" y="688" width="1.77" height="15" fill="#54a24b"/>
+</g>
+<g><title>addListener (node:events:615) [Node.js HTTP / net / streams] 0.13%</title><rect x="548.54" y="672" width="1.55" height="15" fill="#54a24b"/>
+</g>
+<g><title>_addListener (node:events:545) [Node.js HTTP / net / streams] 0.13%</title><rect x="548.54" y="656" width="1.55" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 10.51%</title><rect x="556.64" y="720" width="126.09" height="15" fill="#54a24b"/>
+<text x="558.64" y="732">emit (node:events:4</text>
+</g>
+<g><title>app (express/lib/express.js:37) [Express / HTTP middleware] 10.47%</title><rect x="556.64" y="704" width="125.64" height="15" fill="#9d755d"/>
+<text x="558.64" y="716">app (express/lib/ex</text>
+</g>
+<g><title>handle (express/lib/application.js:152) [Express / HTTP middleware] 10.32%</title><rect x="556.64" y="688" width="123.86" height="15" fill="#9d755d"/>
+<text x="558.64" y="700">handle (express/lib</text>
+</g>
+<g><title>app.&lt;computed&gt; (express/lib/application.js:472) [Express / HTTP middleware] 0.03%</title><rect x="556.64" y="672" width="0.33" height="15" fill="#9d755d"/>
+</g>
+<g><title>finalhandler (finalhandler/index.js:69) [Express / HTTP middleware] 0.04%</title><rect x="556.97" y="672" width="0.45" height="15" fill="#9d755d"/>
+</g>
+<g><title>handle (router/index.js:150) [Express / HTTP middleware] 7.47%</title><rect x="557.64" y="672" width="89.61" height="15" fill="#9d755d"/>
+<text x="559.64" y="684">handle (route</text>
+</g>
+<g><title>debug (debug/src/common.js:66) [Express / HTTP middleware] 0.13%</title><rect x="557.64" y="656" width="1.51" height="15" fill="#9d755d"/>
+</g>
+<g><title>get (debug/src/common.js:125) [Express / HTTP middleware] 0.06%</title><rect x="557.64" y="640" width="0.74" height="15" fill="#9d755d"/>
+</g>
+<g><title>getProtohost (router/index.js:549) [Express / HTTP middleware] 0.04%</title><rect x="559.15" y="656" width="0.45" height="15" fill="#9d755d"/>
+</g>
+<g><title>next (router/index.js:189) [Express / HTTP middleware] 7.17%</title><rect x="559.60" y="656" width="86.00" height="15" fill="#9d755d"/>
+<text x="561.60" y="668">next (router/</text>
+</g>
+<g><title>getPathname (router/index.js:534) [Express / HTTP middleware] 0.25%</title><rect x="559.60" y="640" width="2.97" height="15" fill="#9d755d"/>
+</g>
+<g><title>parseurl (parseurl/index.js:35) [Express / HTTP middleware] 0.25%</title><rect x="559.60" y="624" width="2.97" height="15" fill="#9d755d"/>
+</g>
+<g><title>fastparse (parseurl/index.js:95) [Express / HTTP middleware] 0.16%</title><rect x="559.60" y="608" width="1.88" height="15" fill="#9d755d"/>
+</g>
+<g><title>processParams (router/index.js:616) [Express / HTTP middleware] 6.79%</title><rect x="562.57" y="640" width="81.48" height="15" fill="#9d755d"/>
+<text x="564.57" y="652">processParam</text>
+</g>
+<g><title>(anonymous) (router/index.js:305) [Express / HTTP middleware] 6.77%</title><rect x="562.57" y="624" width="81.26" height="15" fill="#9d755d"/>
+<text x="564.57" y="636">(anonymous) </text>
+</g>
+<g><title>trimPrefix (router/index.js:318) [Express / HTTP middleware] 6.68%</title><rect x="562.68" y="608" width="80.17" height="15" fill="#9d755d"/>
+<text x="564.68" y="620">trimPrefix (</text>
+</g>
+<g><title>debug (debug/src/common.js:66) [Express / HTTP middleware] 0.06%</title><rect x="562.68" y="592" width="0.67" height="15" fill="#9d755d"/>
+</g>
+<g><title>handleRequest (router/lib/layer.js:154) [Express / HTTP middleware] 6.62%</title><rect x="563.35" y="592" width="79.50" height="15" fill="#9d755d"/>
+<text x="565.35" y="604">handleReques</text>
+</g>
+<g><title>(anonymous) (@nestjs/platform-express/adapters/express-adapter.js:34) [NestJS framework] 6.53%</title><rect x="563.35" y="576" width="78.38" height="15" fill="#e45756"/>
+<text x="565.35" y="588">(anonymous) </text>
+</g>
+<g><title>next (router/index.js:189) [Express / HTTP middleware] 6.49%</title><rect x="563.35" y="560" width="77.94" height="15" fill="#9d755d"/>
+<text x="565.35" y="572">next (route</text>
+</g>
+<g><title>processParams (router/index.js:616) [Express / HTTP middleware] 6.36%</title><rect x="563.68" y="544" width="76.28" height="15" fill="#9d755d"/>
+<text x="565.68" y="556">processPara</text>
+</g>
+<g><title>(anonymous) (router/index.js:305) [Express / HTTP middleware] 6.35%</title><rect x="563.68" y="528" width="76.17" height="15" fill="#9d755d"/>
+<text x="565.68" y="540">(anonymous)</text>
+</g>
+<g><title>trimPrefix (router/index.js:318) [Express / HTTP middleware] 6.25%</title><rect x="563.68" y="512" width="74.95" height="15" fill="#9d755d"/>
+<text x="565.68" y="524">trimPrefix </text>
+</g>
+<g><title>handleRequest (router/lib/layer.js:154) [Express / HTTP middleware] 6.24%</title><rect x="563.68" y="496" width="74.85" height="15" fill="#9d755d"/>
+<text x="565.68" y="508">handleReque</text>
+</g>
+<g><title>jsonParser (body-parser/lib/types/json.js:59) [Express / HTTP middleware] 6.21%</title><rect x="563.80" y="480" width="74.51" height="15" fill="#9d755d"/>
+<text x="565.80" y="492">jsonParser </text>
+</g>
+<g><title>read (body-parser/lib/read.js:45) [Express / HTTP middleware] 6.10%</title><rect x="563.80" y="464" width="73.18" height="15" fill="#9d755d"/>
+<text x="565.80" y="476">read (body-</text>
+</g>
+<g><title>debug (debug/src/common.js:66) [Express / HTTP middleware] 0.04%</title><rect x="563.80" y="448" width="0.44" height="15" fill="#9d755d"/>
+</g>
+<g><title>hasbody (type-is/index.js:98) [Express / HTTP middleware] 0.33%</title><rect x="564.23" y="448" width="3.90" height="15" fill="#9d755d"/>
+</g>
+<g><title>get (node:_http_incoming:120) [Node.js HTTP / net / streams] 0.23%</title><rect x="564.23" y="432" width="2.79" height="15" fill="#54a24b"/>
+</g>
+<g><title>_addHeaderLine (node:_http_incoming:503) [Node.js HTTP / net / streams] 0.22%</title><rect x="564.23" y="416" width="2.68" height="15" fill="#54a24b"/>
+</g>
+<g><title>matchKnownFields (node:_http_incoming:398) [Node.js HTTP / net / streams] 0.04%</title><rect x="564.23" y="400" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>next (router/index.js:189) [Express / HTTP middleware] 5.58%</title><rect x="568.36" y="448" width="66.95" height="15" fill="#9d755d"/>
+<text x="570.36" y="460">next (rout</text>
+</g>
+<g><title>processParams (router/index.js:616) [Express / HTTP middleware] 5.49%</title><rect x="568.47" y="432" width="65.86" height="15" fill="#9d755d"/>
+<text x="570.47" y="444">processPar</text>
+</g>
+<g><title>(anonymous) (router/index.js:305) [Express / HTTP middleware] 5.48%</title><rect x="568.47" y="416" width="65.75" height="15" fill="#9d755d"/>
+<text x="570.47" y="428">(anonymous</text>
+</g>
+<g><title>trimPrefix (router/index.js:318) [Express / HTTP middleware] 5.40%</title><rect x="568.47" y="400" width="64.85" height="15" fill="#9d755d"/>
+<text x="570.47" y="412">trimPrefi</text>
+</g>
+<g><title>handleRequest (router/lib/layer.js:154) [Express / HTTP middleware] 5.39%</title><rect x="568.69" y="384" width="64.63" height="15" fill="#9d755d"/>
+<text x="570.69" y="396">handleReq</text>
+</g>
+<g><title>urlencodedParser (body-parser/lib/types/urlencoded.js:50) [Express / HTTP middleware] 5.34%</title><rect x="568.69" y="368" width="64.08" height="15" fill="#9d755d"/>
+<text x="570.69" y="380">urlencode</text>
+</g>
+<g><title>read (body-parser/lib/read.js:45) [Express / HTTP middleware] 5.30%</title><rect x="568.69" y="352" width="63.64" height="15" fill="#9d755d"/>
+<text x="570.69" y="364">read (bod</text>
+</g>
+<g><title>debug (debug/src/common.js:66) [Express / HTTP middleware] 0.06%</title><rect x="568.69" y="336" width="0.78" height="15" fill="#9d755d"/>
+</g>
+<g><title>isFinished (on-finished/index.js:66) [Express / HTTP middleware] 0.03%</title><rect x="569.47" y="336" width="0.33" height="15" fill="#9d755d"/>
+</g>
+<g><title>next (router/index.js:189) [Express / HTTP middleware] 5.09%</title><rect x="569.80" y="336" width="61.07" height="15" fill="#9d755d"/>
+<text x="571.80" y="348">next (rou</text>
+</g>
+<g><title>_handlesMethod (router/lib/route.js:54) [Express / HTTP middleware] 0.26%</title><rect x="569.80" y="320" width="3.11" height="15" fill="#9d755d"/>
+</g>
+<g><title>match (router/lib/layer.js:289) [Express / HTTP middleware] 0.73%</title><rect x="573.02" y="320" width="8.81" height="15" fill="#9d755d"/>
+</g>
+<g><title>match (path-to-regexp/dist/index.js:233) [Express / HTTP middleware] 0.38%</title><rect x="573.02" y="304" width="4.58" height="15" fill="#9d755d"/>
+</g>
+<g><title>processParams (router/index.js:616) [Express / HTTP middleware] 3.99%</title><rect x="581.83" y="320" width="47.92" height="15" fill="#9d755d"/>
+<text x="583.83" y="332">process</text>
+</g>
+<g><title>(anonymous) (router/index.js:305) [Express / HTTP middleware] 3.97%</title><rect x="581.83" y="304" width="47.70" height="15" fill="#9d755d"/>
+<text x="583.83" y="316">(anonym</text>
+</g>
+<g><title>handleRequest (router/lib/layer.js:154) [Express / HTTP middleware] 3.84%</title><rect x="581.83" y="288" width="46.03" height="15" fill="#9d755d"/>
+<text x="583.83" y="300">handleR</text>
+</g>
+<g><title>handle (router/index.js:448) [Express / HTTP middleware] 3.75%</title><rect x="581.83" y="272" width="45.03" height="15" fill="#9d755d"/>
+<text x="583.83" y="284">handle</text>
+</g>
+<g><title>dispatch (router/lib/route.js:104) [Express / HTTP middleware] 3.71%</title><rect x="581.83" y="256" width="44.47" height="15" fill="#9d755d"/>
+<text x="583.83" y="268">dispat</text>
+</g>
+<g><title>next (router/lib/route.js:125) [Express / HTTP middleware] 3.68%</title><rect x="581.83" y="240" width="44.14" height="15" fill="#9d755d"/>
+<text x="583.83" y="252">next (</text>
+</g>
+<g><title>handleRequest (router/lib/layer.js:154) [Express / HTTP middleware] 3.63%</title><rect x="581.83" y="224" width="43.59" height="15" fill="#9d755d"/>
+<text x="583.83" y="236">handle</text>
+</g>
+<g><title>(anonymous) (@nestjs/core/router/router-proxy.js:4) [NestJS framework] 3.32%</title><rect x="581.83" y="208" width="39.80" height="15" fill="#e45756"/>
+</g>
+<g><title>(anonymous) (@nestjs/core/router/router-execution-context.js:94) [NestJS framework] 3.24%</title><rect x="581.83" y="192" width="38.86" height="15" fill="#e45756"/>
+</g>
+<g><title>intercept (@nestjs/core/interceptors/interceptors-consumer.js:9) [NestJS framework] 3.15%</title><rect x="581.94" y="176" width="37.76" height="15" fill="#e45756"/>
+</g>
+<g><title>(anonymous) (@nestjs/core/router/router-execution-context.js:70) [NestJS framework] 3.11%</title><rect x="581.94" y="160" width="37.31" height="15" fill="#e45756"/>
+</g>
+<g><title>(anonymous) (@nestjs/core/router/router-execution-context.js:247) [NestJS framework] 2.91%</title><rect x="581.94" y="144" width="34.96" height="15" fill="#e45756"/>
+</g>
+<g><title>applyPipes (@nestjs/core/router/router-execution-context.js:244) [NestJS framework] 0.54%</title><rect x="581.94" y="128" width="6.50" height="15" fill="#e45756"/>
+</g>
+<g><title>getParamValue (@nestjs/core/router/router-execution-context.js:202) [NestJS framework] 0.48%</title><rect x="581.94" y="112" width="5.71" height="15" fill="#e45756"/>
+</g>
+<g><title>apply (@nestjs/core/pipes/pipes-consumer.js:7) [NestJS framework] 0.43%</title><rect x="581.94" y="96" width="5.15" height="15" fill="#e45756"/>
+</g>
+<g><title>applyPipes (@nestjs/core/pipes/pipes-consumer.js:16) [NestJS framework] 0.42%</title><rect x="581.94" y="80" width="5.04" height="15" fill="#e45756"/>
+</g>
+<g><title>transform (dist/common/positive-int.pipe.js:13) [Application code] 0.23%</title><rect x="581.94" y="64" width="2.75" height="15" fill="#f58518"/>
+</g>
+<g><title>isEmptyArray (@nestjs/common/utils/shared.utils.js:46) [NestJS framework] 0.03%</title><rect x="587.10" y="96" width="0.34" height="15" fill="#e45756"/>
+</g>
+<g><title>extractValue (@nestjs/core/router/router-execution-context.js:194) [NestJS framework] 1.82%</title><rect x="588.44" y="128" width="21.85" height="15" fill="#e45756"/>
+</g>
+<g><title>exchangeKeyForValue (@nestjs/core/router/route-params-factory.js:21) [NestJS framework] 1.77%</title><rect x="588.44" y="112" width="21.30" height="15" fill="#e45756"/>
+</g>
+<g><title>query (express/lib/request.js:230) [Express / HTTP middleware] 1.69%</title><rect x="588.44" y="96" width="20.30" height="15" fill="#9d755d"/>
+</g>
+<g><title>parse (node:querystring:437) [Node.js HTTP / net / streams] 1.56%</title><rect x="588.55" y="80" width="18.74" height="15" fill="#54a24b"/>
+</g>
+<g><title>parseAmpEq (node:querystring:319) [Node.js HTTP / net / streams] 1.42%</title><rect x="588.55" y="64" width="17.08" height="15" fill="#54a24b"/>
+</g>
+<g><title>addKeyVal (node:querystring:292) [Node.js HTTP / net / streams] 1.36%</title><rect x="588.55" y="48" width="16.31" height="15" fill="#54a24b"/>
+</g>
+<g><title>parseurl (parseurl/index.js:35) [Express / HTTP middleware] 0.05%</title><rect x="607.29" y="80" width="0.56" height="15" fill="#9d755d"/>
+</g>
+<g><title>restore (router/index.js:709) [Express / HTTP middleware] 0.07%</title><rect x="645.61" y="656" width="0.78" height="15" fill="#9d755d"/>
+</g>
+<g><title>getRawHeader (node:_http_incoming:599) [Node.js HTTP / net / streams] 0.04%</title><rect x="682.73" y="720" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>hasRequestHeader (node:_http_server:1283) [Node.js HTTP / net / streams] 0.08%</title><rect x="683.39" y="720" width="0.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>asciiEqualIgnoreCase (node:_http_incoming:583) [Node.js HTTP / net / streams] 0.08%</title><rect x="683.39" y="704" width="0.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>resetSocketTimeout (node:_http_server:1470) [Node.js HTTP / net / streams] 0.22%</title><rect x="684.37" y="720" width="2.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>setStreamTimeout (node:internal/stream_base_commons:245) [Node.js HTTP / net / streams] 0.20%</title><rect x="684.37" y="704" width="2.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>clearTimeout (node:timers:144) [Node.js HTTP / net / streams] 0.16%</title><rect x="684.37" y="688" width="1.87" height="15" fill="#54a24b"/>
+</g>
+<g><title>unenroll (node:timers:73) [Node.js HTTP / net / streams] 0.11%</title><rect x="684.37" y="672" width="1.32" height="15" fill="#54a24b"/>
+</g>
+<g><title>remove (node:internal/linkedlist:16) [Node.js HTTP / net / streams] 0.03%</title><rect x="684.70" y="656" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>parserOnMessageComplete (node:_http_common:143) [Node.js HTTP / net / streams] 0.16%</title><rect x="696.85" y="752" width="1.88" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable.push (node:internal/streams/readable:411) [Node.js HTTP / net / streams] 0.07%</title><rect x="696.85" y="736" width="0.78" height="15" fill="#54a24b"/>
+</g>
+<g><title>readableAddChunkPushByteMode (node:internal/streams/readable:507) [Node.js HTTP / net / streams] 0.05%</title><rect x="696.85" y="720" width="0.56" height="15" fill="#54a24b"/>
+</g>
+<g><title>onEofChunk (node:internal/streams/readable:848) [Node.js HTTP / net / streams] 0.03%</title><rect x="696.85" y="704" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>processTicksAndRejections (node:internal/process/task_queues:72) [Node.js HTTP / net / streams] 41.72%</title><rect x="698.72" y="752" width="500.60" height="15" fill="#54a24b"/>
+<text x="700.72" y="764">processTicksAndRejections (node:internal/process/task_queues:72)</text>
+</g>
+<g><title>(anonymous) (pg-pool/index.js:203) [Database driver] 12.58%</title><rect x="698.72" y="736" width="150.97" height="15" fill="#eeca3b"/>
+<text x="700.72" y="748">(anonymous) (pg-pool/in</text>
+</g>
+<g><title>_pulseQueue (pg-pool/index.js:127) [Database driver] 12.54%</title><rect x="698.72" y="720" width="150.52" height="15" fill="#eeca3b"/>
+<text x="700.72" y="732">_pulseQueue (pg-pool/in</text>
+</g>
+<g><title>_acquireClient (pg-pool/index.js:335) [Database driver] 11.95%</title><rect x="698.72" y="704" width="143.35" height="15" fill="#eeca3b"/>
+<text x="700.72" y="716">_acquireClient (pg-poo</text>
+</g>
+<g><title>(anonymous) (pg-pool/index.js:449) [Database driver] 11.46%</title><rect x="698.72" y="688" width="137.51" height="15" fill="#eeca3b"/>
+<text x="700.72" y="700">(anonymous) (pg-pool/</text>
+</g>
+<g><title>once (node:events:651) [Node.js HTTP / net / streams] 0.23%</title><rect x="698.72" y="672" width="2.74" height="15" fill="#54a24b"/>
+</g>
+<g><title>addListener (node:events:615) [Node.js HTTP / net / streams] 0.18%</title><rect x="698.94" y="656" width="2.19" height="15" fill="#54a24b"/>
+</g>
+<g><title>_addListener (node:events:545) [Node.js HTTP / net / streams] 0.10%</title><rect x="698.94" y="640" width="1.21" height="15" fill="#54a24b"/>
+</g>
+<g><title>query (pg/lib/client.js:668) [Database driver] 11.04%</title><rect x="701.46" y="672" width="132.45" height="15" fill="#eeca3b"/>
+<text x="703.46" y="684">query (pg/lib/client</text>
+</g>
+<g><title>Query (pg/lib/query.js:9) [Database driver] 0.29%</title><rect x="701.46" y="656" width="3.44" height="15" fill="#eeca3b"/>
+</g>
+<g><title>EventEmitter (node:events:209) [Node.js HTTP / net / streams] 0.14%</title><rect x="701.46" y="640" width="1.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (node:events:332) [Node.js HTTP / net / streams] 0.07%</title><rect x="701.46" y="624" width="0.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>_pulseQueryQueue (pg/lib/client.js:616) [Database driver] 10.53%</title><rect x="704.90" y="656" width="126.41" height="15" fill="#eeca3b"/>
+<text x="706.90" y="668">_pulseQueryQueue (p</text>
+</g>
+<g><title>submit (pg/lib/query.js:152) [Database driver] 10.43%</title><rect x="705.02" y="640" width="125.17" height="15" fill="#eeca3b"/>
+<text x="707.02" y="652">submit (pg/lib/quer</text>
+</g>
+<g><title>Writable.uncork (node:internal/streams/writable:522) [Node.js HTTP / net / streams] 7.82%</title><rect x="705.24" y="624" width="93.83" height="15" fill="#54a24b"/>
+<text x="707.24" y="636">Writable.uncor</text>
+</g>
+<g><title>clearBuffer (node:internal/streams/writable:783) [Node.js HTTP / net / streams] 7.77%</title><rect x="705.24" y="608" width="93.28" height="15" fill="#54a24b"/>
+<text x="707.24" y="620">clearBuffer (n</text>
+</g>
+<g><title>doWrite (node:internal/streams/writable:626) [Node.js HTTP / net / streams] 7.76%</title><rect x="705.24" y="592" width="93.06" height="15" fill="#54a24b"/>
+<text x="707.24" y="604">doWrite (node:</text>
+</g>
+<g><title>Socket._writev (node:net:1330) [Node.js HTTP / net / streams] 7.74%</title><rect x="705.24" y="576" width="92.84" height="15" fill="#54a24b"/>
+<text x="707.24" y="588">Socket._writev</text>
+</g>
+<g><title>Socket._writeGeneric (node:net:1293) [Node.js HTTP / net / streams] 7.74%</title><rect x="705.24" y="560" width="92.84" height="15" fill="#54a24b"/>
+<text x="707.24" y="572">Socket._writeG</text>
+</g>
+<g><title>writevGeneric (node:internal/stream_base_commons:72) [Node.js HTTP / net / streams] 7.67%</title><rect x="705.46" y="544" width="92.07" height="15" fill="#54a24b"/>
+<text x="707.46" y="556">writevGeneric </text>
+</g>
+<g><title>afterWriteDispatched (node:internal/stream_base_commons:132) [Node.js HTTP / net / streams] 0.13%</title><rect x="705.46" y="528" width="1.53" height="15" fill="#54a24b"/>
+</g>
+<g><title>WritableState.onwrite (node:internal/streams/writable:351) [Node.js HTTP / net / streams] 0.08%</title><rect x="705.46" y="512" width="0.99" height="15" fill="#54a24b"/>
+</g>
+<g><title>onwrite (node:internal/streams/writable:654) [Node.js HTTP / net / streams] 0.07%</title><rect x="705.46" y="496" width="0.88" height="15" fill="#54a24b"/>
+</g>
+<g><title>writev [V8 / native (program)] 7.27%</title><rect x="706.99" y="528" width="87.22" height="15" fill="#4c78a8"/>
+<text x="708.99" y="540">writev</text>
+</g>
+<g><title>prepare (pg/lib/query.js:213) [Database driver] 2.50%</title><rect x="799.07" y="624" width="30.00" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_getRows (pg/lib/query.js:197) [Database driver] 0.06%</title><rect x="799.07" y="608" width="0.78" height="15" fill="#eeca3b"/>
+</g>
+<g><title>sync (pg/lib/connection.js:203) [Database driver] 0.05%</title><rect x="799.30" y="592" width="0.55" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_send (pg/lib/connection.js:171) [Database driver] 0.05%</title><rect x="799.30" y="576" width="0.55" height="15" fill="#eeca3b"/>
+</g>
+<g><title>Writable.write (node:internal/streams/writable:506) [Node.js HTTP / net / streams] 0.03%</title><rect x="799.30" y="560" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>_write (node:internal/streams/writable:452) [Node.js HTTP / net / streams] 0.03%</title><rect x="799.30" y="544" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>bind (pg/lib/connection.js:188) [Database driver] 0.92%</title><rect x="799.85" y="608" width="11.07" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_send (pg/lib/connection.js:171) [Database driver] 0.03%</title><rect x="799.85" y="592" width="0.32" height="15" fill="#eeca3b"/>
+</g>
+<g><title>bind (pg-protocol/dist/serializer.js:87) [Database driver] 0.89%</title><rect x="800.17" y="592" width="10.64" height="15" fill="#eeca3b"/>
+</g>
+<g><title>flush (pg-protocol/dist/buffer-writer.js:100) [Database driver] 0.12%</title><rect x="800.38" y="576" width="1.43" height="15" fill="#eeca3b"/>
+</g>
+<g><title>allocUnsafe (node:buffer:473) [Node.js HTTP / net / streams] 0.05%</title><rect x="800.38" y="560" width="0.65" height="15" fill="#54a24b"/>
+</g>
+<g><title>allocate (node:buffer:518) [Node.js HTTP / net / streams] 0.05%</title><rect x="800.38" y="544" width="0.65" height="15" fill="#54a24b"/>
+</g>
+<g><title>FastBuffer (node:internal/buffer:962) [Node.js HTTP / net / streams] 0.03%</title><rect x="800.38" y="528" width="0.32" height="15" fill="#54a24b"/>
+</g>
+<g><title>join (pg-protocol/dist/buffer-writer.js:91) [Database driver] 0.07%</title><rect x="801.03" y="560" width="0.78" height="15" fill="#eeca3b"/>
+</g>
+<g><title>slice (node:buffer:1348) [Node.js HTTP / net / streams] 0.04%</title><rect x="801.03" y="544" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>subarray (node:buffer:1340) [Node.js HTTP / net / streams] 0.04%</title><rect x="801.03" y="528" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>FastBuffer (node:internal/buffer:962) [Node.js HTTP / net / streams] 0.03%</title><rect x="801.03" y="512" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>writeValues (pg-protocol/dist/serializer.js:62) [Database driver] 0.63%</title><rect x="801.81" y="576" width="7.55" height="15" fill="#eeca3b"/>
+</g>
+<g><title>addInt32PrefixedString (pg-protocol/dist/buffer-writer.js:63) [Database driver] 0.37%</title><rect x="801.81" y="560" width="4.44" height="15" fill="#eeca3b"/>
+</g>
+<g><title>byteLength (node:buffer:910) [Node.js HTTP / net / streams] 0.09%</title><rect x="801.81" y="544" width="1.12" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) [V8 / native (program)] 0.07%</title><rect x="801.81" y="528" width="0.90" height="15" fill="#4c78a8"/>
+</g>
+<g><title>write (node:buffer:1271) [Node.js HTTP / net / streams] 0.19%</title><rect x="802.93" y="544" width="2.32" height="15" fill="#54a24b"/>
+</g>
+<g><title>utf8Write (node:internal/buffer:990) [Node.js HTTP / net / streams] 0.15%</title><rect x="802.93" y="528" width="1.77" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) [V8 / native (program)] 0.12%</title><rect x="802.93" y="512" width="1.44" height="15" fill="#4c78a8"/>
+</g>
+<g><title>prepareValueWrapper (pg/lib/utils.js:217) [Database driver] 0.13%</title><rect x="806.26" y="560" width="1.55" height="15" fill="#eeca3b"/>
+</g>
+<g><title>prepareValue (pg/lib/utils.js:51) [Database driver] 0.13%</title><rect x="806.26" y="544" width="1.55" height="15" fill="#eeca3b"/>
+</g>
+<g><title>describe (pg/lib/connection.js:233) [Database driver] 0.05%</title><rect x="810.92" y="608" width="0.56" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_send (pg/lib/connection.js:171) [Database driver] 0.05%</title><rect x="810.92" y="592" width="0.56" height="15" fill="#eeca3b"/>
+</g>
+<g><title>parse (pg/lib/connection.js:183) [Database driver] 1.45%</title><rect x="811.48" y="608" width="17.37" height="15" fill="#eeca3b"/>
+</g>
+<g><title>_send (pg/lib/connection.js:171) [Database driver] 0.18%</title><rect x="811.48" y="592" width="2.10" height="15" fill="#eeca3b"/>
+</g>
+<g><title>Writable.write (node:internal/streams/writable:506) [Node.js HTTP / net / streams] 0.13%</title><rect x="811.48" y="576" width="1.55" height="15" fill="#54a24b"/>
+</g>
+<g><title>_write (node:internal/streams/writable:452) [Node.js HTTP / net / streams] 0.09%</title><rect x="811.48" y="560" width="1.10" height="15" fill="#54a24b"/>
+</g>
+<g><title>writeOrBuffer (node:internal/streams/writable:550) [Node.js HTTP / net / streams] 0.05%</title><rect x="811.48" y="544" width="0.55" height="15" fill="#54a24b"/>
+</g>
+<g><title>get (node:internal/streams/writable:1049) [Node.js HTTP / net / streams] 0.03%</title><rect x="813.03" y="576" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>parse (pg-protocol/dist/serializer.js:39) [Database driver] 1.26%</title><rect x="813.59" y="592" width="15.16" height="15" fill="#eeca3b"/>
+</g>
+<g><title>addCString (pg-protocol/dist/buffer-writer.js:37) [Database driver] 0.84%</title><rect x="813.59" y="576" width="10.12" height="15" fill="#eeca3b"/>
+</g>
+<g><title>byteLength (node:buffer:910) [Node.js HTTP / net / streams] 0.22%</title><rect x="813.59" y="560" width="2.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) [V8 / native (program)] 0.20%</title><rect x="813.59" y="544" width="2.44" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ensure (pg-protocol/dist/buffer-writer.js:12) [Database driver] 0.03%</title><rect x="816.25" y="560" width="0.33" height="15" fill="#eeca3b"/>
+</g>
+<g><title>write (node:buffer:1271) [Node.js HTTP / net / streams] 0.46%</title><rect x="816.58" y="560" width="5.57" height="15" fill="#54a24b"/>
+</g>
+<g><title>utf8Write (node:internal/buffer:990) [Node.js HTTP / net / streams] 0.39%</title><rect x="816.69" y="544" width="4.68" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) [V8 / native (program)] 0.35%</title><rect x="816.69" y="528" width="4.24" height="15" fill="#4c78a8"/>
+</g>
+<g><title>flush (pg-protocol/dist/buffer-writer.js:100) [Database driver] 0.34%</title><rect x="823.71" y="576" width="4.03" height="15" fill="#eeca3b"/>
+</g>
+<g><title>allocUnsafe (node:buffer:473) [Node.js HTTP / net / streams] 0.11%</title><rect x="823.71" y="560" width="1.37" height="15" fill="#54a24b"/>
+</g>
+<g><title>allocate (node:buffer:518) [Node.js HTTP / net / streams] 0.11%</title><rect x="823.71" y="544" width="1.37" height="15" fill="#54a24b"/>
+</g>
+<g><title>FastBuffer (node:internal/buffer:962) [Node.js HTTP / net / streams] 0.04%</title><rect x="823.71" y="528" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>join (pg-protocol/dist/buffer-writer.js:91) [Database driver] 0.16%</title><rect x="825.07" y="560" width="1.88" height="15" fill="#eeca3b"/>
+</g>
+<g><title>slice (node:buffer:1348) [Node.js HTTP / net / streams] 0.15%</title><rect x="825.07" y="544" width="1.77" height="15" fill="#54a24b"/>
+</g>
+<g><title>subarray (node:buffer:1340) [Node.js HTTP / net / streams] 0.15%</title><rect x="825.07" y="528" width="1.77" height="15" fill="#54a24b"/>
+</g>
+<g><title>FastBuffer (node:internal/buffer:962) [Node.js HTTP / net / streams] 0.12%</title><rect x="825.07" y="512" width="1.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>requiresPreparation (pg/lib/query.js:35) [Database driver] 0.04%</title><rect x="829.07" y="624" width="0.45" height="15" fill="#eeca3b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 0.05%</title><rect x="836.24" y="688" width="0.57" height="15" fill="#54a24b"/>
+</g>
+<g><title>removeListener (node:events:680) [Node.js HTTP / net / streams] 0.11%</title><rect x="836.80" y="688" width="1.30" height="15" fill="#54a24b"/>
+</g>
+<g><title>clearTimeout (node:timers:144) [Node.js HTTP / net / streams] 0.26%</title><rect x="842.07" y="704" width="3.08" height="15" fill="#54a24b"/>
+</g>
+<g><title>unenroll (node:timers:73) [Node.js HTTP / net / streams] 0.20%</title><rect x="842.07" y="688" width="2.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>cleanTimer (node:internal/timers:144) [Node.js HTTP / net / streams] 0.03%</title><rect x="842.07" y="672" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>removeStoresFromResource (node:internal/timers:134) [Node.js HTTP / net / streams] 0.03%</title><rect x="842.07" y="656" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>ref (pg/lib/client.js:787) [Database driver] 0.17%</title><rect x="845.15" y="704" width="2.10" height="15" fill="#eeca3b"/>
+</g>
+<g><title>ref (pg/lib/connection.js:209) [Database driver] 0.16%</title><rect x="845.15" y="688" width="1.88" height="15" fill="#eeca3b"/>
+</g>
+<g><title>Socket.ref (node:net:1997) [Node.js HTTP / net / streams] 0.16%</title><rect x="845.15" y="672" width="1.88" height="15" fill="#54a24b"/>
+</g>
+<g><title>ref [V8 / native (program)] 0.06%</title><rect x="845.26" y="656" width="0.78" height="15" fill="#4c78a8"/>
+</g>
+<g><title>afterWriteTick (node:internal/streams/writable:732) [Node.js HTTP / net / streams] 2.00%</title><rect x="849.69" y="736" width="24.04" height="15" fill="#54a24b"/>
+</g>
+<g><title>afterWrite (node:internal/streams/writable:738) [Node.js HTTP / net / streams] 2.00%</title><rect x="849.69" y="720" width="24.04" height="15" fill="#54a24b"/>
+</g>
+<g><title>callback (node:internal/streams/writable:803) [Node.js HTTP / net / streams] 1.93%</title><rect x="849.69" y="704" width="23.16" height="15" fill="#54a24b"/>
+</g>
+<g><title>onFinish (node:_http_outgoing:1263) [Node.js HTTP / net / streams] 1.89%</title><rect x="849.69" y="688" width="22.72" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 1.80%</title><rect x="849.69" y="672" width="21.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>onResponseFinish (node:_http_server:1332) [Node.js HTTP / net / streams] 1.76%</title><rect x="849.69" y="656" width="21.18" height="15" fill="#54a24b"/>
+</g>
+<g><title>resOnFinish (node:_http_server:1216) [Node.js HTTP / net / streams] 1.74%</title><rect x="849.80" y="640" width="20.85" height="15" fill="#54a24b"/>
+</g>
+<g><title>_dump (node:_http_incoming:564) [Node.js HTTP / net / streams] 0.29%</title><rect x="849.91" y="624" width="3.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable.read (node:internal/streams/readable:700) [Node.js HTTP / net / streams] 0.21%</title><rect x="849.91" y="608" width="2.51" height="15" fill="#54a24b"/>
+</g>
+<g><title>endReadable (node:internal/streams/readable:2125) [Node.js HTTP / net / streams] 0.08%</title><rect x="849.91" y="592" width="1.01" height="15" fill="#54a24b"/>
+</g>
+<g><title>nextTick (node:internal/process/task_queues:126) [Node.js HTTP / net / streams] 0.05%</title><rect x="849.91" y="576" width="0.57" height="15" fill="#54a24b"/>
+</g>
+<g><title>clearIncoming (node:_http_server:1203) [Node.js HTTP / net / streams] 0.29%</title><rect x="853.47" y="624" width="3.53" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable.on (node:internal/streams/readable:1219) [Node.js HTTP / net / streams] 0.06%</title><rect x="853.47" y="608" width="0.77" height="15" fill="#54a24b"/>
+</g>
+<g><title>addListener (node:events:615) [Node.js HTTP / net / streams] 0.05%</title><rect x="853.47" y="592" width="0.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>_addListener (node:events:545) [Node.js HTTP / net / streams] 0.05%</title><rect x="853.47" y="576" width="0.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>detachSocket (node:_http_server:318) [Node.js HTTP / net / streams] 0.42%</title><rect x="857.00" y="624" width="5.07" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable.removeListener (node:internal/streams/readable:1260) [Node.js HTTP / net / streams] 0.41%</title><rect x="857.00" y="608" width="4.96" height="15" fill="#54a24b"/>
+</g>
+<g><title>removeListener (node:events:680) [Node.js HTTP / net / streams] 0.19%</title><rect x="857.00" y="592" width="2.31" height="15" fill="#54a24b"/>
+</g>
+<g><title>setStreamTimeout (node:internal/stream_base_commons:245) [Node.js HTTP / net / streams] 0.48%</title><rect x="862.29" y="624" width="5.71" height="15" fill="#54a24b"/>
+</g>
+<g><title>reuseOrCreateUnrefTimeout (node:internal/timers:465) [Node.js HTTP / net / streams] 0.48%</title><rect x="862.29" y="608" width="5.71" height="15" fill="#54a24b"/>
+</g>
+<g><title>unrefActive (node:internal/timers:392) [Node.js HTTP / net / streams] 0.39%</title><rect x="862.29" y="592" width="4.72" height="15" fill="#54a24b"/>
+</g>
+<g><title>insertGuarded (node:internal/timers:400) [Node.js HTTP / net / streams] 0.39%</title><rect x="862.29" y="576" width="4.72" height="15" fill="#54a24b"/>
+</g>
+<g><title>initAsyncResource (node:internal/timers:203) [Node.js HTTP / net / streams] 0.03%</title><rect x="862.29" y="560" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>insert (node:internal/timers:426) [Node.js HTTP / net / streams] 0.32%</title><rect x="862.62" y="560" width="3.83" height="15" fill="#54a24b"/>
+</g>
+<g><title>append (node:internal/linkedlist:30) [Node.js HTTP / net / streams] 0.06%</title><rect x="862.62" y="544" width="0.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>getLibuvNow [V8 / native (program)] 0.14%</title><rect x="863.29" y="544" width="1.74" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get (node:internal/streams/readable:1938) [Node.js HTTP / net / streams] 0.04%</title><rect x="871.31" y="672" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:internal/child_process:1002) [Node.js HTTP / net / streams] 0.78%</title><rect x="873.73" y="736" width="9.38" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 0.78%</title><rect x="873.73" y="720" width="9.37" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (node:internal/child_process:706) [Node.js HTTP / net / streams] 0.43%</title><rect x="873.73" y="704" width="5.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>target._send (node:internal/child_process:816) [Node.js HTTP / net / streams] 0.39%</title><rect x="873.99" y="688" width="4.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>writeChannelMessage (node:internal/child_process/serialization:121) [Node.js HTTP / net / streams] 0.38%</title><rect x="873.99" y="672" width="4.57" height="15" fill="#54a24b"/>
+</g>
+<g><title>writeUtf8String [V8 / native (program)] 0.36%</title><rect x="873.99" y="656" width="4.35" height="15" fill="#4c78a8"/>
+</g>
+<g><title>onInternalMessage (node:internal/cluster/utils:34) [Node.js HTTP / net / streams] 0.34%</title><rect x="878.87" y="704" width="4.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>onmessage (node:internal/cluster/child:58) [Node.js HTTP / net / streams] 0.34%</title><rect x="878.87" y="688" width="4.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>onconnection (node:internal/cluster/child:228) [Node.js HTTP / net / streams] 0.34%</title><rect x="878.87" y="672" width="4.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>onconnection (node:net:2757) [Node.js HTTP / net / streams] 0.23%</title><rect x="878.87" y="656" width="2.79" height="15" fill="#54a24b"/>
+</g>
+<g><title>Socket (node:net:611) [Node.js HTTP / net / streams] 0.11%</title><rect x="878.87" y="640" width="1.37" height="15" fill="#54a24b"/>
+</g>
+<g><title>initSocketHandle (node:net:334) [Node.js HTTP / net / streams] 0.03%</title><rect x="879.10" y="624" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 0.10%</title><rect x="880.23" y="640" width="1.20" height="15" fill="#54a24b"/>
+</g>
+<g><title>connectionListener (node:_http_server:783) [Node.js HTTP / net / streams] 0.07%</title><rect x="880.23" y="624" width="0.88" height="15" fill="#54a24b"/>
+</g>
+<g><title>defaultTriggerAsyncIdScope (node:internal/async_hooks:465) [Node.js HTTP / net / streams] 0.07%</title><rect x="880.23" y="608" width="0.88" height="15" fill="#54a24b"/>
+</g>
+<g><title>connectionListenerInternal (node:_http_server:789) [Node.js HTTP / net / streams] 0.04%</title><rect x="880.23" y="592" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable.on (node:internal/streams/readable:1219) [Node.js HTTP / net / streams] 0.03%</title><rect x="880.23" y="576" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>send (node:internal/cluster/child:250) [Node.js HTTP / net / streams] 0.09%</title><rect x="881.66" y="656" width="1.09" height="15" fill="#54a24b"/>
+</g>
+<g><title>sendHelper (node:internal/cluster/utils:16) [Node.js HTTP / net / streams] 0.08%</title><rect x="881.66" y="640" width="0.99" height="15" fill="#54a24b"/>
+</g>
+<g><title>target.send (node:internal/child_process:790) [Node.js HTTP / net / streams] 0.07%</title><rect x="881.66" y="624" width="0.88" height="15" fill="#54a24b"/>
+</g>
+<g><title>target._send (node:internal/child_process:816) [Node.js HTTP / net / streams] 0.06%</title><rect x="881.66" y="608" width="0.76" height="15" fill="#54a24b"/>
+</g>
+<g><title>writeChannelMessage (node:internal/child_process/serialization:121) [Node.js HTTP / net / streams] 0.06%</title><rect x="881.66" y="592" width="0.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>writeUtf8String [V8 / native (program)] 0.06%</title><rect x="881.66" y="576" width="0.66" height="15" fill="#4c78a8"/>
+</g>
+<g><title>emitAfterScript (node:internal/async_hooks:527) [Node.js HTTP / net / streams] 0.13%</title><rect x="883.11" y="736" width="1.58" height="15" fill="#54a24b"/>
+</g>
+<g><title>popAsyncContext (node:internal/async_hooks:563) [Node.js HTTP / net / streams] 0.12%</title><rect x="883.11" y="720" width="1.46" height="15" fill="#54a24b"/>
+</g>
+<g><title>emitBeforeScript (node:internal/async_hooks:519) [Node.js HTTP / net / streams] 0.07%</title><rect x="884.69" y="736" width="0.90" height="15" fill="#54a24b"/>
+</g>
+<g><title>pushAsyncContext (node:internal/async_hooks:549) [Node.js HTTP / net / streams] 0.07%</title><rect x="884.69" y="720" width="0.90" height="15" fill="#54a24b"/>
+</g>
+<g><title>emitCloseNT (node:internal/streams/destroy:133) [Node.js HTTP / net / streams] 0.04%</title><rect x="885.58" y="736" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>endReadableNT (node:internal/streams/readable:2135) [Node.js HTTP / net / streams] 0.54%</title><rect x="886.13" y="736" width="6.50" height="15" fill="#54a24b"/>
+</g>
+<g><title>destroy (node:internal/streams/destroy:49) [Node.js HTTP / net / streams] 0.23%</title><rect x="886.13" y="720" width="2.76" height="15" fill="#54a24b"/>
+</g>
+<g><title>_destroy (node:internal/streams/destroy:90) [Node.js HTTP / net / streams] 0.17%</title><rect x="886.13" y="704" width="1.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>_destroy (node:_http_incoming:273) [Node.js HTTP / net / streams] 0.14%</title><rect x="886.13" y="688" width="1.65" height="15" fill="#54a24b"/>
+</g>
+<g><title>onDestroy (node:internal/streams/destroy:93) [Node.js HTTP / net / streams] 0.08%</title><rect x="886.13" y="672" width="1.00" height="15" fill="#54a24b"/>
+</g>
+<g><title>nextTick (node:internal/process/task_queues:126) [Node.js HTTP / net / streams] 0.04%</title><rect x="886.13" y="656" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>emit (node:events:489) [Node.js HTTP / net / streams] 0.15%</title><rect x="888.89" y="720" width="1.85" height="15" fill="#54a24b"/>
+</g>
+<g><title>clearIncoming (node:_http_server:1203) [Node.js HTTP / net / streams] 0.06%</title><rect x="888.89" y="704" width="0.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>socketOnEnd (node:_http_server:953) [Node.js HTTP / net / streams] 0.04%</title><rect x="889.56" y="704" width="0.53" height="15" fill="#54a24b"/>
+</g>
+<g><title>Socket.end (node:net:1087) [Node.js HTTP / net / streams] 0.03%</title><rect x="889.56" y="688" width="0.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>Writable.end (node:internal/streams/writable:847) [Node.js HTTP / net / streams] 0.03%</title><rect x="889.56" y="672" width="0.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>finishMaybe (node:internal/streams/writable:967) [Node.js HTTP / net / streams] 0.03%</title><rect x="889.56" y="656" width="0.31" height="15" fill="#54a24b"/>
+</g>
+<g><title>prefinish (node:internal/streams/writable:945) [Node.js HTTP / net / streams] 0.03%</title><rect x="889.56" y="640" width="0.31" height="15" fill="#54a24b"/>
+</g>
+<g><title>finish (node:internal/streams/writable:988) [Node.js HTTP / net / streams] 0.29%</title><rect x="892.63" y="736" width="3.53" height="15" fill="#54a24b"/>
+</g>
+<g><title>Writable.destroy (node:internal/streams/writable:1153) [Node.js HTTP / net / streams] 0.29%</title><rect x="892.63" y="720" width="3.53" height="15" fill="#54a24b"/>
+</g>
+<g><title>destroy (node:internal/streams/destroy:49) [Node.js HTTP / net / streams] 0.29%</title><rect x="892.63" y="704" width="3.53" height="15" fill="#54a24b"/>
+</g>
+<g><title>_destroy (node:internal/streams/destroy:90) [Node.js HTTP / net / streams] 0.29%</title><rect x="892.63" y="688" width="3.53" height="15" fill="#54a24b"/>
+</g>
+<g><title>Socket._destroy (node:net:1159) [Node.js HTTP / net / streams] 0.29%</title><rect x="892.63" y="672" width="3.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>closeSocketHandle (node:net:358) [Node.js HTTP / net / streams] 0.28%</title><rect x="892.63" y="656" width="3.31" height="15" fill="#54a24b"/>
+</g>
+<g><title>close [V8 / native (program)] 0.25%</title><rect x="892.63" y="640" width="2.99" height="15" fill="#4c78a8"/>
+</g>
+<g><title>maybeReadMore_ (node:internal/streams/readable:933) [Node.js HTTP / net / streams] 0.18%</title><rect x="896.16" y="736" width="2.10" height="15" fill="#54a24b"/>
+</g>
+<g><title>Socket.read (node:net:1131) [Node.js HTTP / net / streams] 0.18%</title><rect x="896.16" y="720" width="2.10" height="15" fill="#54a24b"/>
+</g>
+<g><title>Readable.read (node:internal/streams/readable:700) [Node.js HTTP / net / streams] 0.12%</title><rect x="896.16" y="704" width="1.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>Socket._read (node:net:1071) [Node.js HTTP / net / streams] 0.05%</title><rect x="896.16" y="688" width="0.55" height="15" fill="#54a24b"/>
+</g>
+<g><title>runMicrotasks [V8 / native (program)] 24.62%</title><rect x="898.31" y="736" width="295.42" height="15" fill="#4c78a8"/>
+<text x="900.31" y="748">runMicrotasks</text>
+</g>
+<g><title>(anonymous) (@nestjs/core/router/router-execution-context.js:303) [NestJS framework] 23.16%</title><rect x="898.31" y="720" width="277.93" height="15" fill="#e45756"/>
+<text x="900.31" y="732">(anonymous) (@nestjs/core/router/router-ex</text>
+</g>
+<g><title>apply (@nestjs/core/router/router-response-controller.js:171) [NestJS framework] 21.96%</title><rect x="898.31" y="704" width="263.48" height="15" fill="#e45756"/>
+<text x="900.31" y="716">apply (@nestjs/core/router/router-respon</text>
+</g>
+<g><title>reply (@nestjs/platform-express/adapters/express-adapter.js:92) [NestJS framework] 21.53%</title><rect x="898.31" y="688" width="258.32" height="15" fill="#e45756"/>
+<text x="900.31" y="700">reply (@nestjs/platform-express/adapter</text>
+</g>
+<g><title>json (express/lib/response.js:236) [Express / HTTP middleware] 21.49%</title><rect x="898.64" y="672" width="257.90" height="15" fill="#9d755d"/>
+<text x="900.64" y="684">json (express/lib/response.js:236)</text>
+</g>
+<g><title>app.&lt;computed&gt; (express/lib/application.js:472) [Express / HTTP middleware] 0.13%</title><rect x="898.64" y="656" width="1.54" height="15" fill="#9d755d"/>
+</g>
+<g><title>set (express/lib/application.js:351) [Express / HTTP middleware] 0.05%</title><rect x="898.64" y="640" width="0.65" height="15" fill="#9d755d"/>
+</g>
+<g><title>header (express/lib/response.js:671) [Express / HTTP middleware] 0.93%</title><rect x="900.18" y="656" width="11.10" height="15" fill="#9d755d"/>
+</g>
+<g><title>contentType (mime-types/index.js:79) [Express / HTTP middleware] 0.39%</title><rect x="900.18" y="640" width="4.64" height="15" fill="#9d755d"/>
+</g>
+<g><title>charset (mime-types/index.js:51) [Express / HTTP middleware] 0.27%</title><rect x="900.18" y="624" width="3.21" height="15" fill="#9d755d"/>
+</g>
+<g><title>setHeader (node:_http_outgoing:806) [Node.js HTTP / net / streams] 0.46%</title><rect x="904.81" y="640" width="5.52" height="15" fill="#54a24b"/>
+</g>
+<g><title>OutgoingMessage._isLenientHeaderValidation (node:_http_outgoing:203) [Node.js HTTP / net / streams] 0.04%</title><rect x="904.81" y="624" width="0.43" height="15" fill="#54a24b"/>
+</g>
+<g><title>isLenientHeaderValidation (node:_http_outgoing:210) [Node.js HTTP / net / streams] 0.04%</title><rect x="904.81" y="608" width="0.43" height="15" fill="#54a24b"/>
+</g>
+<g><title>checkInvalidHeaderChar (node:_http_common:281) [Node.js HTTP / net / streams] 0.20%</title><rect x="905.25" y="624" width="2.46" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrappedFn (node:internal/errors:542) [Node.js HTTP / net / streams] 0.08%</title><rect x="907.70" y="624" width="0.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (node:_http_outgoing:742) [Node.js HTTP / net / streams] 0.08%</title><rect x="907.70" y="608" width="0.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>isValidHeaderName (node:_http_outgoing:753) [Node.js HTTP / net / streams] 0.08%</title><rect x="907.70" y="592" width="0.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>checkIsHttpToken (node:_http_common:243) [Node.js HTTP / net / streams] 0.08%</title><rect x="907.70" y="576" width="0.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>send (express/lib/response.js:126) [Express / HTTP middleware] 16.33%</title><rect x="911.39" y="656" width="195.95" height="15" fill="#9d755d"/>
+<text x="913.39" y="668">send (express/lib/response.js:</text>
+</g>
+<g><title>(anonymous) (express/lib/request.js:469) [Express / HTTP middleware] 0.19%</title><rect x="911.39" y="640" width="2.23" height="15" fill="#9d755d"/>
+</g>
+<g><title>res.get (express/lib/response.js:702) [Express / HTTP middleware] 0.18%</title><rect x="911.39" y="624" width="2.12" height="15" fill="#9d755d"/>
+</g>
+<g><title>getHeader (node:_http_outgoing:907) [Node.js HTTP / net / streams] 0.16%</title><rect x="911.39" y="608" width="1.90" height="15" fill="#54a24b"/>
+</g>
+<g><title>app.&lt;computed&gt; (express/lib/application.js:472) [Express / HTTP middleware] 0.03%</title><rect x="913.62" y="640" width="0.33" height="15" fill="#9d755d"/>
+</g>
+<g><title>end (node:_http_outgoing:1278) [Node.js HTTP / net / streams] 13.19%</title><rect x="913.95" y="640" width="158.30" height="15" fill="#54a24b"/>
+<text x="915.95" y="652">end (node:_http_outgoing</text>
+</g>
+<g><title>Writable.uncork (node:internal/streams/writable:522) [Node.js HTTP / net / streams] 11.84%</title><rect x="914.17" y="624" width="142.12" height="15" fill="#54a24b"/>
+<text x="916.17" y="636">Writable.uncork (node</text>
+</g>
+<g><title>clearBuffer (node:internal/streams/writable:783) [Node.js HTTP / net / streams] 11.82%</title><rect x="914.17" y="608" width="141.79" height="15" fill="#54a24b"/>
+<text x="916.17" y="620">clearBuffer (node:int</text>
+</g>
+<g><title>doWrite (node:internal/streams/writable:626) [Node.js HTTP / net / streams] 11.70%</title><rect x="914.17" y="592" width="140.35" height="15" fill="#54a24b"/>
+<text x="916.17" y="604">doWrite (node:interna</text>
+</g>
+<g><title>Socket._writev (node:net:1330) [Node.js HTTP / net / streams] 11.70%</title><rect x="914.17" y="576" width="140.35" height="15" fill="#54a24b"/>
+<text x="916.17" y="588">Socket._writev (node:</text>
+</g>
+<g><title>Socket._writeGeneric (node:net:1293) [Node.js HTTP / net / streams] 11.69%</title><rect x="914.17" y="560" width="140.24" height="15" fill="#54a24b"/>
+<text x="916.17" y="572">Socket._writeGeneric </text>
+</g>
+<g><title>writevGeneric (node:internal/stream_base_commons:72) [Node.js HTTP / net / streams] 11.58%</title><rect x="914.28" y="544" width="139.00" height="15" fill="#54a24b"/>
+<text x="916.28" y="556">writevGeneric (node:i</text>
+</g>
+<g><title>afterWriteDispatched (node:internal/stream_base_commons:132) [Node.js HTTP / net / streams] 0.42%</title><rect x="914.28" y="528" width="5.07" height="15" fill="#54a24b"/>
+</g>
+<g><title>WritableState.onwrite (node:internal/streams/writable:351) [Node.js HTTP / net / streams] 0.35%</title><rect x="914.28" y="512" width="4.18" height="15" fill="#54a24b"/>
+</g>
+<g><title>onwrite (node:internal/streams/writable:654) [Node.js HTTP / net / streams] 0.25%</title><rect x="914.28" y="496" width="2.98" height="15" fill="#54a24b"/>
+</g>
+<g><title>nextTick (node:internal/process/task_queues:126) [Node.js HTTP / net / streams] 0.10%</title><rect x="914.39" y="480" width="1.23" height="15" fill="#54a24b"/>
+</g>
+<g><title>writev [V8 / native (program)] 10.58%</title><rect x="919.35" y="528" width="126.95" height="15" fill="#4c78a8"/>
+<text x="921.35" y="540">writev</text>
+</g>
+<g><title>_finish (node:_http_server:257) [Node.js HTTP / net / streams] 0.03%</title><rect x="1056.29" y="624" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>_finish (node:_http_outgoing:1380) [Node.js HTTP / net / streams] 0.03%</title><rect x="1056.29" y="608" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>maybePrepareFinalChunk (node:_http_outgoing:1165) [Node.js HTTP / net / streams] 0.32%</title><rect x="1056.62" y="624" width="3.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>_implicitHeader (node:_http_server:414) [Node.js HTTP / net / streams] 0.23%</title><rect x="1056.62" y="608" width="2.71" height="15" fill="#54a24b"/>
+</g>
+<g><title>writeHead (node:_http_server:419) [Node.js HTTP / net / streams] 0.22%</title><rect x="1056.62" y="592" width="2.60" height="15" fill="#54a24b"/>
+</g>
+<g><title>_storeHeader (node:_http_outgoing:493) [Node.js HTTP / net / streams] 0.11%</title><rect x="1056.62" y="576" width="1.38" height="15" fill="#54a24b"/>
+</g>
+<g><title>processHeader (node:_http_outgoing:637) [Node.js HTTP / net / streams] 0.04%</title><rect x="1056.62" y="560" width="0.48" height="15" fill="#54a24b"/>
+</g>
+<g><title>isUint8Array (node:internal/util/types:17) [Node.js HTTP / net / streams] 0.04%</title><rect x="1059.33" y="608" width="0.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>uncork (node:_http_outgoing:338) [Node.js HTTP / net / streams] 0.04%</title><rect x="1060.54" y="624" width="0.45" height="15" fill="#54a24b"/>
+</g>
+<g><title>write_ (node:_http_outgoing:1064) [Node.js HTTP / net / streams] 0.52%</title><rect x="1060.99" y="624" width="6.20" height="15" fill="#54a24b"/>
+</g>
+<g><title>_send (node:_http_outgoing:437) [Node.js HTTP / net / streams] 0.48%</title><rect x="1060.99" y="608" width="5.76" height="15" fill="#54a24b"/>
+</g>
+<g><title>_writeRaw (node:_http_outgoing:463) [Node.js HTTP / net / streams] 0.21%</title><rect x="1060.99" y="592" width="2.56" height="15" fill="#54a24b"/>
+</g>
+<g><title>Writable.write (node:internal/streams/writable:506) [Node.js HTTP / net / streams] 0.05%</title><rect x="1060.99" y="576" width="0.56" height="15" fill="#54a24b"/>
+</g>
+<g><title>_write (node:internal/streams/writable:452) [Node.js HTTP / net / streams] 0.03%</title><rect x="1060.99" y="560" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>_flushOutput (node:_http_outgoing:1424) [Node.js HTTP / net / streams] 0.16%</title><rect x="1061.54" y="576" width="1.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>Writable.write (node:internal/streams/writable:506) [Node.js HTTP / net / streams] 0.14%</title><rect x="1061.54" y="560" width="1.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>_write (node:internal/streams/writable:452) [Node.js HTTP / net / streams] 0.14%</title><rect x="1061.54" y="544" width="1.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>writeOrBuffer (node:internal/streams/writable:550) [Node.js HTTP / net / streams] 0.11%</title><rect x="1061.54" y="528" width="1.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>set (node:internal/streams/writable:261) [Node.js HTTP / net / streams] 0.09%</title><rect x="1061.54" y="512" width="1.11" height="15" fill="#54a24b"/>
+</g>
+<g><title>from (node:buffer:351) [Node.js HTTP / net / streams] 0.75%</title><rect x="1072.25" y="640" width="8.99" height="15" fill="#54a24b"/>
+</g>
+<g><title>fromString (node:buffer:585) [Node.js HTTP / net / streams] 0.73%</title><rect x="1072.25" y="624" width="8.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>fromStringFast (node:buffer:552) [Node.js HTTP / net / streams] 0.61%</title><rect x="1072.25" y="608" width="7.37" height="15" fill="#54a24b"/>
+</g>
+<g><title>createPool (node:buffer:195) [Node.js HTTP / net / streams] 0.17%</title><rect x="1072.59" y="592" width="2.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>createUnsafeAlignedBuffer (node:internal/buffer:1132) [Node.js HTTP / net / streams] 0.11%</title><rect x="1072.59" y="576" width="1.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>FastBuffer (node:internal/buffer:962) [Node.js HTTP / net / streams] 0.03%</title><rect x="1072.59" y="560" width="0.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>markAsUntransferable (node:internal/buffer:1089) [Node.js HTTP / net / streams] 0.05%</title><rect x="1073.93" y="576" width="0.55" height="15" fill="#54a24b"/>
+</g>
+<g><title>utf8Write (node:internal/buffer:990) [Node.js HTTP / net / streams] 0.36%</title><rect x="1074.61" y="592" width="4.35" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) [V8 / native (program)] 0.33%</title><rect x="1074.61" y="576" width="4.02" height="15" fill="#4c78a8"/>
+</g>
+<g><title>header (express/lib/response.js:671) [Express / HTTP middleware] 0.42%</title><rect x="1081.34" y="640" width="5.04" height="15" fill="#9d755d"/>
+</g>
+<g><title>contentType (mime-types/index.js:79) [Express / HTTP middleware] 0.05%</title><rect x="1081.34" y="624" width="0.65" height="15" fill="#9d755d"/>
+</g>
+<g><title>setHeader (node:_http_outgoing:806) [Node.js HTTP / net / streams] 0.23%</title><rect x="1081.99" y="624" width="2.76" height="15" fill="#54a24b"/>
+</g>
+<g><title>checkInvalidHeaderChar (node:_http_common:281) [Node.js HTTP / net / streams] 0.05%</title><rect x="1081.99" y="608" width="0.56" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrappedFn (node:internal/errors:542) [Node.js HTTP / net / streams] 0.08%</title><rect x="1082.55" y="608" width="0.99" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (node:_http_outgoing:742) [Node.js HTTP / net / streams] 0.08%</title><rect x="1082.55" y="592" width="0.99" height="15" fill="#54a24b"/>
+</g>
+<g><title>isValidHeaderName (node:_http_outgoing:753) [Node.js HTTP / net / streams] 0.07%</title><rect x="1082.55" y="576" width="0.87" height="15" fill="#54a24b"/>
+</g>
+<g><title>checkIsHttpToken (node:_http_common:243) [Node.js HTTP / net / streams] 0.06%</title><rect x="1082.55" y="560" width="0.76" height="15" fill="#54a24b"/>
+</g>
+<g><title>res.get (express/lib/response.js:702) [Express / HTTP middleware] 0.22%</title><rect x="1086.38" y="640" width="2.64" height="15" fill="#9d755d"/>
+</g>
+<g><title>getHeader (node:_http_outgoing:907) [Node.js HTTP / net / streams] 0.19%</title><rect x="1086.38" y="624" width="2.31" height="15" fill="#54a24b"/>
+</g>
+<g><title>setCharset (express/lib/utils.js:225) [Express / HTTP middleware] 1.37%</title><rect x="1089.02" y="640" width="16.47" height="15" fill="#9d755d"/>
+</g>
+<g><title>format (content-type/dist/index.js:35) [Express / HTTP middleware] 0.36%</title><rect x="1089.02" y="624" width="4.32" height="15" fill="#9d755d"/>
+</g>
+<g><title>qstring (content-type/dist/index.js:169) [Express / HTTP middleware] 0.05%</title><rect x="1089.02" y="608" width="0.66" height="15" fill="#9d755d"/>
+</g>
+<g><title>header (express/lib/response.js:671) [Express / HTTP middleware] 0.15%</title><rect x="1093.34" y="624" width="1.76" height="15" fill="#9d755d"/>
+</g>
+<g><title>contentType (mime-types/index.js:79) [Express / HTTP middleware] 0.08%</title><rect x="1093.34" y="608" width="1.00" height="15" fill="#9d755d"/>
+</g>
+<g><title>setHeader (node:_http_outgoing:806) [Node.js HTTP / net / streams] 0.05%</title><rect x="1094.34" y="608" width="0.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrappedFn (node:internal/errors:542) [Node.js HTTP / net / streams] 0.03%</title><rect x="1094.46" y="592" width="0.32" height="15" fill="#54a24b"/>
+</g>
+<g><title>(anonymous) (node:_http_outgoing:742) [Node.js HTTP / net / streams] 0.03%</title><rect x="1094.46" y="576" width="0.32" height="15" fill="#54a24b"/>
+</g>
+<g><title>isValidHeaderName (node:_http_outgoing:753) [Node.js HTTP / net / streams] 0.03%</title><rect x="1094.46" y="560" width="0.32" height="15" fill="#54a24b"/>
+</g>
+<g><title>checkIsHttpToken (node:_http_common:243) [Node.js HTTP / net / streams] 0.03%</title><rect x="1094.46" y="544" width="0.32" height="15" fill="#54a24b"/>
+</g>
+<g><title>parse (content-type/dist/index.js:54) [Express / HTTP middleware] 0.71%</title><rect x="1095.10" y="624" width="8.52" height="15" fill="#9d755d"/>
+</g>
+<g><title>parseParameters (content-type/dist/index.js:77) [Express / HTTP middleware] 0.27%</title><rect x="1095.10" y="608" width="3.22" height="15" fill="#9d755d"/>
+</g>
+<g><title>skipOWS (content-type/dist/index.js:143) [Express / HTTP middleware] 0.06%</title><rect x="1095.10" y="592" width="0.66" height="15" fill="#9d755d"/>
+</g>
+<g><title>skipValue (content-type/dist/index.js:129) [Express / HTTP middleware] 0.05%</title><rect x="1095.77" y="592" width="0.55" height="15" fill="#9d755d"/>
+</g>
+<g><title>skipValue (content-type/dist/index.js:129) [Express / HTTP middleware] 0.08%</title><rect x="1098.54" y="608" width="0.96" height="15" fill="#9d755d"/>
+</g>
+<g><title>trailingOWS (content-type/dist/index.js:157) [Express / HTTP middleware] 0.03%</title><rect x="1099.50" y="608" width="0.42" height="15" fill="#9d755d"/>
+</g>
+<g><title>stringify (express/lib/response.js:1026) [Express / HTTP middleware] 3.73%</title><rect x="1107.34" y="656" width="44.77" height="15" fill="#9d755d"/>
+<text x="1109.34" y="668">string</text>
+</g>
+<g><title>pickStreamingBody (@nestjs/core/router/router-execution-context.js:371) [NestJS framework] 0.99%</title><rect x="1161.78" y="704" width="11.94" height="15" fill="#e45756"/>
+</g>
+<g><title>isPlainObject (@nestjs/common/utils/shared.utils.js:3) [NestJS framework] 0.78%</title><rect x="1161.78" y="688" width="9.40" height="15" fill="#e45756"/>
+</g>
+<g><title>isStreamingBody (@nestjs/core/router/streaming-body.js:24) [NestJS framework] 0.12%</title><rect x="1171.19" y="688" width="1.44" height="15" fill="#e45756"/>
+</g>
+<g><title>isWebResponse (@nestjs/core/router/streaming-body.js:17) [NestJS framework] 0.08%</title><rect x="1171.30" y="672" width="0.99" height="15" fill="#e45756"/>
+</g>
+<g><title>releaseOnceResponseIsOver (@nestjs/core/router/router-execution-context.js:390) [NestJS framework] 0.03%</title><rect x="1173.72" y="704" width="0.34" height="15" fill="#e45756"/>
+</g>
+<g><title>(anonymous) (@nestjs/core/router/router-execution-context.js:94) [NestJS framework] 0.34%</title><rect x="1176.24" y="720" width="4.04" height="15" fill="#e45756"/>
+</g>
+<g><title>(anonymous) (@nestjs/core/router/router-execution-context.js:303) [NestJS framework] 0.24%</title><rect x="1176.24" y="704" width="2.90" height="15" fill="#e45756"/>
+</g>
+<g><title>transformToResult (@nestjs/core/router/router-response-controller.js:286) [NestJS framework] 0.05%</title><rect x="1176.35" y="688" width="0.65" height="15" fill="#e45756"/>
+</g>
+<g><title>isObservable (rxjs/dist/cjs/internal/util/isObservable.js:6) [NestJS framework] 0.03%</title><rect x="1176.35" y="672" width="0.34" height="15" fill="#e45756"/>
+</g>
+<g><title>(anonymous) (@nestjs/core/router/router-proxy.js:4) [NestJS framework] 0.05%</title><rect x="1180.28" y="720" width="0.55" height="15" fill="#e45756"/>
+</g>
+<g><title>deriveKey (pg/lib/crypto/utils.js:85) [Database driver] 0.03%</title><rect x="1180.83" y="720" width="0.33" height="15" fill="#eeca3b"/>
+</g>
+<g><title>deriveBits (node:internal/crypto/webcrypto:264) [Node.js HTTP / net / streams] 0.03%</title><rect x="1180.83" y="704" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>callSubtleCryptoMethod (node:internal/crypto/webcrypto:96) [Node.js HTTP / net / streams] 0.03%</title><rect x="1180.83" y="688" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>deriveBitsImpl (node:internal/crypto/webcrypto:268) [Node.js HTTP / net / streams] 0.03%</title><rect x="1180.83" y="672" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>pbkdf2DeriveBits (node:internal/crypto/pbkdf2:119) [Node.js HTTP / net / streams] 0.03%</title><rect x="1180.83" y="656" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>jobPromise (node:internal/crypto/util:960) [Node.js HTTP / net / streams] 0.03%</title><rect x="1180.83" y="640" width="0.33" height="15" fill="#54a24b"/>
+</g>
+<g><title>run [V8 / native (program)] 0.03%</title><rect x="1180.83" y="624" width="0.33" height="15" fill="#4c78a8"/>
+</g>
+<g><title>findPage (dist/users/users.controller.js:29) [Application code] 0.04%</title><rect x="1181.17" y="720" width="0.54" height="15" fill="#f58518"/>
+</g>
+<g><title>findPage (dist/users/users.service.js:33) [Application code] 0.06%</title><rect x="1181.71" y="720" width="0.77" height="15" fill="#f58518"/>
+</g>
+<g><title>shift (node:internal/fixed_queue:111) [Node.js HTTP / net / streams] 0.06%</title><rect x="1193.73" y="736" width="0.77" height="15" fill="#54a24b"/>
+</g>
+<g><title>shift (node:internal/fixed_queue:81) [Node.js HTTP / net / streams] 0.06%</title><rect x="1193.73" y="720" width="0.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>processTimers (node:internal/timers:603) [Node.js HTTP / net / streams] 0.05%</title><rect x="1199.33" y="752" width="0.56" height="15" fill="#54a24b"/>
+</g>
+<g><title>listOnTimeout (node:internal/timers:623) [Node.js HTTP / net / streams] 0.03%</title><rect x="1199.33" y="736" width="0.34" height="15" fill="#54a24b"/>
+</g>
+</svg>

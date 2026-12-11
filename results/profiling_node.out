@@ -1,0 +1,11 @@
+express health 3500: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+express user_by_id 1250: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+express list_users 800: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+express create_user 1000: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+express me 1000: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+nestjs health 3500: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+nestjs user_by_id 1250: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+nestjs list_users 800: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+nestjs create_user 1000: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+nestjs me 1000: 15.cpuprofile 16.cpuprofile measure.json measure.k6cpu measure.log measure.res.csv signal.log warmup.json warmup.k6cpu warmup.log warmup.res.csv 
+NODE PROFILING DONE

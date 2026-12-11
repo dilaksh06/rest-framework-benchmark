@@ -1,0 +1,127 @@
+framework,endpoint,layer,share_pct
+express,health,Node.js HTTP / net / streams,89.0948
+express,health,Express / HTTP middleware,59.2017
+express,health,Application code,42.0064
+express,health,V8 / native (program),37.3065
+express,health,Garbage collection,2.3263
+express,health,Profiler itself (inspector session),1.9444
+express,user_by_id,Node.js HTTP / net / streams,91.4874
+express,user_by_id,V8 / native (program),50.4592
+express,user_by_id,Express / HTTP middleware,38.8457
+express,user_by_id,Database driver,36.7467
+express,user_by_id,Application code,26.3941
+express,user_by_id,Profiler itself (inspector session),2.4328
+express,user_by_id,Garbage collection,1.2998
+express,list_users,Node.js HTTP / net / streams,93.2045
+express,list_users,Database driver,48.9998
+express,list_users,V8 / native (program),47.9243
+express,list_users,Express / HTTP middleware,33.7970
+express,list_users,Application code,27.0348
+express,list_users,Profiler itself (inspector session),1.9310
+express,list_users,Garbage collection,1.7098
+express,create_user,Node.js HTTP / net / streams,92.0977
+express,create_user,V8 / native (program),57.2514
+express,create_user,Express / HTTP middleware,43.6034
+express,create_user,Validation library,30.0080
+express,create_user,Database driver,18.4456
+express,create_user,Application code,16.0901
+express,create_user,Garbage collection,2.4442
+express,create_user,Profiler itself (inspector session),1.2673
+express,me,Node.js HTTP / net / streams,93.6083
+express,me,Express / HTTP middleware,58.9592
+express,me,Application code,52.2916
+express,me,V8 / native (program),51.6602
+express,me,JWT,33.0434
+express,me,Database driver,23.4660
+express,me,Profiler itself (inspector session),1.6824
+express,me,Garbage collection,1.5653
+express,me,Validation library,0.0119
+express,me,JSON (V8 built-in),0.0088
+nestjs,health,Node.js HTTP / net / streams,77.6623
+nestjs,health,Express / HTTP middleware,54.3860
+nestjs,health,NestJS framework,48.1145
+nestjs,health,V8 / native (program),32.2049
+nestjs,health,Garbage collection,2.6909
+nestjs,health,Profiler itself (inspector session),2.4671
+nestjs,user_by_id,Node.js HTTP / net / streams,88.7091
+nestjs,user_by_id,V8 / native (program),50.5069
+nestjs,user_by_id,Express / HTTP middleware,37.3331
+nestjs,user_by_id,NestJS framework,34.9023
+nestjs,user_by_id,Database driver,32.8055
+nestjs,user_by_id,Profiler itself (inspector session),3.9533
+nestjs,user_by_id,Garbage collection,2.0849
+nestjs,user_by_id,Application code,1.4927
+nestjs,list_users,Node.js HTTP / net / streams,91.9008
+nestjs,list_users,V8 / native (program),48.0888
+nestjs,list_users,Database driver,46.5765
+nestjs,list_users,Express / HTTP middleware,31.9663
+nestjs,list_users,NestJS framework,31.0338
+nestjs,list_users,Profiler itself (inspector session),2.3552
+nestjs,list_users,Garbage collection,1.8641
+nestjs,list_users,Application code,1.1417
+nestjs,create_user,Node.js HTTP / net / streams,88.1316
+nestjs,create_user,V8 / native (program),53.9165
+nestjs,create_user,NestJS framework,40.6111
+nestjs,create_user,Express / HTTP middleware,32.4848
+nestjs,create_user,Database driver,24.4814
+nestjs,create_user,Validation library,12.3698
+nestjs,create_user,Garbage collection,6.0188
+nestjs,create_user,Profiler itself (inspector session),2.1696
+nestjs,create_user,Application code,0.5584
+nestjs,me,Node.js HTTP / net / streams,83.3736
+nestjs,me,V8 / native (program),50.4213
+nestjs,me,JWT,33.6117
+nestjs,me,Database driver,22.6973
+nestjs,me,NestJS framework,22.6835
+nestjs,me,Express / HTTP middleware,22.6051
+nestjs,me,Profiler itself (inspector session),2.2929
+nestjs,me,Garbage collection,2.0062
+nestjs,me,Application code,1.6300
+fastapi,health,"HTTP server (Uvicorn, httptools)",66.0119
+fastapi,health,Starlette (ASGI toolkit),60.1016
+fastapi,health,FastAPI framework,50.6181
+fastapi,health,Python stdlib / other,39.6105
+fastapi,health,Event loop and C extensions (no Python frame),36.0542
+fastapi,health,JSON (stdlib),0.1016
+fastapi,health,Application code,0.0847
+fastapi,health,"Thread pool (sync dependencies, bcrypt)",0.0508
+fastapi,user_by_id,Starlette (ASGI toolkit),51.6775
+fastapi,user_by_id,FastAPI framework,39.5278
+fastapi,user_by_id,"HTTP server (Uvicorn, httptools)",28.0271
+fastapi,user_by_id,Database driver,26.2322
+fastapi,user_by_id,Event loop and C extensions (no Python frame),18.7629
+fastapi,user_by_id,Python stdlib / other,18.5973
+fastapi,user_by_id,"Thread pool (sync dependencies, bcrypt)",5.2050
+fastapi,user_by_id,Application code,4.1005
+fastapi,user_by_id,Validation / serialisation (Pydantic),1.4083
+fastapi,list_users,Starlette (ASGI toolkit),58.9093
+fastapi,list_users,FastAPI framework,52.6356
+fastapi,list_users,"HTTP server (Uvicorn, httptools)",31.8396
+fastapi,list_users,Event loop and C extensions (no Python frame),22.8467
+fastapi,list_users,Python stdlib / other,22.6341
+fastapi,list_users,Database driver,19.4592
+fastapi,list_users,Validation / serialisation (Pydantic),15.3881
+fastapi,list_users,Application code,9.6157
+fastapi,list_users,"Thread pool (sync dependencies, bcrypt)",3.4483
+fastapi,create_user,Starlette (ASGI toolkit),51.6133
+fastapi,create_user,FastAPI framework,43.4366
+fastapi,create_user,"HTTP server (Uvicorn, httptools)",28.8972
+fastapi,create_user,Database driver,22.7809
+fastapi,create_user,Python stdlib / other,21.2647
+fastapi,create_user,Event loop and C extensions (no Python frame),19.9300
+fastapi,create_user,Application code,9.5503
+fastapi,create_user,Validation library,9.4208
+fastapi,create_user,Validation / serialisation (Pydantic),7.2697
+fastapi,create_user,"Thread pool (sync dependencies, bcrypt)",3.6024
+fastapi,create_user,JSON (stdlib),1.5550
+fastapi,me,Starlette (ASGI toolkit),56.0083
+fastapi,me,FastAPI framework,44.1864
+fastapi,me,"HTTP server (Uvicorn, httptools)",30.3060
+fastapi,me,Python stdlib / other,20.0974
+fastapi,me,Database driver,19.8609
+fastapi,me,Event loop and C extensions (no Python frame),19.4298
+fastapi,me,JWT,11.0848
+fastapi,me,Application code,10.5563
+fastapi,me,"Thread pool (sync dependencies, bcrypt)",4.8261
+fastapi,me,JSON (stdlib),2.4757
+fastapi,me,Validation / serialisation (Pydantic),1.2239

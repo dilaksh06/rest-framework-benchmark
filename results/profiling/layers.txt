@@ -1,0 +1,186 @@
+
+Express.js GET /health: 210000 requests; measured API CPU 111 us/request in the profiled run (94 in the main experiment), sampled by the profiler 44
+   V8 / native (program)                              16.3 us/request   37.3 % of sampled
+   Node.js HTTP / net / streams                       15.2 us/request   34.8 % of sampled
+   Express / HTTP middleware                          10.2 us/request   23.3 % of sampled
+   Garbage collection                                  1.0 us/request    2.3 % of sampled
+   Profiler itself (inspector session)                 0.8 us/request    1.9 % of sampled
+   Application code                                    0.1 us/request    0.3 % of sampled
+   Not attributed by the profiler                     67.7 us/request  
+
+Express.js GET /users/:id: 75001 requests; measured API CPU 276 us/request in the profiled run (195 in the main experiment), sampled by the profiler 103
+   V8 / native (program)                              41.0 us/request   39.9 % of sampled
+   Node.js HTTP / net / streams                       24.9 us/request   24.2 % of sampled
+   Express / HTTP middleware                          17.9 us/request   17.4 % of sampled
+   Database driver                                    14.0 us/request   13.6 % of sampled
+   Profiler itself (inspector session)                 2.5 us/request    2.4 % of sampled
+   Garbage collection                                  1.3 us/request    1.3 % of sampled
+   Application code                                    1.1 us/request    1.1 % of sampled
+   Not attributed by the profiler                    173.2 us/request  
+
+Express.js GET /users?page=: 48001 requests; measured API CPU 391 us/request in the profiled run (269 in the main experiment), sampled by the profiler 220
+   V8 / native (program)                              79.7 us/request   36.2 % of sampled
+   Node.js HTTP / net / streams                       56.8 us/request   25.8 % of sampled
+   Database driver                                    44.1 us/request   20.0 % of sampled
+   Express / HTTP middleware                          29.9 us/request   13.6 % of sampled
+   Profiler itself (inspector session)                 4.3 us/request    1.9 % of sampled
+   Garbage collection                                  3.8 us/request    1.7 % of sampled
+   Application code                                    1.6 us/request    0.7 % of sampled
+   Not attributed by the profiler                    170.6 us/request  
+
+Express.js POST /users: 60001 requests; measured API CPU 418 us/request in the profiled run (294 in the main experiment), sampled by the profiler 273
+   Validation library                                 78.6 us/request   28.8 % of sampled
+   V8 / native (program)                              74.8 us/request   27.4 % of sampled
+   Node.js HTTP / net / streams                       45.2 us/request   16.6 % of sampled
+   Express / HTTP middleware                          43.9 us/request   16.1 % of sampled
+   Database driver                                    19.2 us/request    7.1 % of sampled
+   Garbage collection                                  6.7 us/request    2.4 % of sampled
+   Profiler itself (inspector session)                 3.5 us/request    1.3 % of sampled
+   Application code                                    0.8 us/request    0.3 % of sampled
+   Not attributed by the profiler                    144.8 us/request  
+
+Express.js GET /me: 60000 requests; measured API CPU 384 us/request in the profiled run (292 in the main experiment), sampled by the profiler 203
+   V8 / native (program)                              90.2 us/request   44.5 % of sampled
+   Node.js HTTP / net / streams                       53.1 us/request   26.2 % of sampled
+   Express / HTTP middleware                          19.9 us/request    9.8 % of sampled
+   Database driver                                    18.6 us/request    9.2 % of sampled
+   JWT                                                12.7 us/request    6.3 % of sampled
+   Profiler itself (inspector session)                 3.4 us/request    1.7 % of sampled
+   Garbage collection                                  3.2 us/request    1.6 % of sampled
+   Application code                                    1.5 us/request    0.7 % of sampled
+   Validation library                                  0.0 us/request    0.0 % of sampled
+   JSON (V8 built-in)                                  0.0 us/request    0.0 % of sampled
+   Not attributed by the profiler                    181.3 us/request  
+
+NestJS GET /health: 210000 requests; measured API CPU 124 us/request in the profiled run (108 in the main experiment), sampled by the profiler 54
+   Node.js HTTP / net / streams                       18.4 us/request   33.8 % of sampled
+   V8 / native (program)                              17.5 us/request   32.2 % of sampled
+   Express / HTTP middleware                          12.5 us/request   23.0 % of sampled
+   NestJS framework                                    3.2 us/request    5.8 % of sampled
+   Garbage collection                                  1.5 us/request    2.7 % of sampled
+   Profiler itself (inspector session)                 1.3 us/request    2.5 % of sampled
+   Not attributed by the profiler                     69.2 us/request  
+
+NestJS GET /users/:id: 75001 requests; measured API CPU 283 us/request in the profiled run (215 in the main experiment), sampled by the profiler 97
+   V8 / native (program)                              38.1 us/request   39.5 % of sampled
+   Node.js HTTP / net / streams                       19.2 us/request   19.9 % of sampled
+   Express / HTTP middleware                          16.5 us/request   17.1 % of sampled
+   Database driver                                    11.5 us/request   11.9 % of sampled
+   NestJS framework                                    4.7 us/request    4.8 % of sampled
+   Profiler itself (inspector session)                 3.8 us/request    4.0 % of sampled
+   Garbage collection                                  2.0 us/request    2.1 % of sampled
+   Application code                                    0.7 us/request    0.7 % of sampled
+   Not attributed by the profiler                    186.8 us/request  
+
+NestJS GET /users?page=: 48001 requests; measured API CPU 409 us/request in the profiled run (290 in the main experiment), sampled by the profiler 240
+   V8 / native (program)                              84.8 us/request   35.4 % of sampled
+   Node.js HTTP / net / streams                       57.2 us/request   23.9 % of sampled
+   Database driver                                    45.3 us/request   18.9 % of sampled
+   Express / HTTP middleware                          32.1 us/request   13.4 % of sampled
+   NestJS framework                                    8.7 us/request    3.6 % of sampled
+   Profiler itself (inspector session)                 5.6 us/request    2.4 % of sampled
+   Garbage collection                                  4.5 us/request    1.9 % of sampled
+   Application code                                    1.4 us/request    0.6 % of sampled
+   Not attributed by the profiler                    169.8 us/request  
+
+NestJS POST /users: 59767 requests; measured API CPU 431 us/request in the profiled run (270 in the main experiment), sampled by the profiler 249
+   V8 / native (program)                              73.9 us/request   29.7 % of sampled
+   Node.js HTTP / net / streams                       46.9 us/request   18.8 % of sampled
+   Express / HTTP middleware                          39.0 us/request   15.6 % of sampled
+   Validation library                                 30.7 us/request   12.3 % of sampled
+   Database driver                                    23.1 us/request    9.3 % of sampled
+   Garbage collection                                 15.0 us/request    6.0 % of sampled
+   NestJS framework                                   14.5 us/request    5.8 % of sampled
+   Profiler itself (inspector session)                 5.4 us/request    2.2 % of sampled
+   Application code                                    0.7 us/request    0.3 % of sampled
+   Not attributed by the profiler                    181.7 us/request  
+
+NestJS GET /me: 60001 requests; measured API CPU 407 us/request in the profiled run (312 in the main experiment), sampled by the profiler 219
+   V8 / native (program)                              93.2 us/request   42.6 % of sampled
+   Node.js HTTP / net / streams                       51.1 us/request   23.4 % of sampled
+   Express / HTTP middleware                          20.2 us/request    9.3 % of sampled
+   JWT                                                18.2 us/request    8.3 % of sampled
+   Database driver                                    18.0 us/request    8.2 % of sampled
+   NestJS framework                                    7.8 us/request    3.6 % of sampled
+   Profiler itself (inspector session)                 5.0 us/request    2.3 % of sampled
+   Garbage collection                                  4.4 us/request    2.0 % of sampled
+   Application code                                    0.9 us/request    0.4 % of sampled
+   Not attributed by the profiler                    188.3 us/request  
+
+FastAPI GET /health: 210001 requests; measured API CPU 240 us/request in the profiled run (232 in the main experiment), sampled by the profiler 112
+   HTTP server (Uvicorn, httptools)                   57.0 us/request   50.7 % of sampled
+   FastAPI framework                                  32.2 us/request   28.7 % of sampled
+   Starlette (ASGI toolkit)                           18.0 us/request   16.0 % of sampled
+   Python stdlib / other                               5.0 us/request    4.5 % of sampled
+   JSON (stdlib)                                       0.1 us/request    0.1 % of sampled
+   Application code                                    0.1 us/request    0.1 % of sampled
+   Not attributed by the profiler                    127.6 us/request  
+
+FastAPI GET /users/:id: 75001 requests; measured API CPU 604 us/request in the profiled run (596 in the main experiment), sampled by the profiler 386
+   FastAPI framework                                  95.9 us/request   24.8 % of sampled
+   Database driver                                    93.6 us/request   24.2 % of sampled
+   Starlette (ASGI toolkit)                           79.4 us/request   20.5 % of sampled
+   HTTP server (Uvicorn, httptools)                   77.2 us/request   20.0 % of sampled
+   Event loop and C extensions (no Python frame)      11.7 us/request    3.0 % of sampled
+   Thread pool (sync dependencies, bcrypt)             9.3 us/request    2.4 % of sampled
+   Python stdlib / other                               8.3 us/request    2.2 % of sampled
+   Validation / serialisation (Pydantic)               5.4 us/request    1.4 % of sampled
+   Application code                                    5.3 us/request    1.4 % of sampled
+   Not attributed by the profiler                    217.6 us/request  
+
+FastAPI GET /users?page=: 48001 requests; measured API CPU 832 us/request in the profiled run (818 in the main experiment), sampled by the profiler 549
+   FastAPI framework                                 112.7 us/request   20.5 % of sampled
+   Database driver                                    97.2 us/request   17.7 % of sampled
+   HTTP server (Uvicorn, httptools)                   94.0 us/request   17.1 % of sampled
+   Validation / serialisation (Pydantic)              84.4 us/request   15.4 % of sampled
+   Starlette (ASGI toolkit)                           84.0 us/request   15.3 % of sampled
+   Application code                                   42.9 us/request    7.8 % of sampled
+   Event loop and C extensions (no Python frame)      13.6 us/request    2.5 % of sampled
+   Python stdlib / other                              10.6 us/request    1.9 % of sampled
+   Thread pool (sync dependencies, bcrypt)             9.2 us/request    1.7 % of sampled
+   Not attributed by the profiler                    283.1 us/request  
+
+FastAPI POST /users: 60001 requests; measured API CPU 788 us/request in the profiled run (764 in the main experiment), sampled by the profiler 514
+   Database driver                                   105.3 us/request   20.5 % of sampled
+   FastAPI framework                                 104.2 us/request   20.3 % of sampled
+   Starlette (ASGI toolkit)                           99.3 us/request   19.3 % of sampled
+   HTTP server (Uvicorn, httptools)                   89.8 us/request   17.5 % of sampled
+   Validation library                                 45.9 us/request    8.9 % of sampled
+   Python stdlib / other                              21.1 us/request    4.1 % of sampled
+   Event loop and C extensions (no Python frame)      16.8 us/request    3.3 % of sampled
+   Validation / serialisation (Pydantic)              11.0 us/request    2.1 % of sampled
+   Thread pool (sync dependencies, bcrypt)             8.3 us/request    1.6 % of sampled
+   Application code                                    6.9 us/request    1.3 % of sampled
+   JSON (stdlib)                                       5.8 us/request    1.1 % of sampled
+   Not attributed by the profiler                    273.3 us/request  
+
+FastAPI GET /me: 60001 requests; measured API CPU 757 us/request in the profiled run (757 in the main experiment), sampled by the profiler 479
+   FastAPI framework                                 120.7 us/request   25.2 % of sampled
+   Database driver                                    87.0 us/request   18.2 % of sampled
+   Starlette (ASGI toolkit)                           84.9 us/request   17.7 % of sampled
+   HTTP server (Uvicorn, httptools)                   84.6 us/request   17.6 % of sampled
+   JWT                                                42.0 us/request    8.8 % of sampled
+   Python stdlib / other                              13.7 us/request    2.9 % of sampled
+   Event loop and C extensions (no Python frame)      12.1 us/request    2.5 % of sampled
+   Thread pool (sync dependencies, bcrypt)            10.5 us/request    2.2 % of sampled
+   JSON (stdlib)                                      10.0 us/request    2.1 % of sampled
+   Application code                                    7.9 us/request    1.7 % of sampled
+   Validation / serialisation (Pydantic)               5.9 us/request    1.2 % of sampled
+   Not attributed by the profiler                    277.7 us/request  
+
+py-spy samples removed as not CPU work:
+   results/profiling/fastapi/create_user/pyspy_raw.txt: 159591 (blocking wait)
+   results/profiling/fastapi/create_user/pyspy_raw.txt: 21181 (event loop leaf: epoll wait or C code, not separable)
+   results/profiling/fastapi/create_user/pyspy_raw.txt: 29997 (not a worker process (supervisor, resource tracker))
+   results/profiling/fastapi/health/pyspy_raw.txt: 28335 (blocking wait)
+   results/profiling/fastapi/health/pyspy_raw.txt: 22422 (event loop leaf: epoll wait or C code, not separable)
+   results/profiling/fastapi/health/pyspy_raw.txt: 29993 (not a worker process (supervisor, resource tracker))
+   results/profiling/fastapi/list_users/pyspy_raw.txt: 101396 (blocking wait)
+   results/profiling/fastapi/list_users/pyspy_raw.txt: 22643 (event loop leaf: epoll wait or C code, not separable)
+   results/profiling/fastapi/list_users/pyspy_raw.txt: 29996 (not a worker process (supervisor, resource tracker))
+   results/profiling/fastapi/me/pyspy_raw.txt: 111264 (blocking wait)
+   results/profiling/fastapi/me/pyspy_raw.txt: 21564 (event loop leaf: epoll wait or C code, not separable)
+   results/profiling/fastapi/me/pyspy_raw.txt: 29993 (not a worker process (supervisor, resource tracker))
+   results/profiling/fastapi/user_by_id/pyspy_raw.txt: 237711 (blocking wait)
+   results/profiling/fastapi/user_by_id/pyspy_raw.txt: 21999 (event loop leaf: epoll wait or C code, not separable)
+   results/profiling/fastapi/user_by_id/pyspy_raw.txt: 29992 (not a worker process (supervisor, resource tracker))

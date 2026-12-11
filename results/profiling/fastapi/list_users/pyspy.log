@@ -1,0 +1,4 @@
+py-spy> Sampling process 250 times a second for 60 seconds. Press Control-C to exit.
+
+py-spy> Wrote raw flamegraph data to 'results/profiling/fastapi/list_users/pyspy_raw.txt'. Samples: 160618 Errors: 891
+py-spy> You can use the flamegraph.pl script from https://github.com/brendangregg/flamegraph to generate a SVG

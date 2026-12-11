@@ -1,0 +1,140 @@
+framework,endpoint,layer,sampled_us,share_pct,us_per_req
+express,health,V8 / native (program),3422529,37.3065,16.2978
+express,health,Node.js HTTP / net / streams,3197143,34.8497,15.2245
+express,health,Express / HTTP middleware,2138582,23.3111,10.1837
+express,health,Garbage collection,213418,2.3263,1.0163
+express,health,Profiler itself (inspector session),178384,1.9444,0.8494
+express,health,Application code,24025,0.2619,0.1144
+express,health,Not attributed by the profiler,0,nan,67.6687
+express,user_by_id,V8 / native (program),3074056,39.9213,40.9869
+express,user_by_id,Node.js HTTP / net / streams,1866962,24.2453,24.8925
+express,user_by_id,Express / HTTP middleware,1339554,17.3961,17.8605
+express,user_by_id,Database driver,1050046,13.6364,14.0004
+express,user_by_id,Profiler itself (inspector session),187332,2.4328,2.4977
+express,user_by_id,Garbage collection,100092,1.2998,1.3345
+express,user_by_id,Application code,82249,1.0681,1.0966
+express,user_by_id,Not attributed by the profiler,0,nan,173.1823
+express,list_users,V8 / native (program),3826994,36.2244,79.7274
+express,list_users,Node.js HTTP / net / streams,2726422,25.8070,56.7993
+express,list_users,Database driver,2116562,20.0343,44.0941
+express,list_users,Express / HTTP middleware,1434363,13.5770,29.8819
+express,list_users,Profiler itself (inspector session),204008,1.9310,4.2501
+express,list_users,Garbage collection,180630,1.7098,3.7630
+express,list_users,Application code,75693,0.7165,1.5769
+express,list_users,Not attributed by the profiler,0,nan,170.6210
+express,create_user,Validation library,4716726,28.8311,78.6108
+express,create_user,V8 / native (program),4490648,27.4492,74.8429
+express,create_user,Node.js HTTP / net / streams,2711087,16.5716,45.1840
+express,create_user,Express / HTTP middleware,2631205,16.0833,43.8527
+express,create_user,Database driver,1154855,7.0591,19.2473
+express,create_user,Garbage collection,399867,2.4442,6.6643
+express,create_user,Profiler itself (inspector session),207320,1.2673,3.4553
+express,create_user,Application code,48119,0.2941,0.8020
+express,create_user,Not attributed by the profiler,0,nan,144.8452
+express,me,V8 / native (program),5411691,44.5162,90.1949
+express,me,Node.js HTTP / net / streams,3183394,26.1864,53.0566
+express,me,Express / HTTP middleware,1196973,9.8462,19.9495
+express,me,Database driver,1117087,9.1891,18.6181
+express,me,JWT,762720,6.2741,12.7120
+express,me,Profiler itself (inspector session),204526,1.6824,3.4088
+express,me,Garbage collection,190288,1.5653,3.1715
+express,me,Application code,87479,0.7196,1.4580
+express,me,Validation library,1450,0.0119,0.0242
+express,me,JSON (V8 built-in),1067,0.0088,0.0178
+express,me,Not attributed by the profiler,0,nan,181.3012
+nestjs,health,Node.js HTTP / net / streams,3853906,33.8021,18.3519
+nestjs,health,V8 / native (program),3671803,32.2049,17.4848
+nestjs,health,Express / HTTP middleware,2623689,23.0120,12.4938
+nestjs,health,NestJS framework,663901,5.8230,3.1614
+nestjs,health,Garbage collection,306801,2.6909,1.4610
+nestjs,health,Profiler itself (inspector session),281283,2.4671,1.3394
+nestjs,health,Not attributed by the profiler,0,nan,69.2145
+nestjs,user_by_id,V8 / native (program),2857964,39.4753,38.1057
+nestjs,user_by_id,Node.js HTTP / net / streams,1442172,19.9198,19.2287
+nestjs,user_by_id,Express / HTTP middleware,1237605,17.0943,16.5012
+nestjs,user_by_id,Database driver,862523,11.9135,11.5002
+nestjs,user_by_id,NestJS framework,349577,4.8285,4.6610
+nestjs,user_by_id,Profiler itself (inspector session),286211,3.9533,3.8161
+nestjs,user_by_id,Garbage collection,150946,2.0849,2.0126
+nestjs,user_by_id,Application code,52889,0.7305,0.7052
+nestjs,user_by_id,Not attributed by the profiler,0,nan,186.8037
+nestjs,list_users,V8 / native (program),4069906,35.3862,84.7879
+nestjs,list_users,Node.js HTTP / net / streams,2747503,23.8884,57.2385
+nestjs,list_users,Database driver,2172443,18.8885,45.2583
+nestjs,list_users,Express / HTTP middleware,1542799,13.4140,32.1410
+nestjs,list_users,NestJS framework,415911,3.6162,8.6646
+nestjs,list_users,Profiler itself (inspector session),270876,2.3552,5.6431
+nestjs,list_users,Garbage collection,214399,1.8641,4.4666
+nestjs,list_users,Application code,67564,0.5874,1.4076
+nestjs,list_users,Not attributed by the profiler,0,nan,169.7990
+nestjs,create_user,V8 / native (program),4418967,29.6570,73.9366
+nestjs,create_user,Node.js HTTP / net / streams,2805291,18.8271,46.9371
+nestjs,create_user,Express / HTTP middleware,2328464,15.6270,38.9590
+nestjs,create_user,Validation library,1835702,12.3199,30.7143
+nestjs,create_user,Database driver,1383363,9.2842,23.1459
+nestjs,create_user,Garbage collection,896821,6.0188,15.0053
+nestjs,create_user,NestJS framework,866243,5.8136,14.4937
+nestjs,create_user,Profiler itself (inspector session),323282,2.1696,5.4090
+nestjs,create_user,Application code,42113,0.2826,0.7046
+nestjs,create_user,Not attributed by the profiler,0,nan,181.6971
+nestjs,me,V8 / native (program),5594449,42.6181,93.2393
+nestjs,me,Node.js HTTP / net / streams,3065418,23.3521,51.0894
+nestjs,me,Express / HTTP middleware,1214710,9.2536,20.2448
+nestjs,me,JWT,1089315,8.2983,18.1549
+nestjs,me,Database driver,1078027,8.2123,17.9668
+nestjs,me,NestJS framework,467529,3.5616,7.7920
+nestjs,me,Profiler itself (inspector session),300987,2.2929,5.0164
+nestjs,me,Garbage collection,263349,2.0062,4.3891
+nestjs,me,Application code,53138,0.4048,0.8856
+nestjs,me,Not attributed by the profiler,0,nan,188.3442
+fastapi,health,"HTTP server (Uvicorn, httptools)",11976000,50.7028,57.0283
+fastapi,health,FastAPI framework,6772000,28.6706,32.2475
+fastapi,health,Starlette (ASGI toolkit),3776000,15.9865,17.9809
+fastapi,health,Python stdlib / other,1052000,4.4539,5.0095
+fastapi,health,JSON (stdlib),24000,0.1016,0.1143
+fastapi,health,Application code,20000,0.0847,0.0952
+fastapi,health,Not attributed by the profiler,0,nan,127.6343
+fastapi,user_by_id,FastAPI framework,7196000,24.8378,95.9454
+fastapi,user_by_id,Database driver,7020000,24.2303,93.5988
+fastapi,user_by_id,Starlette (ASGI toolkit),5952000,20.5440,79.3589
+fastapi,user_by_id,"HTTP server (Uvicorn, httptools)",5792000,19.9917,77.2256
+fastapi,user_by_id,Event loop and C extensions (no Python frame),880000,3.0374,11.7332
+fastapi,user_by_id,"Thread pool (sync dependencies, bcrypt)",700000,2.4161,9.3332
+fastapi,user_by_id,Python stdlib / other,624000,2.1538,8.3199
+fastapi,user_by_id,Validation / serialisation (Pydantic),408000,1.4083,5.4399
+fastapi,user_by_id,Application code,400000,1.3806,5.3333
+fastapi,user_by_id,Not attributed by the profiler,0,nan,217.6338
+fastapi,list_users,FastAPI framework,5408000,20.5377,112.6643
+fastapi,list_users,Database driver,4668000,17.7275,97.2480
+fastapi,list_users,"HTTP server (Uvicorn, httptools)",4512000,17.1350,93.9980
+fastapi,list_users,Validation / serialisation (Pydantic),4052000,15.3881,84.4149
+fastapi,list_users,Starlette (ASGI toolkit),4032000,15.3122,83.9983
+fastapi,list_users,Application code,2060000,7.8232,42.9158
+fastapi,list_users,Event loop and C extensions (no Python frame),652000,2.4761,13.5831
+fastapi,list_users,Python stdlib / other,508000,1.9292,10.5831
+fastapi,list_users,"Thread pool (sync dependencies, bcrypt)",440000,1.6710,9.1665
+fastapi,list_users,Not attributed by the profiler,0,nan,283.0617
+fastapi,create_user,Database driver,6320000,20.4743,105.3316
+fastapi,create_user,FastAPI framework,6252000,20.2540,104.1983
+fastapi,create_user,Starlette (ASGI toolkit),5956000,19.2951,99.2650
+fastapi,create_user,"HTTP server (Uvicorn, httptools)",5388000,17.4550,89.7985
+fastapi,create_user,Validation library,2756000,8.9283,45.9326
+fastapi,create_user,Python stdlib / other,1268000,4.1078,21.1330
+fastapi,create_user,Event loop and C extensions (no Python frame),1008000,3.2655,16.7997
+fastapi,create_user,Validation / serialisation (Pydantic),660000,2.1381,10.9998
+fastapi,create_user,"Thread pool (sync dependencies, bcrypt)",496000,1.6068,8.2665
+fastapi,create_user,Application code,416000,1.3477,6.9332
+fastapi,create_user,JSON (stdlib),348000,1.1274,5.7999
+fastapi,create_user,Not attributed by the profiler,0,nan,273.3306
+fastapi,me,FastAPI framework,7244000,25.1878,120.7313
+fastapi,me,Database driver,5220000,18.1502,86.9986
+fastapi,me,Starlette (ASGI toolkit),5096000,17.7191,84.9319
+fastapi,me,"HTTP server (Uvicorn, httptools)",5076000,17.6495,84.5986
+fastapi,me,JWT,2520000,8.7622,41.9993
+fastapi,me,Python stdlib / other,824000,2.8651,13.7331
+fastapi,me,Event loop and C extensions (no Python frame),724000,2.5174,12.0665
+fastapi,me,"Thread pool (sync dependencies, bcrypt)",628000,2.1836,10.4665
+fastapi,me,JSON (stdlib),600000,2.0862,9.9998
+fastapi,me,Application code,476000,1.6551,7.9332
+fastapi,me,Validation / serialisation (Pydantic),352000,1.2239,5.8666
+fastapi,me,Not attributed by the profiler,0,nan,277.6845

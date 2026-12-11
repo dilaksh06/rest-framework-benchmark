@@ -1,0 +1,16 @@
+framework,endpoint,requests,sampled_us_per_req,measured_cpu_us_per_req_profiled_run,measured_cpu_us_per_req_main_50pct
+express,health,210000,43.6861,111.3548,94.0000
+express,user_by_id,75001,102.6692,275.8515,195.0000
+express,list_users,48001,220.0927,390.7138,269.0000
+express,create_user,60001,272.6592,417.5044,294.0000
+express,me,60000,202.6113,383.9124,292.0000
+nestjs,health,210000,54.2923,123.5068,108.0000
+nestjs,user_by_id,75001,96.5305,283.3342,215.0000
+nestjs,list_users,48001,239.6075,409.4065,290.0000
+nestjs,create_user,59767,249.3056,431.0027,270.0000
+nestjs,me,60001,218.7784,407.1226,312.0000
+fastapi,health,210001,112.4757,240.1100,232.0000
+fastapi,user_by_id,75001,386.2882,603.9220,596.0000
+fastapi,list_users,48001,548.5719,831.6336,818.0000
+fastapi,create_user,60001,514.4581,787.7887,764.0000
+fastapi,me,60001,479.3253,757.0098,757.0000

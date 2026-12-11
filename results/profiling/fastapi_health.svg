@@ -1,0 +1,1630 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="528" font-family="Verdana" font-size="11">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="14" text-anchor="middle" font-size="13">FastAPI - GET /health (23620000 samples)</text>
+<g><title>&lt;module&gt; (&lt;string&gt;:1) [Python stdlib / other] 36.05%</title><rect x="0.00" y="512" width="432.65" height="15" fill="#e45756"/>
+<text x="2.00" y="524">&lt;module&gt; (&lt;string&gt;:1)</text>
+</g>
+<g><title>spawn_main (multiprocessing/spawn.py:122) [Python stdlib / other] 36.05%</title><rect x="0.00" y="496" width="432.65" height="15" fill="#e45756"/>
+<text x="2.00" y="508">spawn_main (multiprocessing/spawn.py:122)</text>
+</g>
+<g><title>_main (multiprocessing/spawn.py:135) [Python stdlib / other] 36.05%</title><rect x="0.00" y="480" width="432.65" height="15" fill="#e45756"/>
+<text x="2.00" y="492">_main (multiprocessing/spawn.py:135)</text>
+</g>
+<g><title>BaseProcess._bootstrap (multiprocessing/process.py:320) [Python stdlib / other] 36.05%</title><rect x="0.00" y="464" width="432.65" height="15" fill="#e45756"/>
+<text x="2.00" y="476">BaseProcess._bootstrap (multiprocessing/process.py:320)</text>
+</g>
+<g><title>BaseProcess.run (multiprocessing/process.py:108) [Python stdlib / other] 36.05%</title><rect x="0.00" y="448" width="432.65" height="15" fill="#e45756"/>
+<text x="2.00" y="460">BaseProcess.run (multiprocessing/process.py:108)</text>
+</g>
+<g><title>subprocess_started (uvicorn/_subprocess.py:80) [HTTP server (Uvicorn, httptools)] 36.05%</title><rect x="0.00" y="432" width="432.65" height="15" fill="#f58518"/>
+<text x="2.00" y="444">subprocess_started (uvicorn/_subprocess.py:80)</text>
+</g>
+<g><title>Process.target (uvicorn/supervisors/multiprocess.py:77) [HTTP server (Uvicorn, httptools)] 36.05%</title><rect x="0.00" y="416" width="432.65" height="15" fill="#f58518"/>
+<text x="2.00" y="428">Process.target (uvicorn/supervisors/multiprocess.py:77)</text>
+</g>
+<g><title>Server.run (uvicorn/server.py:86) [HTTP server (Uvicorn, httptools)] 36.05%</title><rect x="0.00" y="400" width="432.65" height="15" fill="#f58518"/>
+<text x="2.00" y="412">Server.run (uvicorn/server.py:86)</text>
+</g>
+<g><title>run (asyncio/runners.py:205) [Event loop and C extensions (no Python frame)] 36.05%</title><rect x="0.00" y="384" width="432.65" height="15" fill="#eeca3b"/>
+<text x="2.00" y="396">run (asyncio/runners.py:205)</text>
+</g>
+<g><title>Runner.run (asyncio/runners.py:128) [Event loop and C extensions (no Python frame)] 36.05%</title><rect x="0.00" y="368" width="432.65" height="15" fill="#eeca3b"/>
+<text x="2.00" y="380">Runner.run (asyncio/runners.py:128)</text>
+</g>
+<g><title>HttpToolsProtocol._start_asgi_task (uvicorn/protocols/http/httptools_impl.py:301) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="0.00" y="352" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol._start_asgi_task (uvicorn/protocols/http/httptools_impl.py:307) [HTTP server (Uvicorn, httptools)] 0.44%</title><rect x="0.81" y="352" width="5.28" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol._start_asgi_task (uvicorn/protocols/http/httptools_impl.py:308) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="6.10" y="352" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol._start_asgi_task (uvicorn/protocols/http/httptools_impl.py:309) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="6.50" y="352" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.data_received (uvicorn/protocols/http/httptools_impl.py:170) [HTTP server (Uvicorn, httptools)] 0.08%</title><rect x="7.32" y="352" width="1.02" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.data_received (uvicorn/protocols/http/httptools_impl.py:173) [HTTP server (Uvicorn, httptools)] 13.55%</title><rect x="8.33" y="352" width="162.57" height="15" fill="#f58518"/>
+<text x="10.33" y="364">HttpToolsProtocol.data_re</text>
+</g>
+<g><title>HttpToolsProtocol._unset_keepalive_if_required (uvicorn/protocols/http/httptools_impl.py:139) [HTTP server (Uvicorn, httptools)] 0.36%</title><rect x="8.33" y="336" width="4.27" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol._unset_keepalive_if_required (uvicorn/protocols/http/httptools_impl.py:140) [HTTP server (Uvicorn, httptools)] 0.10%</title><rect x="12.60" y="336" width="1.22" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_header (uvicorn/protocols/http/httptools_impl.py:242) [HTTP server (Uvicorn, httptools)] 0.22%</title><rect x="13.82" y="336" width="2.64" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_header (uvicorn/protocols/http/httptools_impl.py:244) [HTTP server (Uvicorn, httptools)] 0.14%</title><rect x="16.46" y="336" width="1.63" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_header (uvicorn/protocols/http/httptools_impl.py:245) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="18.09" y="336" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_header (uvicorn/protocols/http/httptools_impl.py:247) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="18.49" y="336" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:250) [HTTP server (Uvicorn, httptools)] 0.91%</title><rect x="18.90" y="336" width="10.97" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:251) [HTTP server (Uvicorn, httptools)] 0.15%</title><rect x="29.87" y="336" width="1.83" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:252) [HTTP server (Uvicorn, httptools)] 0.59%</title><rect x="31.70" y="336" width="7.11" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:253) [HTTP server (Uvicorn, httptools)] 0.10%</title><rect x="38.81" y="336" width="1.22" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:255) [HTTP server (Uvicorn, httptools)] 0.08%</title><rect x="40.03" y="336" width="1.02" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:257) [HTTP server (Uvicorn, httptools)] 0.97%</title><rect x="41.05" y="336" width="11.58" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:258) [HTTP server (Uvicorn, httptools)] 0.22%</title><rect x="52.63" y="336" width="2.64" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:259) [HTTP server (Uvicorn, httptools)] 0.10%</title><rect x="55.28" y="336" width="1.22" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:260) [HTTP server (Uvicorn, httptools)] 0.17%</title><rect x="56.49" y="336" width="2.03" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:262) [HTTP server (Uvicorn, httptools)] 0.12%</title><rect x="58.53" y="336" width="1.42" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:263) [HTTP server (Uvicorn, httptools)] 0.39%</title><rect x="59.95" y="336" width="4.67" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:264) [HTTP server (Uvicorn, httptools)] 0.30%</title><rect x="64.62" y="336" width="3.66" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:266) [HTTP server (Uvicorn, httptools)] 0.12%</title><rect x="68.48" y="336" width="1.42" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.59%</title><rect x="70.52" y="336" width="7.11" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:287) [HTTP server (Uvicorn, httptools)] 0.69%</title><rect x="78.24" y="336" width="8.33" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:289) [HTTP server (Uvicorn, httptools)] 0.22%</title><rect x="86.77" y="336" width="2.64" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:290) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="89.42" y="336" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="89.82" y="336" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.run_asgi (uvicorn/protocols/http/httptools_impl.py:418) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="172.13" y="352" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.run_asgi (uvicorn/protocols/http/httptools_impl.py:420) [HTTP server (Uvicorn, httptools)] 21.61%</title><rect x="172.73" y="352" width="259.31" height="15" fill="#f58518"/>
+<text x="174.73" y="364">RequestResponseCycle.run_asgi (uvicorn/</text>
+</g>
+<g><title>ProxyHeadersMiddleware.__call__ (uvicorn/middleware/proxy_headers.py:35) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="173.14" y="336" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>ProxyHeadersMiddleware.__call__ (uvicorn/middleware/proxy_headers.py:63) [HTTP server (Uvicorn, httptools)] 20.61%</title><rect x="173.75" y="336" width="247.32" height="15" fill="#f58518"/>
+<text x="175.75" y="348">ProxyHeadersMiddleware.__call__ (uvico</text>
+</g>
+<g><title>FastAPI.__call__ (fastapi/applications.py:1205) [FastAPI framework] 0.44%</title><rect x="173.75" y="320" width="5.28" height="15" fill="#54a24b"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="174.16" y="304" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.12%</title><rect x="175.38" y="304" width="1.42" height="15" fill="#f58518"/>
+</g>
+<g><title>FastAPI.__call__ (fastapi/applications.py:1222) [FastAPI framework] 0.75%</title><rect x="179.03" y="320" width="8.94" height="15" fill="#54a24b"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:194) [FastAPI framework] 0.12%</title><rect x="179.44" y="304" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="179.44" y="288" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="180.05" y="288" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>FastAPI.__call__ (fastapi/applications.py:1224) [FastAPI framework] 17.17%</title><rect x="187.98" y="320" width="206.06" height="15" fill="#54a24b"/>
+<text x="189.98" y="332">FastAPI.__call__ (fastapi/appli</text>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="188.18" y="304" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:189) [FastAPI framework] 0.10%</title><rect x="188.79" y="304" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:190) [FastAPI framework] 0.05%</title><rect x="190.01" y="304" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:191) [FastAPI framework] 0.03%</title><rect x="190.62" y="304" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:194) [FastAPI framework] 3.10%</title><rect x="191.23" y="304" width="37.19" height="15" fill="#54a24b"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:257) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="191.23" y="288" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:263) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="192.04" y="288" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:264) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="192.65" y="288" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.58%</title><rect x="194.28" y="288" width="6.91" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:287) [HTTP server (Uvicorn, httptools)] 0.42%</title><rect x="201.19" y="288" width="5.08" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:289) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="206.27" y="288" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:292) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="207.08" y="288" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.37%</title><rect x="207.49" y="288" width="4.47" height="15" fill="#f58518"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:198) [FastAPI framework] 0.05%</title><rect x="228.42" y="304" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:287) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="228.62" y="288" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:201) [FastAPI framework] 1.22%</title><rect x="229.03" y="304" width="14.63" height="15" fill="#54a24b"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.42%</title><rect x="229.23" y="288" width="5.08" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.37%</title><rect x="235.12" y="288" width="4.47" height="15" fill="#f58518"/>
+</g>
+<g><title>_TrustedHosts.__contains__ (uvicorn/middleware/proxy_headers.py:160) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="239.80" y="288" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_message_complete (uvicorn/protocols/http/httptools_impl.py:323) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="239.80" y="272" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol._start_asgi_task (uvicorn/protocols/http/httptools_impl.py:307) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="239.80" y="256" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:207) [FastAPI framework] 0.03%</title><rect x="243.86" y="304" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>NativeTelemetry.enabled (fastapi/telemetry/_asgi.py:208) [FastAPI framework] 0.63%</title><rect x="244.27" y="304" width="7.52" height="15" fill="#54a24b"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.10%</title><rect x="244.47" y="288" width="1.22" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.24%</title><rect x="245.89" y="288" width="2.85" height="15" fill="#f58518"/>
+</g>
+<g><title>Starlette.__call__ (starlette/applications.py:92) [Starlette (ASGI toolkit)] 0.20%</title><rect x="251.79" y="304" width="2.44" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="251.79" y="288" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>Starlette.__call__ (starlette/applications.py:96) [Starlette (ASGI toolkit)] 11.31%</title><rect x="254.23" y="304" width="135.75" height="15" fill="#4c78a8"/>
+<text x="256.23" y="316">Starlette.__call__ (</text>
+</g>
+<g><title>ProxyHeadersMiddleware.__call__ (uvicorn/middleware/proxy_headers.py:28) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="254.43" y="288" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__ (starlette/middleware/errors.py:164) [Starlette (ASGI toolkit)] 10.82%</title><rect x="255.24" y="288" width="129.86" height="15" fill="#4c78a8"/>
+<text x="257.24" y="300">ServerErrorMiddlewa</text>
+</g>
+<g><title>ExceptionTelemetryMiddleware.__call__ (fastapi/telemetry/_asgi.py:164) [FastAPI framework] 9.52%</title><rect x="255.24" y="272" width="114.21" height="15" fill="#54a24b"/>
+<text x="257.24" y="284">ExceptionTelemetr</text>
+</g>
+<g><title>AppBodyLimitMiddleware.__call__ (fastapi/_body_limit.py:80) [FastAPI framework] 9.35%</title><rect x="255.24" y="256" width="112.18" height="15" fill="#54a24b"/>
+<text x="257.24" y="268">AppBodyLimitMiddl</text>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:59) [Starlette (ASGI toolkit)] 0.12%</title><rect x="255.24" y="240" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 8.86%</title><rect x="256.66" y="240" width="106.28" height="15" fill="#4c78a8"/>
+<text x="258.66" y="252">ExceptionMiddlew</text>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.03%</title><rect x="256.66" y="224" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>_TrustedHosts.__contains__ (uvicorn/middleware/proxy_headers.py:160) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="256.66" y="208" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:23) [Starlette (ASGI toolkit)] 0.12%</title><rect x="257.07" y="224" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.03%</title><rect x="257.07" y="208" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>get_meter_provider (metrics/_internal/__init__.py:1029) [Python stdlib / other] 0.03%</title><rect x="257.48" y="208" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:27) [Starlette (ASGI toolkit)] 0.12%</title><rect x="258.49" y="224" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.03%</title><rect x="258.70" y="208" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>get_meter_provider (metrics/_internal/__init__.py:1029) [Python stdlib / other] 0.05%</title><rect x="259.10" y="208" width="0.61" height="15" fill="#e45756"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.73%</title><rect x="259.92" y="224" width="8.74" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.08%</title><rect x="259.92" y="208" width="1.02" height="15" fill="#f58518"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.03%</title><rect x="261.74" y="208" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>get_meter_provider (metrics/_internal/__init__.py:1029) [Python stdlib / other] 0.29%</title><rect x="262.15" y="208" width="3.45" height="15" fill="#e45756"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:67) [Starlette (ASGI toolkit)] 0.07%</title><rect x="268.65" y="224" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 1.15%</title><rect x="269.47" y="224" width="13.82" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="269.47" y="208" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>_unconfigured (fastapi/telemetry/_api.py:288) [FastAPI framework] 0.08%</title><rect x="270.08" y="208" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>_TrustedHosts.__contains__ (uvicorn/middleware/proxy_headers.py:157) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="270.08" y="192" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.10%</title><rect x="271.09" y="208" width="1.22" height="15" fill="#e45756"/>
+</g>
+<g><title>_TrustedHosts.__contains__ (uvicorn/middleware/proxy_headers.py:160) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="271.50" y="192" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="271.50" y="176" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>get_meter_provider (metrics/_internal/__init__.py:1029) [Python stdlib / other] 0.29%</title><rect x="272.31" y="208" width="3.45" height="15" fill="#e45756"/>
+</g>
+<g><title>get_tracer_provider (trace/__init__.py:601) [Python stdlib / other] 0.05%</title><rect x="275.77" y="208" width="0.61" height="15" fill="#e45756"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 5.74%</title><rect x="283.29" y="224" width="68.89" height="15" fill="#4c78a8"/>
+<text x="285.29" y="236">wrap_app_h</text>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 5.25%</title><rect x="283.49" y="208" width="63.00" height="15" fill="#54a24b"/>
+<text x="285.49" y="220">AsyncExit</text>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.36%</title><rect x="283.69" y="192" width="4.27" height="15" fill="#e45756"/>
+</g>
+<g><title>_unconfigured (fastapi/telemetry/_api.py:288) [FastAPI framework] 0.03%</title><rect x="284.50" y="176" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.08%</title><rect x="284.91" y="176" width="1.02" height="15" fill="#e45756"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:47) [Starlette (ASGI toolkit)] 0.08%</title><rect x="287.96" y="192" width="1.02" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.03%</title><rect x="287.96" y="176" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>_TrustedHosts.__contains__ (uvicorn/middleware/proxy_headers.py:160) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="287.96" y="160" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>Request.__init__ (starlette/requests.py:219) [Starlette (ASGI toolkit)] 0.03%</title><rect x="289.18" y="192" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.03%</title><rect x="289.18" y="176" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>Request.__init__ (starlette/requests.py:220) [Starlette (ASGI toolkit)] 0.03%</title><rect x="289.59" y="192" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.03%</title><rect x="289.59" y="176" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 3.54%</title><rect x="290.19" y="192" width="42.47" height="15" fill="#4c78a8"/>
+<text x="292.19" y="204">Router</text>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2909) [FastAPI framework] 0.15%</title><rect x="290.19" y="176" width="1.83" height="15" fill="#54a24b"/>
+</g>
+<g><title>_unconfigured (fastapi/telemetry/_api.py:288) [FastAPI framework] 0.03%</title><rect x="290.40" y="160" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2922) [FastAPI framework] 0.58%</title><rect x="292.02" y="176" width="6.91" height="15" fill="#54a24b"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="292.23" y="160" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2925) [FastAPI framework] 0.22%</title><rect x="298.93" y="176" width="2.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2928) [FastAPI framework] 0.03%</title><rect x="301.57" y="176" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1351) [FastAPI framework] 0.03%</title><rect x="301.57" y="160" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 2.46%</title><rect x="301.98" y="176" width="29.47" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1360) [FastAPI framework] 0.03%</title><rect x="301.98" y="160" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 1.03%</title><rect x="302.39" y="160" width="12.40" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:280) [Starlette (ASGI toolkit)] 0.14%</title><rect x="302.39" y="144" width="1.63" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 0.80%</title><rect x="304.01" y="144" width="9.55" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:152) [FastAPI framework] 0.07%</title><rect x="304.01" y="128" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:155) [FastAPI framework] 0.03%</title><rect x="304.83" y="128" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 0.64%</title><rect x="305.23" y="128" width="7.72" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:23) [Starlette (ASGI toolkit)] 0.12%</title><rect x="305.64" y="112" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.05%</title><rect x="307.27" y="112" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.34%</title><rect x="307.87" y="112" width="4.06" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.24%</title><rect x="308.28" y="96" width="2.85" height="15" fill="#54a24b"/>
+</g>
+<g><title>Request.__init__ (starlette/requests.py:219) [Starlette (ASGI toolkit)] 0.05%</title><rect x="308.28" y="80" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:255) [Starlette (ASGI toolkit)] 0.03%</title><rect x="308.28" y="64" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:439) [FastAPI framework] 0.03%</title><rect x="308.89" y="80" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1351) [FastAPI framework] 0.07%</title><rect x="314.99" y="160" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1355) [FastAPI framework] 0.32%</title><rect x="315.80" y="160" width="3.86" height="15" fill="#54a24b"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="315.80" y="144" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.10%</title><rect x="316.41" y="144" width="1.22" height="15" fill="#e45756"/>
+</g>
+<g><title>get_meter_provider (metrics/_internal/__init__.py:1029) [Python stdlib / other] 0.07%</title><rect x="317.63" y="144" width="0.81" height="15" fill="#e45756"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:254) [FastAPI framework] 0.10%</title><rect x="320.07" y="160" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:257) [FastAPI framework] 0.05%</title><rect x="321.29" y="160" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:258) [FastAPI framework] 0.07%</title><rect x="321.90" y="160" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>_update_scope (fastapi/routing.py:975) [FastAPI framework] 0.10%</title><rect x="322.91" y="160" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__ (starlette/middleware/errors.py:149) [Starlette (ASGI toolkit)] 0.41%</title><rect x="332.67" y="192" width="4.88" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:294) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="333.28" y="176" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>_TrustedHosts.__contains__ (uvicorn/middleware/proxy_headers.py:157) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="333.89" y="176" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>_TrustedHosts.__contains__ (uvicorn/middleware/proxy_headers.py:160) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="334.50" y="176" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>get_tracer_provider (trace/__init__.py:601) [Python stdlib / other] 0.03%</title><rect x="334.90" y="176" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__ (starlette/middleware/errors.py:149) [Starlette (ASGI toolkit)] 0.03%</title><rect x="346.49" y="208" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>FastAPI.__call__ (fastapi/applications.py:1205) [FastAPI framework] 0.07%</title><rect x="362.95" y="240" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>ProxyHeadersMiddleware.__call__ (uvicorn/middleware/proxy_headers.py:28) [HTTP server (Uvicorn, httptools)] 1.07%</title><rect x="394.04" y="320" width="12.80" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol._start_asgi_task (uvicorn/protocols/http/httptools_impl.py:307) [HTTP server (Uvicorn, httptools)] 0.34%</title><rect x="394.04" y="304" width="4.06" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol._start_asgi_task (uvicorn/protocols/http/httptools_impl.py:308) [HTTP server (Uvicorn, httptools)] 0.10%</title><rect x="398.10" y="304" width="1.22" height="15" fill="#f58518"/>
+</g>
+<g><title>HttpToolsProtocol.on_headers_complete (uvicorn/protocols/http/httptools_impl.py:279) [HTTP server (Uvicorn, httptools)] 0.17%</title><rect x="399.53" y="304" width="2.03" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.run_asgi (uvicorn/protocols/http/httptools_impl.py:418) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="402.17" y="304" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 2.30%</title><rect x="432.65" y="512" width="27.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 2.30%</title><rect x="432.65" y="496" width="27.64" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 2.30%</title><rect x="432.65" y="480" width="27.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 2.30%</title><rect x="432.65" y="464" width="27.64" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:160) [FastAPI framework] 0.34%</title><rect x="432.65" y="448" width="4.06" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.03%</title><rect x="432.85" y="432" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:786) [FastAPI framework] 0.03%</title><rect x="432.85" y="416" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.07%</title><rect x="433.26" y="432" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.03%</title><rect x="433.26" y="416" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 1.05%</title><rect x="436.71" y="448" width="12.60" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.10%</title><rect x="437.12" y="432" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.29%</title><rect x="438.54" y="432" width="3.45" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.07%</title><rect x="442.00" y="432" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:773) [FastAPI framework] 0.05%</title><rect x="443.01" y="432" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:784) [FastAPI framework] 0.03%</title><rect x="443.62" y="432" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:792) [FastAPI framework] 0.03%</title><rect x="443.62" y="416" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.37%</title><rect x="444.03" y="432" width="4.47" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_async_gen_callable (fastapi/dependencies/models.py:199) [FastAPI framework] 0.03%</title><rect x="444.03" y="416" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:786) [FastAPI framework] 0.08%</title><rect x="445.66" y="416" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.05%</title><rect x="448.50" y="432" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.91%</title><rect x="449.31" y="448" width="10.97" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aexit__ (contextlib.py:716) [Python stdlib / other] 0.03%</title><rect x="449.31" y="432" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:171) [Starlette (ASGI toolkit)] 0.22%</title><rect x="449.72" y="432" width="2.64" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:34) [Starlette (ASGI toolkit)] 0.03%</title><rect x="449.72" y="416" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.07%</title><rect x="450.13" y="416" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.03%</title><rect x="450.13" y="400" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.03%</title><rect x="452.36" y="432" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:782) [FastAPI framework] 0.03%</title><rect x="452.36" y="416" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.34%</title><rect x="452.77" y="432" width="4.06" height="15" fill="#54a24b"/>
+</g>
+<g><title>JSONResponse.__init__ (starlette/responses.py:197) [Starlette (ASGI toolkit)] 0.07%</title><rect x="452.77" y="416" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>_get_request_telemetry (fastapi/telemetry/_api.py:142) [FastAPI framework] 0.03%</title><rect x="452.77" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_gen_callable (fastapi/dependencies/models.py:169) [FastAPI framework] 0.05%</title><rect x="453.78" y="416" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.10%</title><rect x="454.80" y="416" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:808) [FastAPI framework] 0.12%</title><rect x="457.04" y="432" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>JSONResponse.__init__ (starlette/responses.py:197) [Starlette (ASGI toolkit)] 0.03%</title><rect x="457.04" y="416" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 2.57%</title><rect x="460.29" y="512" width="30.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 2.57%</title><rect x="460.29" y="496" width="30.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 2.57%</title><rect x="460.29" y="480" width="30.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 2.57%</title><rect x="460.29" y="464" width="30.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 2.57%</title><rect x="460.29" y="448" width="30.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:160) [FastAPI framework] 0.46%</title><rect x="460.29" y="432" width="5.49" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.08%</title><rect x="460.69" y="416" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.03%</title><rect x="461.10" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 1.64%</title><rect x="465.77" y="432" width="19.71" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:439) [FastAPI framework] 0.05%</title><rect x="466.18" y="416" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.54%</title><rect x="466.99" y="416" width="6.50" height="15" fill="#54a24b"/>
+</g>
+<g><title>_extract_endpoint_context (fastapi/routing.py:298) [FastAPI framework] 0.03%</title><rect x="466.99" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>_operation (fastapi/telemetry/_api.py:200) [FastAPI framework] 0.10%</title><rect x="467.81" y="400" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:263) [Starlette (ASGI toolkit)] 0.05%</title><rect x="468.01" y="384" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_telemetry_data (fastapi/telemetry/_api.py:154) [FastAPI framework] 0.03%</title><rect x="469.23" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:668) [FastAPI framework] 0.15%</title><rect x="469.64" y="400" width="1.83" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:263) [Starlette (ASGI toolkit)] 0.08%</title><rect x="469.64" y="384" width="1.02" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:266) [Starlette (ASGI toolkit)] 0.07%</title><rect x="470.65" y="384" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:694) [FastAPI framework] 0.07%</title><rect x="471.46" y="400" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.24%</title><rect x="473.70" y="416" width="2.85" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.12%</title><rect x="476.55" y="416" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.03%</title><rect x="476.55" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.25%</title><rect x="478.17" y="416" width="3.05" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:782) [FastAPI framework] 0.03%</title><rect x="478.37" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>__init__ (__init__) [Python stdlib / other] 0.03%</title><rect x="478.37" y="384" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:263) [Starlette (ASGI toolkit)] 0.03%</title><rect x="478.37" y="368" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.14%</title><rect x="478.98" y="400" width="1.63" height="15" fill="#54a24b"/>
+</g>
+<g><title>HTTPConnection.query_params (starlette/requests.py:142) [Starlette (ASGI toolkit)] 0.03%</title><rect x="478.98" y="384" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.30%</title><rect x="481.42" y="416" width="3.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_gen_callable (fastapi/dependencies/models.py:169) [FastAPI framework] 0.03%</title><rect x="481.63" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>serialize_response (fastapi/routing.py:330) [FastAPI framework] 0.05%</title><rect x="482.44" y="400" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.47%</title><rect x="485.49" y="432" width="5.69" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aexit__ (contextlib.py:716) [Python stdlib / other] 0.03%</title><rect x="485.49" y="416" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:171) [Starlette (ASGI toolkit)] 0.10%</title><rect x="485.89" y="416" width="1.22" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.03%</title><rect x="485.89" y="400" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.17%</title><rect x="487.32" y="416" width="2.03" height="15" fill="#54a24b"/>
+</g>
+<g><title>JSONResponse.__init__ (starlette/responses.py:197) [Starlette (ASGI toolkit)] 0.08%</title><rect x="487.32" y="400" width="1.02" height="15" fill="#4c78a8"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.03%</title><rect x="488.74" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:808) [FastAPI framework] 0.03%</title><rect x="489.55" y="416" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2931) [FastAPI framework] 0.12%</title><rect x="491.18" y="512" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 0.12%</title><rect x="491.18" y="496" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 0.12%</title><rect x="491.18" y="480" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 0.12%</title><rect x="491.18" y="464" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.12%</title><rect x="491.18" y="448" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:160) [FastAPI framework] 0.07%</title><rect x="491.18" y="432" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.05%</title><rect x="491.99" y="432" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>AppBodyLimitMiddleware.__call__ (fastapi/_body_limit.py:80) [FastAPI framework] 1.54%</title><rect x="492.60" y="512" width="18.49" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 1.54%</title><rect x="492.60" y="496" width="18.49" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.54%</title><rect x="492.60" y="480" width="18.49" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 1.54%</title><rect x="492.60" y="464" width="18.49" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 1.54%</title><rect x="492.60" y="448" width="18.49" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 1.54%</title><rect x="492.60" y="432" width="18.49" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 1.51%</title><rect x="492.60" y="416" width="18.09" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 1.51%</title><rect x="492.60" y="400" width="18.09" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:152) [FastAPI framework] 0.05%</title><rect x="492.60" y="384" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 1.44%</title><rect x="493.21" y="384" width="17.27" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.05%</title><rect x="493.62" y="368" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.19%</title><rect x="494.43" y="368" width="14.23" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 1.17%</title><rect x="494.43" y="352" width="14.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.07%</title><rect x="494.43" y="336" width="0.81" height="15" fill="#e45756"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:260) [Starlette (ASGI toolkit)] 0.03%</title><rect x="494.63" y="320" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:439) [FastAPI framework] 0.05%</title><rect x="495.24" y="336" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:263) [Starlette (ASGI toolkit)] 0.03%</title><rect x="495.24" y="320" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:459) [FastAPI framework] 0.03%</title><rect x="495.85" y="336" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:528) [FastAPI framework] 0.10%</title><rect x="496.46" y="336" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.39%</title><rect x="497.68" y="336" width="4.67" height="15" fill="#54a24b"/>
+</g>
+<g><title>Request.method (starlette/requests.py:229) [Starlette (ASGI toolkit)] 0.05%</title><rect x="497.68" y="320" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_telemetry_data (fastapi/telemetry/_api.py:154) [FastAPI framework] 0.03%</title><rect x="498.49" y="320" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:694) [FastAPI framework] 0.05%</title><rect x="499.10" y="320" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.03%</title><rect x="499.71" y="320" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.12%</title><rect x="502.56" y="336" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:773) [FastAPI framework] 0.03%</title><rect x="503.98" y="336" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.15%</title><rect x="504.39" y="336" width="1.83" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.05%</title><rect x="504.79" y="320" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.07%</title><rect x="506.22" y="336" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aexit__ (contextlib.py:716) [Python stdlib / other] 0.85%</title><rect x="511.30" y="512" width="10.16" height="15" fill="#e45756"/>
+</g>
+<g><title>AsyncExitStack.__aexit__ (contextlib.py:741) [Python stdlib / other] 0.03%</title><rect x="521.66" y="512" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.03%</title><rect x="521.66" y="496" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aexit__ (contextlib.py:772) [Python stdlib / other] 0.03%</title><rect x="522.07" y="512" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:15) [FastAPI framework] 0.03%</title><rect x="522.47" y="512" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_meter_provider (metrics/_internal/__init__.py:1029) [Python stdlib / other] 0.03%</title><rect x="522.47" y="496" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:16) [FastAPI framework] 0.20%</title><rect x="522.88" y="512" width="2.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 0.20%</title><rect x="522.88" y="496" width="2.44" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 0.20%</title><rect x="522.88" y="480" width="2.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 0.20%</title><rect x="522.88" y="464" width="2.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 0.20%</title><rect x="522.88" y="448" width="2.44" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 0.20%</title><rect x="522.88" y="432" width="2.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.20%</title><rect x="522.88" y="416" width="2.44" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.19%</title><rect x="522.88" y="400" width="2.24" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:459) [FastAPI framework] 0.03%</title><rect x="522.88" y="384" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.05%</title><rect x="523.29" y="384" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.03%</title><rect x="524.10" y="384" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.03%</title><rect x="524.71" y="384" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 2.39%</title><rect x="525.32" y="512" width="28.65" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 2.39%</title><rect x="525.32" y="496" width="28.65" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 2.39%</title><rect x="525.32" y="480" width="28.65" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 2.39%</title><rect x="525.32" y="464" width="28.65" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 2.39%</title><rect x="525.32" y="448" width="28.65" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 2.39%</title><rect x="525.32" y="432" width="28.65" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 2.37%</title><rect x="525.52" y="416" width="28.45" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:160) [FastAPI framework] 0.07%</title><rect x="525.52" y="400" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 2.20%</title><rect x="526.33" y="400" width="26.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.20%</title><rect x="526.33" y="384" width="2.44" height="15" fill="#e45756"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:439) [FastAPI framework] 0.03%</title><rect x="529.38" y="384" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:459) [FastAPI framework] 0.08%</title><rect x="529.79" y="384" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:528) [FastAPI framework] 0.10%</title><rect x="531.01" y="384" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:262) [Starlette (ASGI toolkit)] 0.03%</title><rect x="531.21" y="368" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.32%</title><rect x="532.23" y="384" width="3.86" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:263) [Starlette (ASGI toolkit)] 0.03%</title><rect x="532.43" y="368" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_telemetry_data (fastapi/telemetry/_api.py:154) [FastAPI framework] 0.03%</title><rect x="533.04" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.03%</title><rect x="534.06" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:546) [FastAPI framework] 0.17%</title><rect x="536.29" y="384" width="2.03" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.07%</title><rect x="536.29" y="368" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.22%</title><rect x="538.32" y="384" width="2.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.12%</title><rect x="540.97" y="384" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:784) [FastAPI framework] 0.05%</title><rect x="542.39" y="384" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:786) [FastAPI framework] 0.03%</title><rect x="542.39" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.58%</title><rect x="543.00" y="384" width="6.91" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_async_gen_callable (fastapi/dependencies/models.py:199) [FastAPI framework] 0.07%</title><rect x="543.00" y="368" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_gen_callable (fastapi/dependencies/models.py:169) [FastAPI framework] 0.03%</title><rect x="543.81" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>run_endpoint_function (fastapi/routing.py:373) [FastAPI framework] 0.03%</title><rect x="544.42" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.03%</title><rect x="545.23" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.17%</title><rect x="546.45" y="368" width="2.03" height="15" fill="#54a24b"/>
+</g>
+<g><title>HTTPConnection.query_params (starlette/requests.py:142) [Starlette (ASGI toolkit)] 0.05%</title><rect x="546.45" y="352" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.14%</title><rect x="549.91" y="384" width="1.63" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.10%</title><rect x="552.75" y="400" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:808) [FastAPI framework] 0.07%</title><rect x="552.96" y="384" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 1.49%</title><rect x="553.97" y="512" width="17.88" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.49%</title><rect x="553.97" y="496" width="17.88" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 1.49%</title><rect x="553.97" y="480" width="17.88" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 1.49%</title><rect x="553.97" y="464" width="17.88" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 1.47%</title><rect x="554.17" y="448" width="17.68" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 1.47%</title><rect x="554.17" y="432" width="17.68" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 1.46%</title><rect x="554.17" y="416" width="17.48" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 1.42%</title><rect x="554.17" y="400" width="17.07" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.03%</title><rect x="554.38" y="384" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.03%</title><rect x="554.78" y="384" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.27%</title><rect x="555.19" y="384" width="15.24" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:155) [FastAPI framework] 0.03%</title><rect x="555.19" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:160) [FastAPI framework] 0.03%</title><rect x="555.60" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 1.12%</title><rect x="556.21" y="368" width="13.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.03%</title><rect x="556.21" y="352" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>_BaseExitStack.__init__ (contextlib.py:486) [Python stdlib / other] 0.05%</title><rect x="556.82" y="352" width="0.61" height="15" fill="#e45756"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:528) [FastAPI framework] 0.07%</title><rect x="557.83" y="352" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.47%</title><rect x="558.65" y="352" width="5.69" height="15" fill="#54a24b"/>
+</g>
+<g><title>Request.method (starlette/requests.py:229) [Starlette (ASGI toolkit)] 0.05%</title><rect x="558.65" y="336" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>_extract_endpoint_context (fastapi/routing.py:298) [FastAPI framework] 0.03%</title><rect x="559.25" y="336" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:668) [FastAPI framework] 0.05%</title><rect x="560.47" y="336" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:694) [FastAPI framework] 0.07%</title><rect x="561.08" y="336" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.08%</title><rect x="561.90" y="336" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.10%</title><rect x="564.54" y="352" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.05%</title><rect x="565.76" y="352" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:792) [FastAPI framework] 0.03%</title><rect x="565.76" y="336" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.10%</title><rect x="566.77" y="352" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.05%</title><rect x="567.18" y="336" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.05%</title><rect x="567.99" y="352" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionTelemetryMiddleware.__call__ (fastapi/telemetry/_asgi.py:164) [FastAPI framework] 1.41%</title><rect x="572.06" y="512" width="16.87" height="15" fill="#54a24b"/>
+</g>
+<g><title>AppBodyLimitMiddleware.__call__ (fastapi/_body_limit.py:80) [FastAPI framework] 1.41%</title><rect x="572.06" y="496" width="16.87" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 1.41%</title><rect x="572.06" y="480" width="16.87" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.41%</title><rect x="572.06" y="464" width="16.87" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 1.41%</title><rect x="572.06" y="448" width="16.87" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 1.41%</title><rect x="572.06" y="432" width="16.87" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 1.39%</title><rect x="572.26" y="416" width="16.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 1.25%</title><rect x="572.26" y="400" width="15.04" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 1.15%</title><rect x="572.46" y="384" width="13.82" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:152) [FastAPI framework] 0.03%</title><rect x="572.46" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 1.08%</title><rect x="572.87" y="368" width="13.01" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.05%</title><rect x="572.87" y="352" width="12.60" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.98%</title><rect x="573.07" y="336" width="11.79" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.19%</title><rect x="573.07" y="320" width="2.24" height="15" fill="#e45756"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:258) [Starlette (ASGI toolkit)] 0.03%</title><rect x="573.07" y="304" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Request.__init__ (starlette/requests.py:219) [Starlette (ASGI toolkit)] 0.03%</title><rect x="575.31" y="320" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>_BaseExitStack.__init__ (contextlib.py:486) [Python stdlib / other] 0.05%</title><rect x="575.92" y="320" width="0.61" height="15" fill="#e45756"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:528) [FastAPI framework] 0.08%</title><rect x="577.34" y="320" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.24%</title><rect x="578.36" y="320" width="2.85" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.03%</title><rect x="581.61" y="320" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.10%</title><rect x="582.42" y="320" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_gen_callable (fastapi/dependencies/models.py:169) [FastAPI framework] 0.03%</title><rect x="582.42" y="304" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.03%</title><rect x="583.03" y="304" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>_get_scope_effective_route_context (fastapi/routing.py:979) [FastAPI framework] 0.03%</title><rect x="586.49" y="384" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1355) [FastAPI framework] 0.07%</title><rect x="587.30" y="400" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.03%</title><rect x="587.50" y="384" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:254) [FastAPI framework] 0.03%</title><rect x="588.11" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>FastAPI.__call__ (fastapi/applications.py:1205) [FastAPI framework] 0.03%</title><rect x="588.92" y="512" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>FastAPI.__call__ (fastapi/applications.py:1224) [FastAPI framework] 1.56%</title><rect x="589.33" y="512" width="18.70" height="15" fill="#54a24b"/>
+</g>
+<g><title>Starlette.__call__ (starlette/applications.py:96) [Starlette (ASGI toolkit)] 1.56%</title><rect x="589.33" y="496" width="18.70" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__ (starlette/middleware/errors.py:164) [Starlette (ASGI toolkit)] 1.56%</title><rect x="589.33" y="480" width="18.70" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ExceptionTelemetryMiddleware.__call__ (fastapi/telemetry/_asgi.py:164) [FastAPI framework] 1.56%</title><rect x="589.33" y="464" width="18.70" height="15" fill="#54a24b"/>
+</g>
+<g><title>AppBodyLimitMiddleware.__call__ (fastapi/_body_limit.py:80) [FastAPI framework] 1.56%</title><rect x="589.33" y="448" width="18.70" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 1.56%</title><rect x="589.33" y="432" width="18.70" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.52%</title><rect x="589.53" y="416" width="18.29" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 1.52%</title><rect x="589.53" y="400" width="18.29" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 1.47%</title><rect x="589.74" y="384" width="17.68" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2922) [FastAPI framework] 0.19%</title><rect x="589.74" y="368" width="2.24" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 1.29%</title><rect x="591.97" y="368" width="15.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1360) [FastAPI framework] 0.03%</title><rect x="591.97" y="352" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 0.73%</title><rect x="592.38" y="352" width="8.74" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 0.73%</title><rect x="592.38" y="336" width="8.74" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:152) [FastAPI framework] 0.03%</title><rect x="592.38" y="320" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 0.64%</title><rect x="592.99" y="320" width="7.72" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:255) [Starlette (ASGI toolkit)] 0.03%</title><rect x="592.99" y="304" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>_BaseExitStack.__init__ (contextlib.py:486) [Python stdlib / other] 0.03%</title><rect x="593.40" y="304" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:27) [Starlette (ASGI toolkit)] 0.03%</title><rect x="593.80" y="304" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.05%</title><rect x="594.41" y="304" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:258) [Starlette (ASGI toolkit)] 0.03%</title><rect x="594.41" y="288" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.32%</title><rect x="595.02" y="304" width="3.86" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.17%</title><rect x="595.63" y="288" width="2.03" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.10%</title><rect x="595.83" y="272" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_telemetry_data (fastapi/telemetry/_api.py:154) [FastAPI framework] 0.03%</title><rect x="596.24" y="256" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.03%</title><rect x="597.05" y="272" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1355) [FastAPI framework] 0.19%</title><rect x="601.32" y="352" width="2.24" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.07%</title><rect x="601.73" y="336" width="0.81" height="15" fill="#e45756"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:258) [FastAPI framework] 0.03%</title><rect x="603.56" y="352" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>HTTPConnection.cookies (starlette/requests.py:150) [Starlette (ASGI toolkit)] 0.03%</title><rect x="608.03" y="512" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HTTPConnection.cookies (starlette/requests.py:152) [Starlette (ASGI toolkit)] 0.05%</title><rect x="608.43" y="512" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HTTPConnection.cookies (starlette/requests.py:154) [Starlette (ASGI toolkit)] 0.37%</title><rect x="609.25" y="512" width="4.47" height="15" fill="#4c78a8"/>
+</g>
+<g><title>QueryParams.__init__ (starlette/datastructures.py:411) [Starlette (ASGI toolkit)] 0.03%</title><rect x="609.25" y="496" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.05%</title><rect x="609.65" y="496" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HTTPConnection.headers (starlette/requests.py:136) [Starlette (ASGI toolkit)] 0.12%</title><rect x="613.92" y="512" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.03%</title><rect x="613.92" y="496" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HTTPConnection.headers (starlette/requests.py:137) [Starlette (ASGI toolkit)] 0.03%</title><rect x="615.34" y="512" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HTTPConnection.path_params (starlette/requests.py:147) [Starlette (ASGI toolkit)] 0.19%</title><rect x="615.75" y="512" width="2.24" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HTTPConnection.query_params (starlette/requests.py:141) [Starlette (ASGI toolkit)] 0.03%</title><rect x="618.19" y="512" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HTTPConnection.query_params (starlette/requests.py:142) [Starlette (ASGI toolkit)] 0.54%</title><rect x="618.59" y="512" width="6.50" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.10%</title><rect x="618.80" y="496" width="1.22" height="15" fill="#4c78a8"/>
+</g>
+<g><title>_BaseExitStack.__init__ (contextlib.py:486) [Python stdlib / other] 0.07%</title><rect x="620.02" y="496" width="0.81" height="15" fill="#e45756"/>
+</g>
+<g><title>Headers.__init__ (starlette/datastructures.py:521) [Starlette (ASGI toolkit)] 0.05%</title><rect x="625.10" y="512" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>HttpToolsProtocol.on_response_complete (uvicorn/protocols/http/httptools_impl.py:343) [HTTP server (Uvicorn, httptools)] 1.71%</title><rect x="626.72" y="512" width="20.52" height="15" fill="#f58518"/>
+</g>
+<g><title>JSONResponse.__init__ (starlette/responses.py:189) [Starlette (ASGI toolkit)] 0.14%</title><rect x="647.45" y="512" width="1.63" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ProxyHeadersMiddleware.__call__ (uvicorn/middleware/proxy_headers.py:63) [HTTP server (Uvicorn, httptools)] 0.49%</title><rect x="650.09" y="512" width="5.89" height="15" fill="#f58518"/>
+</g>
+<g><title>FastAPI.__call__ (fastapi/applications.py:1224) [FastAPI framework] 0.49%</title><rect x="650.09" y="496" width="5.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>Starlette.__call__ (starlette/applications.py:96) [Starlette (ASGI toolkit)] 0.49%</title><rect x="650.09" y="480" width="5.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__ (starlette/middleware/errors.py:164) [Starlette (ASGI toolkit)] 0.49%</title><rect x="650.09" y="464" width="5.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ExceptionTelemetryMiddleware.__call__ (fastapi/telemetry/_asgi.py:164) [FastAPI framework] 0.49%</title><rect x="650.09" y="448" width="5.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>AppBodyLimitMiddleware.__call__ (fastapi/_body_limit.py:80) [FastAPI framework] 0.49%</title><rect x="650.09" y="432" width="5.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 0.49%</title><rect x="650.09" y="416" width="5.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.49%</title><rect x="650.09" y="400" width="5.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 0.47%</title><rect x="650.09" y="384" width="5.69" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 0.42%</title><rect x="650.30" y="368" width="5.08" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2922) [FastAPI framework] 0.03%</title><rect x="650.50" y="352" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 0.37%</title><rect x="650.91" y="352" width="4.47" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 0.22%</title><rect x="650.91" y="336" width="2.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 0.20%</title><rect x="651.11" y="320" width="2.44" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 0.19%</title><rect x="651.11" y="304" width="2.24" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.08%</title><rect x="651.72" y="288" width="1.02" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.08%</title><rect x="651.72" y="272" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.05%</title><rect x="652.13" y="256" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1355) [FastAPI framework] 0.03%</title><rect x="653.55" y="336" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>_update_scope (fastapi/routing.py:975) [FastAPI framework] 0.03%</title><rect x="654.36" y="336" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>QueryParams.__init__ (starlette/datastructures.py:411) [Starlette (ASGI toolkit)] 0.42%</title><rect x="655.99" y="512" width="5.08" height="15" fill="#4c78a8"/>
+</g>
+<g><title>QueryParams.__init__ (starlette/datastructures.py:415) [Starlette (ASGI toolkit)] 0.05%</title><rect x="661.27" y="512" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.__init__ (uvicorn/protocols/http/httptools_impl.py:378) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="662.08" y="512" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.run_asgi (uvicorn/protocols/http/httptools_impl.py:444) [HTTP server (Uvicorn, httptools)] 1.22%</title><rect x="662.69" y="512" width="14.63" height="15" fill="#f58518"/>
+</g>
+<g><title>ProxyHeadersMiddleware.__call__ (uvicorn/middleware/proxy_headers.py:63) [HTTP server (Uvicorn, httptools)] 0.95%</title><rect x="662.69" y="496" width="11.38" height="15" fill="#f58518"/>
+</g>
+<g><title>FastAPI.__call__ (fastapi/applications.py:1224) [FastAPI framework] 0.95%</title><rect x="662.69" y="480" width="11.38" height="15" fill="#54a24b"/>
+</g>
+<g><title>Starlette.__call__ (starlette/applications.py:96) [Starlette (ASGI toolkit)] 0.95%</title><rect x="662.69" y="464" width="11.38" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__ (starlette/middleware/errors.py:164) [Starlette (ASGI toolkit)] 0.95%</title><rect x="662.69" y="448" width="11.38" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ExceptionTelemetryMiddleware.__call__ (fastapi/telemetry/_asgi.py:164) [FastAPI framework] 0.95%</title><rect x="662.69" y="432" width="11.38" height="15" fill="#54a24b"/>
+</g>
+<g><title>AppBodyLimitMiddleware.__call__ (fastapi/_body_limit.py:80) [FastAPI framework] 0.95%</title><rect x="662.69" y="416" width="11.38" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 0.95%</title><rect x="662.69" y="400" width="11.38" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.91%</title><rect x="662.90" y="384" width="10.97" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 0.90%</title><rect x="662.90" y="368" width="10.77" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.03%</title><rect x="662.90" y="352" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 0.83%</title><rect x="663.51" y="352" width="9.96" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2922) [FastAPI framework] 0.08%</title><rect x="663.71" y="336" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 0.71%</title><rect x="664.93" y="336" width="8.54" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 0.52%</title><rect x="665.13" y="320" width="6.30" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 0.49%</title><rect x="665.33" y="304" width="5.89" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 0.42%</title><rect x="665.54" y="288" width="5.08" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:23) [Starlette (ASGI toolkit)] 0.03%</title><rect x="665.74" y="272" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.03%</title><rect x="666.15" y="272" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.19%</title><rect x="666.55" y="272" width="2.24" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.15%</title><rect x="666.76" y="256" width="1.83" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.10%</title><rect x="667.37" y="240" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_telemetry_data (fastapi/telemetry/_api.py:154) [FastAPI framework] 0.03%</title><rect x="667.57" y="224" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1355) [FastAPI framework] 0.05%</title><rect x="671.43" y="320" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:516) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="677.93" y="512" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 1.80%</title><rect x="678.34" y="512" width="21.54" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:549) [HTTP server (Uvicorn, httptools)] 4.27%</title><rect x="699.88" y="512" width="51.21" height="15" fill="#f58518"/>
+<text x="701.88" y="524">Request</text>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:553) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="751.30" y="512" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:556) [HTTP server (Uvicorn, httptools)] 0.10%</title><rect x="751.91" y="512" width="1.22" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:559) [HTTP server (Uvicorn, httptools)] 1.29%</title><rect x="753.12" y="512" width="15.44" height="15" fill="#f58518"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:172) [Starlette (ASGI toolkit)] 1.81%</title><rect x="768.57" y="512" width="21.74" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:37) [Starlette (ASGI toolkit)] 0.03%</title><rect x="768.57" y="496" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.03%</title><rect x="768.57" y="480" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.03%</title><rect x="768.57" y="464" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 1.74%</title><rect x="768.98" y="496" width="20.93" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 1.59%</title><rect x="769.18" y="480" width="19.10" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 1.56%</title><rect x="769.18" y="464" width="18.70" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:461) [HTTP server (Uvicorn, httptools)] 0.19%</title><rect x="769.18" y="448" width="2.24" height="15" fill="#f58518"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.03%</title><rect x="769.18" y="432" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:494) [HTTP server (Uvicorn, httptools)] 0.17%</title><rect x="771.62" y="448" width="2.03" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:496) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="773.65" y="448" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:501) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="774.87" y="448" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:506) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="775.48" y="448" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:511) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="776.09" y="448" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:521) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="776.49" y="448" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 0.88%</title><rect x="776.90" y="448" width="10.57" height="15" fill="#f58518"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:174) [Starlette (ASGI toolkit)] 0.05%</title><rect x="790.31" y="512" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.05%</title><rect x="790.31" y="496" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.05%</title><rect x="790.31" y="480" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.05%</title><rect x="790.31" y="464" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="790.52" y="448" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:46) [Starlette (ASGI toolkit)] 0.07%</title><rect x="790.92" y="512" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.03%</title><rect x="791.74" y="512" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.headers (starlette/responses.py:88) [Starlette (ASGI toolkit)] 0.14%</title><rect x="792.14" y="512" width="1.63" height="15" fill="#4c78a8"/>
+</g>
+<g><title>dumps (json/__init__.py:238) [JSON (stdlib)] 0.03%</title><rect x="792.14" y="496" width="0.41" height="15" fill="#b279a2"/>
+</g>
+<g><title>Response.headers (starlette/responses.py:89) [Starlette (ASGI toolkit)] 0.63%</title><rect x="793.77" y="512" width="7.52" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:46) [Starlette (ASGI toolkit)] 0.05%</title><rect x="793.77" y="496" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>JSONResponse.render (starlette/responses.py:200) [Starlette (ASGI toolkit)] 0.05%</title><rect x="793.77" y="480" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>dumps (json/__init__.py:238) [JSON (stdlib)] 0.03%</title><rect x="794.38" y="496" width="0.41" height="15" fill="#b279a2"/>
+</g>
+<g><title>Response.headers (starlette/responses.py:90) [Starlette (ASGI toolkit)] 0.24%</title><rect x="801.29" y="512" width="2.85" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 1.96%</title><rect x="804.13" y="512" width="23.57" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 1.96%</title><rect x="804.13" y="496" width="23.57" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.96%</title><rect x="804.13" y="480" width="23.57" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:160) [FastAPI framework] 0.24%</title><rect x="804.13" y="464" width="2.85" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.10%</title><rect x="804.13" y="448" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:786) [FastAPI framework] 0.07%</title><rect x="804.54" y="432" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.22%</title><rect x="806.98" y="464" width="2.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.08%</title><rect x="806.98" y="448" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.05%</title><rect x="808.20" y="448" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.03%</title><rect x="809.01" y="448" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 1.51%</title><rect x="809.62" y="464" width="18.09" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aexit__ (contextlib.py:716) [Python stdlib / other] 0.05%</title><rect x="809.62" y="448" width="0.61" height="15" fill="#e45756"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:168) [Starlette (ASGI toolkit)] 0.05%</title><rect x="810.23" y="448" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.05%</title><rect x="810.23" y="432" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>JSONResponse.render (starlette/responses.py:200) [Starlette (ASGI toolkit)] 0.05%</title><rect x="810.23" y="416" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:171) [Starlette (ASGI toolkit)] 0.14%</title><rect x="810.84" y="448" width="1.63" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.05%</title><rect x="811.04" y="432" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.03%</title><rect x="813.28" y="448" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.90%</title><rect x="813.68" y="448" width="10.77" height="15" fill="#54a24b"/>
+</g>
+<g><title>JSONResponse.__init__ (starlette/responses.py:197) [Starlette (ASGI toolkit)] 0.05%</title><rect x="813.68" y="432" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>_is_gen_callable (fastapi/dependencies/models.py:169) [FastAPI framework] 0.08%</title><rect x="814.29" y="432" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>run_endpoint_function (fastapi/routing.py:373) [FastAPI framework] 0.08%</title><rect x="815.31" y="432" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>serialize_response (fastapi/routing.py:330) [FastAPI framework] 0.05%</title><rect x="816.53" y="432" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>serialize_response (fastapi/routing.py:370) [FastAPI framework] 0.05%</title><rect x="817.14" y="432" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:786) [FastAPI framework] 0.05%</title><rect x="817.95" y="432" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>__init__ (__init__) [Python stdlib / other] 0.03%</title><rect x="817.95" y="416" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.24%</title><rect x="818.97" y="432" width="2.85" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:808) [FastAPI framework] 0.10%</title><rect x="824.45" y="448" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>JSONResponse.__init__ (starlette/responses.py:197) [Starlette (ASGI toolkit)] 0.03%</title><rect x="824.45" y="432" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 2.07%</title><rect x="827.91" y="512" width="24.79" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 2.07%</title><rect x="827.91" y="496" width="24.79" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 2.07%</title><rect x="827.91" y="480" width="24.79" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 2.07%</title><rect x="827.91" y="464" width="24.79" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 2.07%</title><rect x="827.91" y="448" width="24.79" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 2.07%</title><rect x="827.91" y="432" width="24.79" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:160) [FastAPI framework] 0.10%</title><rect x="827.91" y="416" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 1.80%</title><rect x="829.13" y="416" width="21.54" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.03%</title><rect x="829.13" y="400" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:439) [FastAPI framework] 0.05%</title><rect x="829.74" y="400" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:459) [FastAPI framework] 0.07%</title><rect x="830.55" y="400" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:528) [FastAPI framework] 0.17%</title><rect x="831.36" y="400" width="2.03" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.47%</title><rect x="833.40" y="400" width="5.69" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:260) [Starlette (ASGI toolkit)] 0.03%</title><rect x="833.60" y="384" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>_operation (fastapi/telemetry/_api.py:200) [FastAPI framework] 0.05%</title><rect x="834.82" y="384" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:266) [Starlette (ASGI toolkit)] 0.03%</title><rect x="835.02" y="368" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_telemetry_data (fastapi/telemetry/_api.py:154) [FastAPI framework] 0.08%</title><rect x="835.43" y="384" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:546) [FastAPI framework] 0.03%</title><rect x="839.09" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.03%</title><rect x="839.09" y="384" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.10%</title><rect x="839.70" y="400" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.03%</title><rect x="840.91" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:784) [FastAPI framework] 0.08%</title><rect x="841.32" y="400" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.44%</title><rect x="842.34" y="400" width="5.28" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_async_gen_callable (fastapi/dependencies/models.py:199) [FastAPI framework] 0.07%</title><rect x="842.34" y="384" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_gen_callable (fastapi/dependencies/models.py:169) [FastAPI framework] 0.05%</title><rect x="843.15" y="384" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>run_endpoint_function (fastapi/routing.py:373) [FastAPI framework] 0.03%</title><rect x="843.76" y="384" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.19%</title><rect x="844.57" y="384" width="2.24" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.17%</title><rect x="847.82" y="400" width="2.03" height="15" fill="#54a24b"/>
+</g>
+<g><title>_operation (fastapi/telemetry/_api.py:200) [FastAPI framework] 0.03%</title><rect x="848.23" y="384" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.17%</title><rect x="850.67" y="416" width="2.03" height="15" fill="#54a24b"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:171) [Starlette (ASGI toolkit)] 0.03%</title><rect x="850.67" y="400" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__ (starlette/middleware/errors.py:164) [Starlette (ASGI toolkit)] 1.81%</title><rect x="852.90" y="512" width="21.74" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ExceptionTelemetryMiddleware.__call__ (fastapi/telemetry/_asgi.py:164) [FastAPI framework] 1.81%</title><rect x="852.90" y="496" width="21.74" height="15" fill="#54a24b"/>
+</g>
+<g><title>AppBodyLimitMiddleware.__call__ (fastapi/_body_limit.py:80) [FastAPI framework] 1.81%</title><rect x="852.90" y="480" width="21.74" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 1.78%</title><rect x="852.90" y="464" width="21.34" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.78%</title><rect x="852.90" y="448" width="21.34" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 1.78%</title><rect x="852.90" y="432" width="21.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 1.76%</title><rect x="852.90" y="416" width="21.13" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2922) [FastAPI framework] 0.03%</title><rect x="852.90" y="400" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 1.73%</title><rect x="853.31" y="400" width="20.73" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1360) [FastAPI framework] 0.08%</title><rect x="853.31" y="384" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 1.25%</title><rect x="854.33" y="384" width="15.04" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 1.19%</title><rect x="854.33" y="368" width="14.23" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 1.17%</title><rect x="854.53" y="352" width="14.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.03%</title><rect x="854.73" y="336" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.02%</title><rect x="855.34" y="336" width="12.19" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.97%</title><rect x="855.75" y="320" width="11.58" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.08%</title><rect x="855.75" y="304" width="1.02" height="15" fill="#e45756"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:260) [Starlette (ASGI toolkit)] 0.03%</title><rect x="855.75" y="288" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Route.matches (starlette/routing.py:261) [Starlette (ASGI toolkit)] 0.03%</title><rect x="856.97" y="304" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>_BaseExitStack.__init__ (contextlib.py:486) [Python stdlib / other] 0.03%</title><rect x="857.38" y="304" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:439) [FastAPI framework] 0.05%</title><rect x="857.78" y="304" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:459) [FastAPI framework] 0.03%</title><rect x="858.59" y="304" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:528) [FastAPI framework] 0.12%</title><rect x="859.20" y="304" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.10%</title><rect x="860.63" y="304" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>Request.method (starlette/requests.py:229) [Starlette (ASGI toolkit)] 0.03%</title><rect x="860.63" y="288" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.08%</title><rect x="862.25" y="304" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.12%</title><rect x="863.27" y="304" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.07%</title><rect x="863.67" y="288" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>QueryParams.__init__ (starlette/datastructures.py:411) [Starlette (ASGI toolkit)] 0.03%</title><rect x="863.67" y="272" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.03%</title><rect x="865.10" y="304" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1355) [FastAPI framework] 0.22%</title><rect x="869.36" y="384" width="2.64" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.08%</title><rect x="869.77" y="368" width="1.02" height="15" fill="#e45756"/>
+</g>
+<g><title>get_meter_provider (metrics/_internal/__init__.py:1029) [Python stdlib / other] 0.07%</title><rect x="870.79" y="368" width="0.81" height="15" fill="#e45756"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:254) [FastAPI framework] 0.05%</title><rect x="872.01" y="384" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:258) [FastAPI framework] 0.07%</title><rect x="872.82" y="384" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 5.89%</title><rect x="874.85" y="512" width="70.72" height="15" fill="#4c78a8"/>
+<text x="876.85" y="524">ServerErro</text>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:461) [HTTP server (Uvicorn, httptools)] 0.36%</title><rect x="874.85" y="496" width="4.27" height="15" fill="#f58518"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.05%</title><rect x="874.85" y="480" width="0.61" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:494) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="879.32" y="496" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:499) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="880.14" y="496" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:500) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="880.54" y="496" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 3.79%</title><rect x="881.35" y="496" width="45.52" height="15" fill="#f58518"/>
+<text x="883.35" y="508">Request</text>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:549) [HTTP server (Uvicorn, httptools)] 1.51%</title><rect x="926.88" y="496" width="18.09" height="15" fill="#f58518"/>
+</g>
+<g><title>Starlette.__call__ (starlette/applications.py:96) [Starlette (ASGI toolkit)] 1.76%</title><rect x="945.57" y="512" width="21.13" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__ (starlette/middleware/errors.py:164) [Starlette (ASGI toolkit)] 1.76%</title><rect x="945.57" y="496" width="21.13" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ExceptionTelemetryMiddleware.__call__ (fastapi/telemetry/_asgi.py:164) [FastAPI framework] 1.76%</title><rect x="945.57" y="480" width="21.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>AppBodyLimitMiddleware.__call__ (fastapi/_body_limit.py:80) [FastAPI framework] 1.76%</title><rect x="945.57" y="464" width="21.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>ExceptionMiddleware.__call__ (starlette/middleware/exceptions.py:63) [Starlette (ASGI toolkit)] 1.76%</title><rect x="945.57" y="448" width="21.13" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.76%</title><rect x="945.57" y="432" width="21.13" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 1.76%</title><rect x="945.57" y="416" width="21.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 1.71%</title><rect x="945.77" y="400" width="20.52" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2922) [FastAPI framework] 0.05%</title><rect x="945.98" y="384" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 1.64%</title><rect x="946.59" y="384" width="19.71" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 0.88%</title><rect x="946.59" y="368" width="10.57" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 0.88%</title><rect x="946.59" y="352" width="10.57" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 0.81%</title><rect x="946.99" y="336" width="9.75" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.03%</title><rect x="947.20" y="320" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:31) [Starlette (ASGI toolkit)] 0.12%</title><rect x="947.60" y="320" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.58%</title><rect x="949.03" y="320" width="6.91" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:155) [FastAPI framework] 0.08%</title><rect x="949.03" y="304" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:160) [FastAPI framework] 0.03%</title><rect x="950.04" y="304" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.44%</title><rect x="950.45" y="304" width="5.28" height="15" fill="#54a24b"/>
+</g>
+<g><title>Request.__init__ (starlette/requests.py:219) [Starlette (ASGI toolkit)] 0.03%</title><rect x="950.65" y="288" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.12%</title><rect x="951.87" y="288" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:694) [FastAPI framework] 0.03%</title><rect x="951.87" y="272" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.07%</title><rect x="952.28" y="272" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.07%</title><rect x="953.50" y="288" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:786) [FastAPI framework] 0.03%</title><rect x="953.50" y="272" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.matches (fastapi/routing.py:1355) [FastAPI framework] 0.46%</title><rect x="957.36" y="368" width="5.49" height="15" fill="#54a24b"/>
+</g>
+<g><title>_unconfigured (fastapi/telemetry/_api.py:288) [FastAPI framework] 0.07%</title><rect x="957.76" y="352" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_logger_provider (logs/_internal/__init__.py:465) [Python stdlib / other] 0.20%</title><rect x="958.78" y="352" width="2.44" height="15" fill="#e45756"/>
+</g>
+<g><title>get_meter_provider (metrics/_internal/__init__.py:1029) [Python stdlib / other] 0.05%</title><rect x="961.22" y="352" width="0.61" height="15" fill="#e45756"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:254) [FastAPI framework] 0.03%</title><rect x="962.85" y="368" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>_route_selected (fastapi/telemetry/_api.py:258) [FastAPI framework] 0.05%</title><rect x="963.45" y="368" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>Thread._bootstrap (threading.py:1045) [Thread pool (sync dependencies, bcrypt)] 0.05%</title><rect x="966.71" y="512" width="0.61" height="15" fill="#ff9da6"/>
+</g>
+<g><title>Thread._bootstrap_inner (threading.py:1083) [Thread pool (sync dependencies, bcrypt)] 0.05%</title><rect x="966.71" y="496" width="0.61" height="15" fill="#ff9da6"/>
+</g>
+<g><title>Thread.run (threading.py:1025) [Thread pool (sync dependencies, bcrypt)] 0.05%</title><rect x="966.71" y="480" width="0.61" height="15" fill="#ff9da6"/>
+</g>
+<g><title>Process.always_pong (uvicorn/supervisors/multiprocess.py:64) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="966.71" y="464" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>Process.pong (uvicorn/supervisors/multiprocess.py:59) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="966.71" y="448" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>_BaseExitStack.__init__ (contextlib.py:485) [Python stdlib / other] 0.05%</title><rect x="967.32" y="512" width="0.61" height="15" fill="#e45756"/>
+</g>
+<g><title>_BaseExitStack.__init__ (contextlib.py:486) [Python stdlib / other] 0.03%</title><rect x="967.93" y="512" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>_operation (fastapi/telemetry/_api.py:200) [FastAPI framework] 0.25%</title><rect x="968.94" y="512" width="3.05" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:820) [FastAPI framework] 0.41%</title><rect x="972.19" y="512" width="4.88" height="15" fill="#54a24b"/>
+</g>
+<g><title>health (app/main.py:41) [Application code] 0.08%</title><rect x="977.07" y="512" width="1.02" height="15" fill="#9d755d"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:129) [FastAPI framework] 0.03%</title><rect x="978.29" y="512" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:243) [FastAPI framework] 0.05%</title><rect x="979.10" y="512" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:259) [FastAPI framework] 0.10%</title><rect x="979.71" y="512" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:273) [FastAPI framework] 0.08%</title><rect x="980.93" y="512" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:275) [FastAPI framework] 0.05%</title><rect x="981.95" y="512" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:277) [FastAPI framework] 0.14%</title><rect x="982.56" y="512" width="1.63" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:279) [FastAPI framework] 0.05%</title><rect x="984.18" y="512" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:281) [FastAPI framework] 0.03%</title><rect x="984.79" y="512" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:283) [FastAPI framework] 0.34%</title><rect x="985.40" y="512" width="4.06" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:288) [FastAPI framework] 0.37%</title><rect x="989.67" y="512" width="4.47" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:291) [FastAPI framework] 0.03%</title><rect x="994.14" y="512" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:293) [FastAPI framework] 0.12%</title><rect x="994.75" y="512" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:296) [FastAPI framework] 0.05%</title><rect x="996.38" y="512" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:298) [FastAPI framework] 0.93%</title><rect x="996.99" y="512" width="11.18" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:307) [FastAPI framework] 0.17%</title><rect x="1008.37" y="512" width="2.03" height="15" fill="#54a24b"/>
+</g>
+<g><title>jsonable_encoder (fastapi/encoders.py:317) [FastAPI framework] 0.07%</title><rect x="1010.60" y="512" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>nullcontext.__enter__ (contextlib.py:790) [Python stdlib / other] 0.03%</title><rect x="1011.41" y="512" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>nullcontext.__exit__ (contextlib.py:792) [Python stdlib / other] 0.03%</title><rect x="1011.82" y="512" width="0.41" height="15" fill="#e45756"/>
+</g>
+<g><title>request_params_to_args (fastapi/dependencies/utils.py:976) [FastAPI framework] 0.08%</title><rect x="1012.23" y="512" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_params_to_args (fastapi/dependencies/utils.py:980) [FastAPI framework] 0.03%</title><rect x="1013.24" y="512" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_params_to_args (fastapi/dependencies/utils.py:982) [FastAPI framework] 0.07%</title><rect x="1013.65" y="512" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_params_to_args (fastapi/dependencies/utils.py:983) [FastAPI framework] 0.10%</title><rect x="1014.46" y="512" width="1.22" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 0.86%</title><rect x="1015.68" y="512" width="10.36" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 0.83%</title><rect x="1015.88" y="496" width="9.96" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 0.07%</title><rect x="1015.88" y="480" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.76%</title><rect x="1016.70" y="480" width="9.14" height="15" fill="#54a24b"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:171) [Starlette (ASGI toolkit)] 0.29%</title><rect x="1017.10" y="464" width="3.45" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.25%</title><rect x="1017.31" y="448" width="3.05" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.22%</title><rect x="1017.51" y="432" width="2.64" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.14%</title><rect x="1017.71" y="416" width="1.63" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:490) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="1017.92" y="400" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:494) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1018.53" y="400" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:172) [Starlette (ASGI toolkit)] 0.14%</title><rect x="1020.56" y="464" width="1.63" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.12%</title><rect x="1020.56" y="448" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.12%</title><rect x="1020.56" y="432" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.12%</title><rect x="1020.56" y="416" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 0.10%</title><rect x="1020.56" y="400" width="1.22" height="15" fill="#f58518"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.15%</title><rect x="1022.39" y="464" width="1.83" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.07%</title><rect x="1023.20" y="448" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:808) [FastAPI framework] 0.07%</title><rect x="1024.42" y="464" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:158) [FastAPI framework] 0.51%</title><rect x="1026.05" y="512" width="6.10" height="15" fill="#54a24b"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:172) [Starlette (ASGI toolkit)] 0.46%</title><rect x="1026.05" y="496" width="5.49" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.44%</title><rect x="1026.05" y="480" width="5.28" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.42%</title><rect x="1026.05" y="464" width="5.08" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.42%</title><rect x="1026.05" y="448" width="5.08" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:461) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1026.05" y="432" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:494) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="1026.86" y="432" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:496) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1027.27" y="432" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:501) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="1028.08" y="432" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:511) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="1028.48" y="432" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 0.15%</title><rect x="1029.09" y="432" width="1.83" height="15" fill="#f58518"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.73%</title><rect x="1032.35" y="512" width="8.74" height="15" fill="#54a24b"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:171) [Starlette (ASGI toolkit)] 0.03%</title><rect x="1032.35" y="496" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.03%</title><rect x="1032.35" y="480" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.03%</title><rect x="1032.35" y="464" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:172) [Starlette (ASGI toolkit)] 0.59%</title><rect x="1032.75" y="496" width="7.11" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.41%</title><rect x="1032.75" y="480" width="4.88" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.39%</title><rect x="1032.75" y="464" width="4.67" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.39%</title><rect x="1032.75" y="448" width="4.67" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:461) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1032.75" y="432" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.03%</title><rect x="1032.75" y="416" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:493) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1033.36" y="432" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:494) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1033.97" y="432" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:496) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1034.58" y="432" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 0.15%</title><rect x="1035.60" y="432" width="1.83" height="15" fill="#f58518"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.08%</title><rect x="1039.86" y="496" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.05%</title><rect x="1040.07" y="480" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:166) [FastAPI framework] 0.25%</title><rect x="1041.08" y="512" width="3.05" height="15" fill="#54a24b"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:172) [Starlette (ASGI toolkit)] 0.19%</title><rect x="1041.08" y="496" width="2.24" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.19%</title><rect x="1041.08" y="480" width="2.24" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.19%</title><rect x="1041.08" y="464" width="2.24" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.19%</title><rect x="1041.08" y="448" width="2.24" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="1042.51" y="432" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>run_endpoint_function (fastapi/routing.py:381) [FastAPI framework] 0.03%</title><rect x="1044.34" y="512" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.03%</title><rect x="1044.94" y="512" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.49%</title><rect x="1045.76" y="512" width="5.89" height="15" fill="#54a24b"/>
+</g>
+<g><title>HTTPConnection.query_params (starlette/requests.py:142) [Starlette (ASGI toolkit)] 0.07%</title><rect x="1045.76" y="496" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 2.71%</title><rect x="1051.65" y="512" width="32.51" height="15" fill="#4c78a8"/>
+</g>
+<g><title>AsyncExitStackMiddleware.__call__ (fastapi/middleware/asyncexitstack.py:18) [FastAPI framework] 1.80%</title><rect x="1051.65" y="496" width="21.54" height="15" fill="#54a24b"/>
+</g>
+<g><title>Router.__call__ (starlette/routing.py:683) [Starlette (ASGI toolkit)] 1.80%</title><rect x="1051.65" y="480" width="21.54" height="15" fill="#4c78a8"/>
+</g>
+<g><title>APIRouter.app (fastapi/routing.py:2930) [FastAPI framework] 1.78%</title><rect x="1051.85" y="464" width="21.34" height="15" fill="#54a24b"/>
+</g>
+<g><title>APIRoute.handle (fastapi/routing.py:1376) [FastAPI framework] 1.76%</title><rect x="1052.06" y="448" width="21.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>Route.handle (starlette/routing.py:289) [Starlette (ASGI toolkit)] 1.76%</title><rect x="1052.06" y="432" width="21.13" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app (fastapi/routing.py:176) [FastAPI framework] 1.76%</title><rect x="1052.06" y="416" width="21.13" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app (starlette/_exception_handler.py:42) [Starlette (ASGI toolkit)] 1.73%</title><rect x="1052.26" y="400" width="20.73" height="15" fill="#4c78a8"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:162) [FastAPI framework] 1.63%</title><rect x="1052.26" y="384" width="19.51" height="15" fill="#54a24b"/>
+</g>
+<g><title>AsyncExitStack.__aenter__ (contextlib.py:713) [Python stdlib / other] 0.05%</title><rect x="1052.26" y="368" width="0.61" height="15" fill="#e45756"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:459) [FastAPI framework] 0.05%</title><rect x="1053.07" y="368" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:528) [FastAPI framework] 0.08%</title><rect x="1053.68" y="368" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:529) [FastAPI framework] 0.30%</title><rect x="1054.70" y="368" width="3.66" height="15" fill="#54a24b"/>
+</g>
+<g><title>_operation (fastapi/telemetry/_api.py:200) [FastAPI framework] 0.03%</title><rect x="1054.90" y="352" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.03%</title><rect x="1055.92" y="352" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:546) [FastAPI framework] 0.07%</title><rect x="1058.36" y="368" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.03%</title><rect x="1058.36" y="352" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:740) [FastAPI framework] 0.20%</title><rect x="1059.58" y="368" width="2.44" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:778) [FastAPI framework] 0.05%</title><rect x="1059.58" y="352" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:763) [FastAPI framework] 0.14%</title><rect x="1062.02" y="368" width="1.63" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.25%</title><rect x="1064.05" y="368" width="3.05" height="15" fill="#54a24b"/>
+</g>
+<g><title>_is_gen_callable (fastapi/dependencies/models.py:169) [FastAPI framework] 0.07%</title><rect x="1064.25" y="352" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>solve_dependencies (fastapi/dependencies/utils.py:820) [FastAPI framework] 0.07%</title><rect x="1065.47" y="352" width="0.81" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.12%</title><rect x="1067.10" y="368" width="1.42" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.05%</title><rect x="1071.77" y="384" width="0.61" height="15" fill="#54a24b"/>
+</g>
+<g><title>request_response.&lt;locals&gt;.app.&lt;locals&gt;.app (fastapi/routing.py:163) [FastAPI framework] 0.83%</title><rect x="1073.60" y="496" width="9.96" height="15" fill="#54a24b"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:171) [Starlette (ASGI toolkit)] 0.12%</title><rect x="1073.60" y="480" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.12%</title><rect x="1073.60" y="464" width="1.42" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.07%</title><rect x="1074.01" y="448" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.03%</title><rect x="1074.21" y="432" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>Response.__call__ (starlette/responses.py:172) [Starlette (ASGI toolkit)] 0.56%</title><rect x="1075.02" y="480" width="6.71" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.34%</title><rect x="1075.02" y="464" width="4.06" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 0.34%</title><rect x="1075.02" y="448" width="4.06" height="15" fill="#4c78a8"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 0.32%</title><rect x="1075.02" y="432" width="3.86" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:461) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="1075.02" y="416" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:494) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="1075.43" y="416" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:500) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="1076.65" y="416" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 0.12%</title><rect x="1077.46" y="416" width="1.42" height="15" fill="#f58518"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:785) [FastAPI framework] 0.03%</title><rect x="1081.73" y="480" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:805) [FastAPI framework] 0.08%</title><rect x="1082.13" y="480" width="1.02" height="15" fill="#54a24b"/>
+</g>
+<g><title>get_request_handler.&lt;locals&gt;.app (fastapi/routing.py:808) [FastAPI framework] 0.03%</title><rect x="1083.15" y="480" width="0.41" height="15" fill="#54a24b"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:34) [Starlette (ASGI toolkit)] 0.07%</title><rect x="1084.17" y="512" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 9.59%</title><rect x="1084.98" y="512" width="115.02" height="15" fill="#4c78a8"/>
+<text x="1086.98" y="524">wrap_app_handling</text>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:159) [Starlette (ASGI toolkit)] 0.07%</title><rect x="1084.98" y="496" width="0.81" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="1084.98" y="480" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 5.61%</title><rect x="1085.79" y="496" width="67.27" height="15" fill="#4c78a8"/>
+<text x="1087.79" y="508">ServerErro</text>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:461) [HTTP server (Uvicorn, httptools)] 0.12%</title><rect x="1085.79" y="480" width="1.42" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:494) [HTTP server (Uvicorn, httptools)] 0.10%</title><rect x="1087.62" y="480" width="1.22" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:496) [HTTP server (Uvicorn, httptools)] 0.14%</title><rect x="1088.84" y="480" width="1.63" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:501) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="1090.87" y="480" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:511) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="1091.89" y="480" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 4.79%</title><rect x="1092.70" y="480" width="57.51" height="15" fill="#f58518"/>
+<text x="1094.70" y="492">RequestR</text>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:549) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="1150.21" y="480" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender (starlette/_exception_handler.py:39) [Starlette (ASGI toolkit)] 3.88%</title><rect x="1153.06" y="496" width="46.54" height="15" fill="#4c78a8"/>
+<text x="1155.06" y="508">wrap_ap</text>
+</g>
+<g><title>ServerErrorMiddleware.__call__.&lt;locals&gt;._send (starlette/middleware/errors.py:161) [Starlette (ASGI toolkit)] 3.69%</title><rect x="1153.26" y="480" width="44.30" height="15" fill="#4c78a8"/>
+<text x="1155.26" y="492">Server</text>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:461) [HTTP server (Uvicorn, httptools)] 0.19%</title><rect x="1153.26" y="464" width="2.24" height="15" fill="#f58518"/>
+</g>
+<g><title>Response.__init__ (starlette/responses.py:47) [Starlette (ASGI toolkit)] 0.03%</title><rect x="1153.26" y="448" width="0.41" height="15" fill="#4c78a8"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:493) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="1155.50" y="464" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:494) [HTTP server (Uvicorn, httptools)] 0.07%</title><rect x="1155.90" y="464" width="0.81" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:496) [HTTP server (Uvicorn, httptools)] 0.17%</title><rect x="1156.71" y="464" width="2.03" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:499) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1158.75" y="464" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:500) [HTTP server (Uvicorn, httptools)] 0.05%</title><rect x="1159.36" y="464" width="0.61" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:501) [HTTP server (Uvicorn, httptools)] 0.08%</title><rect x="1159.97" y="464" width="1.02" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:506) [HTTP server (Uvicorn, httptools)] 0.03%</title><rect x="1160.98" y="464" width="0.41" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:511) [HTTP server (Uvicorn, httptools)] 0.15%</title><rect x="1161.39" y="464" width="1.83" height="15" fill="#f58518"/>
+</g>
+<g><title>RequestResponseCycle.send (uvicorn/protocols/http/httptools_impl.py:522) [HTTP server (Uvicorn, httptools)] 2.83%</title><rect x="1163.42" y="464" width="33.94" height="15" fill="#f58518"/>
+</g>
+</svg>
