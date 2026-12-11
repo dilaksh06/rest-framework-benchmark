@@ -1,0 +1,3 @@
+{"framework":"nestjs","endpoint":"me","rate":1000,"warm_s":60,"meas_s":180,
+ "start":"2026-12-09T19:10:58+05:30","end":"2026-12-09T19:15:15+05:30","cpu_temp_start":"37.0","cpu_temp_end":"41.0",
+ "api_ip":"172.18.0.3","git":"f903592","kernel":"7.0.0-48-generic"}

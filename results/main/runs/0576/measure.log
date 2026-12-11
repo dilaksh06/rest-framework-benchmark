@@ -1,0 +1,2 @@
+time="2026-12-10T13:42:48+05:30" level=warning msg="Insufficient VUs, reached 1500 active VUs and cannot initialize more" executor=constant-arrival-rate scenario=main
+health rate=7000 reqs=1251881 p99=389.35ms dropped=8122 vus_max=1500/1500

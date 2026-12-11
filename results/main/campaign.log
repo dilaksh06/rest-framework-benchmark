@@ -1,0 +1,1632 @@
+2026-12-08T12:44:51+05:30 campaign start/resume, git e4ffa65, 0/810 done
+2026-12-08T12:45:29+05:30 primed
+2026-12-08T12:45:29+05:30 run 0001/810 equal b1 fastapi login 100% 25
+2026-12-08T12:45:55+05:30 campaign start/resume, git e4ffa65, 0/810 done
+login rate=25 reqs=4502 p99=255.16ms dropped=0 vus_max=50/50
+2026-12-08T12:50:08+05:30 run 0002/810 equal b1 nestjs me 25% 500
+me rate=500 reqs=90003 p99=1.08ms dropped=0 vus_max=500/500
+2026-12-08T12:54:45+05:30 run 0003/810 equal b1 nestjs me 100% 2000
+me rate=2000 reqs=360003 p99=0.92ms dropped=0 vus_max=1500/1500
+2026-12-08T12:59:23+05:30 run 0004/810 equal b1 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337503 p99=1.77ms dropped=0 vus_max=1500/1500
+2026-12-08T13:04:01+05:30 run 0005/810 equal b1 express list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=1.98ms dropped=0 vus_max=1200/1200
+2026-12-08T13:08:38+05:30 run 0006/810 equal b1 nestjs login 50% 12
+login rate=12 reqs=2162 p99=61.07ms dropped=0 vus_max=50/50
+2026-12-08T13:13:16+05:30 run 0007/810 equal b1 express create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.90ms dropped=0 vus_max=500/500
+2026-12-08T13:17:53+05:30 run 0008/810 equal b1 nestjs health 25% 1750
+health rate=1750 reqs=315003 p99=0.41ms dropped=0 vus_max=1500/1500
+2026-12-08T13:22:30+05:30 run 0009/810 equal b1 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=1.12ms dropped=0 vus_max=1250/1250
+2026-12-08T13:27:08+05:30 run 0010/810 equal b1 express list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=2.66ms dropped=0 vus_max=1500/1500
+2026-12-08T13:31:45+05:30 run 0011/810 equal b1 express create_user 75% 1500
+2026-12-08T13:37:34+05:30 campaign start/resume, git f903592, 9/810 done
+2026-12-08T13:38:12+05:30 primed
+2026-12-08T13:38:12+05:30 run 0001/810 equal b1 fastapi login 100% 25
+login rate=25 reqs=4502 p99=74.48ms dropped=0 vus_max=50/50
+2026-12-08T13:42:51+05:30 run 0011/810 equal b1 express create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=5.95ms dropped=0 vus_max=1500/1500
+2026-12-08T13:47:28+05:30 run 0012/810 equal b1 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=12.12ms dropped=0 vus_max=1500/1500
+2026-12-08T13:52:05+05:30 run 0013/810 equal b1 fastapi health 50% 3500
+health rate=3500 reqs=630003 p99=0.82ms dropped=0 vus_max=1500/1500
+2026-12-08T13:56:43+05:30 run 0014/810 equal b1 fastapi health 100% 7000
+health rate=7000 reqs=1250941 p99=390.18ms dropped=9062 vus_max=1500/1500
+2026-12-08T14:01:22+05:30 run 0015/810 equal b1 fastapi me 100% 2000
+me rate=2000 reqs=357219 p99=4121.80ms dropped=2784 vus_max=1500/1500
+2026-12-08T14:06:00+05:30 run 0016/810 equal b1 express list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.18ms dropped=0 vus_max=800/800
+2026-12-08T14:10:37+05:30 run 0017/810 equal b1 express login 75% 19
+login rate=19 reqs=3421 p99=66.24ms dropped=0 vus_max=50/50
+2026-12-08T14:15:14+05:30 run 0018/810 equal b1 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.94ms dropped=0 vus_max=1500/1500
+2026-12-08T14:19:52+05:30 run 0019/810 equal b1 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450004 p99=0.69ms dropped=0 vus_max=1500/1500
+2026-12-08T14:24:29+05:30 run 0020/810 equal b1 fastapi create_user 100% 2000
+create_user rate=2000 reqs=356057 p99=3777.75ms dropped=3946 vus_max=1500/1500
+2026-12-08T14:29:07+05:30 run 0021/810 equal b1 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450003 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-08T14:33:44+05:30 run 0022/810 equal b1 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=1.97ms dropped=0 vus_max=1200/1200
+2026-12-08T14:38:21+05:30 run 0023/810 equal b1 nestjs login 25% 6
+login rate=6 reqs=1082 p99=61.69ms dropped=0 vus_max=50/50
+2026-12-08T14:42:59+05:30 run 0024/810 equal b1 express health 25% 1750
+health rate=1750 reqs=315004 p99=0.37ms dropped=0 vus_max=1500/1500
+2026-12-08T14:47:36+05:30 run 0025/810 equal b1 fastapi health 75% 5250
+health rate=5250 reqs=945004 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-08T14:52:14+05:30 run 0026/810 equal b1 express health 75% 5250
+health rate=5250 reqs=945002 p99=0.59ms dropped=0 vus_max=1500/1500
+2026-12-08T14:56:51+05:30 run 0027/810 equal b1 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=2.79ms dropped=0 vus_max=1500/1500
+2026-12-08T15:01:29+05:30 run 0028/810 equal b1 nestjs health 75% 5250
+health rate=5250 reqs=945003 p99=0.63ms dropped=0 vus_max=1500/1500
+2026-12-08T15:06:06+05:30 run 0029/810 equal b1 fastapi me 75% 1500
+me rate=1500 reqs=270004 p99=2.28ms dropped=0 vus_max=1500/1500
+2026-12-08T15:10:44+05:30 run 0030/810 equal b1 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=1.09ms dropped=0 vus_max=1500/1500
+2026-12-08T15:15:21+05:30 run 0031/810 equal b1 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337503 p99=0.68ms dropped=0 vus_max=1500/1500
+2026-12-08T15:19:59+05:30 run 0032/810 equal b1 fastapi me 25% 500
+me rate=500 reqs=90003 p99=1.45ms dropped=0 vus_max=500/500
+2026-12-08T15:24:37+05:30 run 0033/810 equal b1 nestjs me 75% 1500
+me rate=1500 reqs=270003 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-08T15:29:14+05:30 run 0034/810 equal b1 express health 50% 3500
+health rate=3500 reqs=630005 p99=0.79ms dropped=0 vus_max=1500/1500
+2026-12-08T15:33:51+05:30 run 0035/810 equal b1 express me 100% 2000
+me rate=2000 reqs=360002 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-08T15:38:28+05:30 run 0036/810 equal b1 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=12.80ms dropped=0 vus_max=1500/1500
+2026-12-08T15:43:06+05:30 run 0037/810 equal b1 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.95ms dropped=0 vus_max=1000/1000
+2026-12-08T15:47:43+05:30 run 0038/810 equal b1 express login 25% 6
+login rate=6 reqs=1082 p99=61.73ms dropped=0 vus_max=50/50
+2026-12-08T15:52:21+05:30 run 0039/810 equal b1 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=1.04ms dropped=0 vus_max=625/625
+2026-12-08T15:56:58+05:30 run 0040/810 equal b1 nestjs login 100% 25
+login rate=25 reqs=4501 p99=71.54ms dropped=0 vus_max=50/50
+2026-12-08T16:01:36+05:30 run 0041/810 equal b1 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=0.77ms dropped=0 vus_max=1250/1250
+2026-12-08T16:06:13+05:30 run 0042/810 equal b1 fastapi login 75% 19
+login rate=19 reqs=3422 p99=72.70ms dropped=0 vus_max=50/50
+2026-12-08T16:10:51+05:30 run 0043/810 equal b1 express me 25% 500
+me rate=500 reqs=90002 p99=0.93ms dropped=0 vus_max=500/500
+2026-12-08T16:15:28+05:30 run 0044/810 equal b1 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.76ms dropped=0 vus_max=1500/1500
+2026-12-08T16:20:05+05:30 run 0045/810 equal b1 express create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.52ms dropped=0 vus_max=1000/1000
+2026-12-08T16:24:43+05:30 run 0046/810 equal b1 fastapi create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.14ms dropped=0 vus_max=500/500
+2026-12-08T16:29:20+05:30 run 0047/810 equal b1 express health 100% 7000
+health rate=7000 reqs=1259762 p99=11.89ms dropped=241 vus_max=1500/1500
+2026-12-08T16:33:57+05:30 run 0048/810 equal b1 fastapi login 50% 12
+login rate=12 reqs=2162 p99=68.65ms dropped=0 vus_max=50/50
+2026-12-08T16:38:35+05:30 run 0049/810 equal b1 express login 100% 25
+login rate=25 reqs=4502 p99=71.51ms dropped=0 vus_max=50/50
+2026-12-08T16:43:12+05:30 run 0050/810 equal b1 nestjs health 50% 3500
+health rate=3500 reqs=630002 p99=0.59ms dropped=0 vus_max=1500/1500
+2026-12-08T16:47:50+05:30 run 0051/810 equal b1 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=4.09ms dropped=0 vus_max=1200/1200
+2026-12-08T16:52:27+05:30 run 0052/810 equal b1 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=6.02ms dropped=0 vus_max=1000/1000
+2026-12-08T16:57:05+05:30 run 0053/810 equal b1 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112501 p99=0.76ms dropped=0 vus_max=625/625
+2026-12-08T17:01:44+05:30 run 0054/810 equal b1 nestjs create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.84ms dropped=0 vus_max=500/500
+2026-12-08T17:06:22+05:30 run 0055/810 equal b1 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.43ms dropped=0 vus_max=400/400
+2026-12-08T17:10:59+05:30 run 0056/810 equal b1 nestjs create_user 100% 2000
+create_user rate=2000 reqs=359737 p99=158.62ms dropped=265 vus_max=1500/1500
+2026-12-08T17:15:37+05:30 run 0057/810 equal b1 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.10ms dropped=0 vus_max=400/400
+2026-12-08T17:20:18+05:30 run 0058/810 equal b1 nestjs list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.32ms dropped=0 vus_max=800/800
+2026-12-08T17:24:55+05:30 run 0059/810 equal b1 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=449957 p99=549.58ms dropped=44 vus_max=1500/1500
+2026-12-08T17:29:33+05:30 run 0060/810 equal b1 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=16.09ms dropped=0 vus_max=1500/1500
+2026-12-08T17:34:11+05:30 run 0061/810 equal b1 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180001 p99=3.49ms dropped=0 vus_max=1000/1000
+2026-12-08T17:38:49+05:30 run 0062/810 equal b1 nestjs me 50% 1000
+me rate=1000 reqs=180004 p99=1.00ms dropped=0 vus_max=1000/1000
+2026-12-08T17:43:28+05:30 run 0063/810 equal b1 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=9.94ms dropped=0 vus_max=1500/1500
+2026-12-08T17:48:05+05:30 run 0064/810 equal b1 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.76ms dropped=0 vus_max=1250/1250
+2026-12-08T17:52:42+05:30 run 0065/810 equal b1 fastapi me 50% 1000
+me rate=1000 reqs=180003 p99=1.60ms dropped=0 vus_max=1000/1000
+2026-12-08T17:57:20+05:30 run 0066/810 equal b1 express create_user 100% 2000
+create_user rate=2000 reqs=359753 p99=16.29ms dropped=249 vus_max=1500/1500
+2026-12-08T18:01:57+05:30 run 0067/810 equal b1 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.50ms dropped=0 vus_max=400/400
+2026-12-08T18:06:38+05:30 run 0068/810 equal b1 nestjs login 75% 19
+login rate=19 reqs=3422 p99=65.76ms dropped=0 vus_max=50/50
+2026-12-08T18:11:15+05:30 run 0069/810 equal b1 fastapi login 25% 6
+login rate=6 reqs=1082 p99=68.61ms dropped=0 vus_max=50/50
+2026-12-08T18:15:53+05:30 run 0070/810 equal b1 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.73ms dropped=0 vus_max=625/625
+2026-12-08T18:20:30+05:30 run 0071/810 equal b1 express login 50% 12
+login rate=12 reqs=2162 p99=61.41ms dropped=0 vus_max=50/50
+2026-12-08T18:25:07+05:30 run 0072/810 equal b1 fastapi list_users 50% 800
+list_users rate=800 reqs=144001 p99=2.43ms dropped=0 vus_max=800/800
+2026-12-08T18:29:45+05:30 run 0073/810 equal b2 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337501 p99=0.69ms dropped=0 vus_max=1500/1500
+2026-12-08T18:34:22+05:30 run 0074/810 equal b2 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=1.13ms dropped=0 vus_max=1500/1500
+2026-12-08T18:39:00+05:30 run 0075/810 equal b2 nestjs login 50% 12
+login rate=12 reqs=2161 p99=60.88ms dropped=0 vus_max=50/50
+2026-12-08T18:43:37+05:30 run 0076/810 equal b2 express list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=2.75ms dropped=0 vus_max=1500/1500
+2026-12-08T18:48:14+05:30 run 0077/810 equal b2 fastapi health 100% 7000
+health rate=7000 reqs=1259372 p99=342.73ms dropped=631 vus_max=1500/1500
+2026-12-08T18:52:54+05:30 run 0078/810 equal b2 express create_user 100% 2000
+create_user rate=2000 reqs=359842 p99=14.74ms dropped=160 vus_max=1500/1500
+2026-12-08T18:57:32+05:30 run 0079/810 equal b2 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.45ms dropped=0 vus_max=400/400
+2026-12-08T19:02:12+05:30 run 0080/810 equal b2 fastapi me 100% 2000
+me rate=2000 reqs=358489 p99=3934.85ms dropped=1512 vus_max=1500/1500
+2026-12-08T19:06:50+05:30 run 0081/810 equal b2 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=59.90ms dropped=0 vus_max=1500/1500
+2026-12-08T19:11:28+05:30 run 0082/810 equal b2 nestjs health 75% 5250
+health rate=5250 reqs=944999 p99=0.65ms dropped=0 vus_max=1500/1500
+2026-12-08T19:16:05+05:30 run 0083/810 equal b2 nestjs me 100% 2000
+me rate=2000 reqs=360002 p99=0.94ms dropped=0 vus_max=1500/1500
+2026-12-08T19:20:42+05:30 run 0084/810 equal b2 express login 50% 12
+login rate=12 reqs=2161 p99=61.11ms dropped=0 vus_max=50/50
+2026-12-08T19:25:19+05:30 run 0085/810 equal b2 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=10.60ms dropped=0 vus_max=1500/1500
+2026-12-08T19:29:57+05:30 run 0086/810 equal b2 fastapi login 50% 12
+login rate=12 reqs=2162 p99=68.63ms dropped=0 vus_max=50/50
+2026-12-08T19:34:34+05:30 run 0087/810 equal b2 fastapi me 50% 1000
+me rate=1000 reqs=180003 p99=1.60ms dropped=0 vus_max=1000/1000
+2026-12-08T19:39:12+05:30 run 0088/810 equal b2 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=5.98ms dropped=0 vus_max=1500/1500
+2026-12-08T19:43:50+05:30 run 0089/810 equal b2 fastapi login 100% 25
+login rate=25 reqs=4502 p99=74.22ms dropped=0 vus_max=50/50
+2026-12-08T19:48:29+05:30 run 0090/810 equal b2 express create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.94ms dropped=0 vus_max=500/500
+2026-12-08T19:53:06+05:30 run 0091/810 equal b2 express me 100% 2000
+me rate=2000 reqs=360003 p99=0.91ms dropped=0 vus_max=1500/1500
+2026-12-08T19:57:45+05:30 run 0092/810 equal b2 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-08T20:02:23+05:30 run 0093/810 equal b2 express login 75% 19
+login rate=19 reqs=3422 p99=65.83ms dropped=0 vus_max=50/50
+2026-12-08T20:07:00+05:30 run 0094/810 equal b2 fastapi list_users 50% 800
+list_users rate=800 reqs=144002 p99=2.43ms dropped=0 vus_max=800/800
+2026-12-08T20:11:38+05:30 run 0095/810 equal b2 nestjs create_user 100% 2000
+create_user rate=2000 reqs=354527 p99=1017.92ms dropped=5475 vus_max=1500/1500
+2026-12-08T20:16:16+05:30 run 0096/810 equal b2 express create_user 50% 1000
+create_user rate=1000 reqs=180001 p99=2.51ms dropped=0 vus_max=1000/1000
+2026-12-08T20:20:55+05:30 run 0097/810 equal b2 nestjs me 75% 1500
+me rate=1500 reqs=270003 p99=0.96ms dropped=0 vus_max=1500/1500
+2026-12-08T20:25:34+05:30 run 0098/810 equal b2 express me 75% 1500
+me rate=1500 reqs=270002 p99=0.92ms dropped=0 vus_max=1500/1500
+2026-12-08T20:30:11+05:30 run 0099/810 equal b2 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=12.11ms dropped=0 vus_max=1500/1500
+2026-12-08T20:34:49+05:30 run 0100/810 equal b2 express list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.24ms dropped=0 vus_max=800/800
+2026-12-08T20:39:26+05:30 run 0101/810 equal b2 express health 75% 5250
+health rate=5250 reqs=945003 p99=0.54ms dropped=0 vus_max=1500/1500
+2026-12-08T20:44:04+05:30 run 0102/810 equal b2 fastapi login 75% 19
+login rate=19 reqs=3421 p99=72.69ms dropped=0 vus_max=50/50
+2026-12-08T20:48:41+05:30 run 0103/810 equal b2 nestjs health 50% 3500
+health rate=3500 reqs=630002 p99=0.61ms dropped=0 vus_max=1500/1500
+2026-12-08T20:53:18+05:30 run 0104/810 equal b2 express health 50% 3500
+health rate=3500 reqs=630002 p99=0.81ms dropped=0 vus_max=1500/1500
+2026-12-08T20:57:56+05:30 run 0105/810 equal b2 fastapi login 25% 6
+login rate=6 reqs=1082 p99=68.65ms dropped=0 vus_max=50/50
+2026-12-08T21:02:34+05:30 run 0106/810 equal b2 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.75ms dropped=0 vus_max=1500/1500
+2026-12-08T21:07:12+05:30 run 0107/810 equal b2 express health 100% 7000
+health rate=7000 reqs=1260003 p99=8.99ms dropped=0 vus_max=1500/1500
+2026-12-08T21:11:49+05:30 run 0108/810 equal b2 express login 25% 6
+login rate=6 reqs=1082 p99=61.85ms dropped=0 vus_max=50/50
+2026-12-08T21:16:27+05:30 run 0109/810 equal b2 nestjs health 25% 1750
+health rate=1750 reqs=315001 p99=0.42ms dropped=0 vus_max=1500/1500
+2026-12-08T21:21:04+05:30 run 0110/810 equal b2 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.65ms dropped=0 vus_max=1500/1500
+2026-12-08T21:25:41+05:30 run 0111/810 equal b2 fastapi health 75% 5250
+health rate=5250 reqs=945002 p99=1.03ms dropped=0 vus_max=1500/1500
+2026-12-08T21:30:20+05:30 run 0112/810 equal b2 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.74ms dropped=0 vus_max=1250/1250
+2026-12-08T21:34:57+05:30 run 0113/810 equal b2 express create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=6.18ms dropped=0 vus_max=1500/1500
+2026-12-08T21:39:34+05:30 run 0114/810 equal b2 fastapi me 25% 500
+me rate=500 reqs=90003 p99=1.44ms dropped=0 vus_max=500/500
+2026-12-08T21:44:13+05:30 run 0115/810 equal b2 express me 25% 500
+me rate=500 reqs=90003 p99=0.92ms dropped=0 vus_max=500/500
+2026-12-08T21:48:50+05:30 run 0116/810 equal b2 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=2.72ms dropped=0 vus_max=1500/1500
+2026-12-08T21:53:28+05:30 run 0117/810 equal b2 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.96ms dropped=0 vus_max=1000/1000
+2026-12-08T21:58:05+05:30 run 0118/810 equal b2 nestjs list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.16ms dropped=0 vus_max=800/800
+2026-12-08T22:02:42+05:30 run 0119/810 equal b2 fastapi create_user 100% 2000
+create_user rate=2000 reqs=358346 p99=2981.90ms dropped=1656 vus_max=1500/1500
+2026-12-08T22:07:20+05:30 run 0120/810 equal b2 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=2.01ms dropped=0 vus_max=1200/1200
+2026-12-08T22:12:00+05:30 run 0121/810 equal b2 nestjs me 50% 1000
+me rate=1000 reqs=180003 p99=0.98ms dropped=0 vus_max=1000/1000
+2026-12-08T22:16:37+05:30 run 0122/810 equal b2 express health 25% 1750
+health rate=1750 reqs=315002 p99=0.36ms dropped=0 vus_max=1500/1500
+2026-12-08T22:21:14+05:30 run 0123/810 equal b2 fastapi health 50% 3500
+health rate=3500 reqs=630002 p99=0.80ms dropped=0 vus_max=1500/1500
+2026-12-08T22:25:52+05:30 run 0124/810 equal b2 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.02ms dropped=0 vus_max=400/400
+2026-12-08T22:30:30+05:30 run 0125/810 equal b2 nestjs create_user 25% 500
+create_user rate=500 reqs=90002 p99=4.29ms dropped=0 vus_max=500/500
+2026-12-08T22:35:07+05:30 run 0126/810 equal b2 fastapi create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.07ms dropped=0 vus_max=500/500
+2026-12-08T22:39:45+05:30 run 0127/810 equal b2 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-08T22:44:22+05:30 run 0128/810 equal b2 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337501 p99=1.60ms dropped=0 vus_max=1500/1500
+2026-12-08T22:49:00+05:30 run 0129/810 equal b2 fastapi me 75% 1500
+me rate=1500 reqs=270003 p99=1.95ms dropped=0 vus_max=1500/1500
+2026-12-08T22:53:38+05:30 run 0130/810 equal b2 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=9.20ms dropped=0 vus_max=1500/1500
+2026-12-08T22:58:16+05:30 run 0131/810 equal b2 nestjs login 100% 25
+login rate=25 reqs=4501 p99=69.89ms dropped=0 vus_max=50/50
+2026-12-08T23:02:53+05:30 run 0132/810 equal b2 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.94ms dropped=0 vus_max=500/500
+2026-12-08T23:07:30+05:30 run 0133/810 equal b2 nestjs create_user 50% 1000
+create_user rate=1000 reqs=179832 p99=569.88ms dropped=170 vus_max=1000/1000
+2026-12-08T23:12:08+05:30 run 0134/810 equal b2 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216003 p99=4.07ms dropped=0 vus_max=1200/1200
+2026-12-08T23:16:46+05:30 run 0135/810 equal b2 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225000 p99=0.77ms dropped=0 vus_max=1250/1250
+2026-12-08T23:21:24+05:30 run 0136/810 equal b2 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112501 p99=1.04ms dropped=0 vus_max=625/625
+2026-12-08T23:26:01+05:30 run 0137/810 equal b2 express list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.97ms dropped=0 vus_max=1200/1200
+2026-12-08T23:30:39+05:30 run 0138/810 equal b2 nestjs login 75% 19
+login rate=19 reqs=3421 p99=65.94ms dropped=0 vus_max=50/50
+2026-12-08T23:35:16+05:30 run 0139/810 equal b2 nestjs login 25% 6
+login rate=6 reqs=1081 p99=61.67ms dropped=0 vus_max=50/50
+2026-12-08T23:39:54+05:30 run 0140/810 equal b2 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=518.62ms dropped=0 vus_max=1000/1000
+2026-12-08T23:44:31+05:30 run 0141/810 equal b2 express login 100% 25
+login rate=25 reqs=4502 p99=70.63ms dropped=0 vus_max=50/50
+2026-12-08T23:49:09+05:30 run 0142/810 equal b2 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.75ms dropped=0 vus_max=625/625
+2026-12-08T23:53:46+05:30 run 0143/810 equal b2 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=1.11ms dropped=0 vus_max=1250/1250
+2026-12-08T23:58:24+05:30 run 0144/810 equal b2 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.43ms dropped=0 vus_max=400/400
+2026-12-09T00:03:01+05:30 run 0145/810 equal b3 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337503 p99=1.56ms dropped=0 vus_max=1500/1500
+2026-12-09T00:07:39+05:30 run 0146/810 equal b3 fastapi me 25% 500
+me rate=500 reqs=90002 p99=1.43ms dropped=0 vus_max=500/500
+2026-12-09T00:12:17+05:30 run 0147/810 equal b3 nestjs list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.19ms dropped=0 vus_max=800/800
+2026-12-09T00:16:54+05:30 run 0148/810 equal b3 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=8.24ms dropped=0 vus_max=1500/1500
+2026-12-09T00:21:33+05:30 run 0149/810 equal b3 nestjs login 25% 6
+login rate=6 reqs=1081 p99=61.89ms dropped=0 vus_max=50/50
+2026-12-09T00:26:11+05:30 run 0150/810 equal b3 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.93ms dropped=0 vus_max=500/500
+2026-12-09T00:30:49+05:30 run 0151/810 equal b3 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=1.11ms dropped=0 vus_max=1250/1250
+2026-12-09T00:35:26+05:30 run 0152/810 equal b3 express list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=2.61ms dropped=0 vus_max=1500/1500
+2026-12-09T00:40:04+05:30 run 0153/810 equal b3 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.09ms dropped=0 vus_max=400/400
+2026-12-09T00:44:41+05:30 run 0154/810 equal b3 express health 100% 7000
+health rate=7000 reqs=1260003 p99=10.30ms dropped=0 vus_max=1500/1500
+2026-12-09T00:49:19+05:30 run 0155/810 equal b3 nestjs health 25% 1750
+health rate=1750 reqs=315001 p99=0.44ms dropped=0 vus_max=1500/1500
+2026-12-09T00:53:56+05:30 run 0156/810 equal b3 nestjs create_user 25% 500
+create_user rate=500 reqs=90002 p99=4.21ms dropped=0 vus_max=500/500
+2026-12-09T00:58:34+05:30 run 0157/810 equal b3 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=0.78ms dropped=0 vus_max=1250/1250
+2026-12-09T01:03:11+05:30 run 0158/810 equal b3 express create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=7.03ms dropped=0 vus_max=1000/1000
+2026-12-09T01:07:48+05:30 run 0159/810 equal b3 nestjs create_user 100% 2000
+create_user rate=2000 reqs=359731 p99=118.43ms dropped=271 vus_max=1500/1500
+2026-12-09T01:12:26+05:30 run 0160/810 equal b3 nestjs health 75% 5250
+health rate=5250 reqs=944998 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-09T01:17:05+05:30 run 0161/810 equal b3 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.44ms dropped=0 vus_max=400/400
+2026-12-09T01:21:42+05:30 run 0162/810 equal b3 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.72ms dropped=0 vus_max=1500/1500
+2026-12-09T01:26:20+05:30 run 0163/810 equal b3 nestjs login 50% 12
+login rate=12 reqs=2162 p99=60.95ms dropped=0 vus_max=50/50
+2026-12-09T01:30:57+05:30 run 0164/810 equal b3 express me 25% 500
+me rate=500 reqs=90003 p99=0.91ms dropped=0 vus_max=500/500
+2026-12-09T01:35:35+05:30 run 0165/810 equal b3 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.76ms dropped=0 vus_max=1250/1250
+2026-12-09T01:40:12+05:30 run 0166/810 equal b3 nestjs me 100% 2000
+me rate=2000 reqs=360003 p99=0.91ms dropped=0 vus_max=1500/1500
+2026-12-09T01:44:49+05:30 run 0167/810 equal b3 fastapi health 25% 1750
+health rate=1750 reqs=315003 p99=1.08ms dropped=0 vus_max=1500/1500
+2026-12-09T01:49:27+05:30 run 0168/810 equal b3 express list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=1.96ms dropped=0 vus_max=1200/1200
+2026-12-09T01:54:04+05:30 run 0169/810 equal b3 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-09T01:58:42+05:30 run 0170/810 equal b3 fastapi me 75% 1500
+me rate=1500 reqs=270003 p99=2.08ms dropped=0 vus_max=1500/1500
+2026-12-09T02:03:20+05:30 run 0171/810 equal b3 fastapi login 100% 25
+login rate=25 reqs=4502 p99=74.50ms dropped=0 vus_max=50/50
+2026-12-09T02:07:57+05:30 run 0172/810 equal b3 nestjs health 50% 3500
+health rate=3500 reqs=630002 p99=0.54ms dropped=0 vus_max=1500/1500
+2026-12-09T02:12:35+05:30 run 0173/810 equal b3 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-09T02:17:12+05:30 run 0174/810 equal b3 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=97.34ms dropped=0 vus_max=1500/1500
+2026-12-09T02:21:50+05:30 run 0175/810 equal b3 express health 25% 1750
+health rate=1750 reqs=315002 p99=0.35ms dropped=0 vus_max=1500/1500
+2026-12-09T02:26:28+05:30 run 0176/810 equal b3 fastapi me 100% 2000
+me rate=2000 reqs=358547 p99=3918.53ms dropped=1455 vus_max=1500/1500
+2026-12-09T02:31:06+05:30 run 0177/810 equal b3 nestjs me 50% 1000
+me rate=1000 reqs=180003 p99=1.02ms dropped=0 vus_max=1000/1000
+2026-12-09T02:35:43+05:30 run 0178/810 equal b3 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-09T02:40:20+05:30 run 0179/810 equal b3 fastapi health 100% 7000
+health rate=7000 reqs=1259367 p99=337.92ms dropped=636 vus_max=1500/1500
+2026-12-09T02:44:59+05:30 run 0180/810 equal b3 express login 25% 6
+login rate=6 reqs=1081 p99=61.70ms dropped=0 vus_max=50/50
+2026-12-09T02:49:37+05:30 run 0181/810 equal b3 fastapi create_user 100% 2000
+create_user rate=2000 reqs=358519 p99=2175.55ms dropped=1483 vus_max=1500/1500
+2026-12-09T02:54:15+05:30 run 0182/810 equal b3 fastapi login 50% 12
+login rate=12 reqs=2162 p99=68.64ms dropped=0 vus_max=50/50
+2026-12-09T02:58:55+05:30 run 0183/810 equal b3 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288003 p99=14.36ms dropped=0 vus_max=1500/1500
+2026-12-09T03:03:32+05:30 run 0184/810 equal b3 nestjs me 75% 1500
+me rate=1500 reqs=270002 p99=0.99ms dropped=0 vus_max=1500/1500
+2026-12-09T03:08:10+05:30 run 0185/810 equal b3 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.92ms dropped=0 vus_max=625/625
+2026-12-09T03:12:47+05:30 run 0186/810 equal b3 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.48ms dropped=0 vus_max=400/400
+2026-12-09T03:17:25+05:30 run 0187/810 equal b3 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=4.15ms dropped=0 vus_max=1200/1200
+2026-12-09T03:22:03+05:30 run 0188/810 equal b3 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=2.01ms dropped=0 vus_max=1200/1200
+2026-12-09T03:26:41+05:30 run 0189/810 equal b3 fastapi health 75% 5250
+health rate=5250 reqs=945003 p99=0.98ms dropped=0 vus_max=1500/1500
+2026-12-09T03:31:19+05:30 run 0190/810 equal b3 express list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.17ms dropped=0 vus_max=800/800
+2026-12-09T03:35:56+05:30 run 0191/810 equal b3 nestjs login 75% 19
+login rate=19 reqs=3422 p99=66.21ms dropped=0 vus_max=50/50
+2026-12-09T03:40:33+05:30 run 0192/810 equal b3 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=2.79ms dropped=0 vus_max=1500/1500
+2026-12-09T03:45:11+05:30 run 0193/810 equal b3 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-09T03:49:48+05:30 run 0194/810 equal b3 fastapi create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.13ms dropped=0 vus_max=500/500
+2026-12-09T03:54:26+05:30 run 0195/810 equal b3 nestjs create_user 75% 1500
+2026-12-09T08:18:10+05:30 campaign start/resume, git f903592, 194/810 done
+2026-12-09T08:18:52+05:30 primed
+2026-12-09T08:18:52+05:30 run 0195/810 equal b3 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=7.48ms dropped=0 vus_max=1500/1500
+2026-12-09T08:23:30+05:30 run 0196/810 equal b3 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.75ms dropped=0 vus_max=625/625
+2026-12-09T08:28:07+05:30 run 0197/810 equal b3 express login 100% 25
+login rate=25 reqs=4501 p99=70.60ms dropped=0 vus_max=50/50
+2026-12-09T08:32:44+05:30 run 0198/810 equal b3 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.95ms dropped=0 vus_max=1000/1000
+2026-12-09T08:37:20+05:30 run 0199/810 equal b3 express create_user 100% 2000
+create_user rate=2000 reqs=359419 p99=399.35ms dropped=584 vus_max=1500/1500
+2026-12-09T08:41:57+05:30 run 0200/810 equal b3 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337503 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-09T08:46:34+05:30 run 0201/810 equal b3 fastapi me 50% 1000
+me rate=1000 reqs=180004 p99=1.61ms dropped=0 vus_max=1000/1000
+2026-12-09T08:51:11+05:30 run 0202/810 equal b3 express login 75% 19
+login rate=19 reqs=3422 p99=65.94ms dropped=0 vus_max=50/50
+2026-12-09T08:55:48+05:30 run 0203/810 equal b3 nestjs login 100% 25
+login rate=25 reqs=4501 p99=71.30ms dropped=0 vus_max=50/50
+2026-12-09T09:00:25+05:30 run 0204/810 equal b3 fastapi health 50% 3500
+health rate=3500 reqs=630003 p99=0.83ms dropped=0 vus_max=1500/1500
+2026-12-09T09:05:04+05:30 run 0205/810 equal b3 express health 50% 3500
+health rate=3500 reqs=630002 p99=0.85ms dropped=0 vus_max=1500/1500
+2026-12-09T09:09:41+05:30 run 0206/810 equal b3 express create_user 25% 500
+create_user rate=500 reqs=90002 p99=250.04ms dropped=0 vus_max=500/500
+2026-12-09T09:14:17+05:30 run 0207/810 equal b3 express health 75% 5250
+health rate=5250 reqs=945003 p99=0.58ms dropped=0 vus_max=1500/1500
+2026-12-09T09:18:54+05:30 run 0208/810 equal b3 express me 100% 2000
+me rate=2000 reqs=360002 p99=0.90ms dropped=0 vus_max=1500/1500
+2026-12-09T09:23:31+05:30 run 0209/810 equal b3 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=3.46ms dropped=0 vus_max=1000/1000
+2026-12-09T09:28:08+05:30 run 0210/810 equal b3 fastapi login 25% 6
+login rate=6 reqs=1081 p99=68.63ms dropped=0 vus_max=50/50
+2026-12-09T09:32:45+05:30 run 0211/810 equal b3 fastapi login 75% 19
+login rate=19 reqs=3421 p99=72.53ms dropped=0 vus_max=50/50
+2026-12-09T09:37:24+05:30 run 0212/810 equal b3 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=12.39ms dropped=0 vus_max=1500/1500
+2026-12-09T09:42:01+05:30 run 0213/810 equal b3 express create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=4.84ms dropped=0 vus_max=1500/1500
+2026-12-09T09:46:38+05:30 run 0214/810 equal b3 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=3.13ms dropped=0 vus_max=1000/1000
+2026-12-09T09:51:15+05:30 run 0215/810 equal b3 express login 50% 12
+login rate=12 reqs=2162 p99=61.26ms dropped=0 vus_max=50/50
+2026-12-09T09:55:53+05:30 run 0216/810 equal b3 fastapi list_users 50% 800
+list_users rate=800 reqs=144001 p99=2.44ms dropped=0 vus_max=800/800
+2026-12-09T10:00:31+05:30 run 0217/810 equal b4 nestjs login 100% 25
+login rate=25 reqs=4502 p99=70.91ms dropped=0 vus_max=50/50
+2026-12-09T10:05:08+05:30 run 0218/810 equal b4 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=17.09ms dropped=0 vus_max=1500/1500
+2026-12-09T10:09:46+05:30 run 0219/810 equal b4 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=15.71ms dropped=0 vus_max=1500/1500
+2026-12-09T10:14:25+05:30 run 0220/810 equal b4 nestjs health 25% 1750
+health rate=1750 reqs=315003 p99=0.42ms dropped=0 vus_max=1500/1500
+2026-12-09T10:19:02+05:30 run 0221/810 equal b4 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=9.12ms dropped=0 vus_max=1000/1000
+2026-12-09T10:23:39+05:30 run 0222/810 equal b4 express login 50% 12
+login rate=12 reqs=2161 p99=61.06ms dropped=0 vus_max=50/50
+2026-12-09T10:28:20+05:30 run 0223/810 equal b4 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.71ms dropped=0 vus_max=1500/1500
+2026-12-09T10:32:57+05:30 run 0224/810 equal b4 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=450004 p99=62.55ms dropped=0 vus_max=1500/1500
+2026-12-09T10:37:34+05:30 run 0225/810 equal b4 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.63ms dropped=0 vus_max=1500/1500
+2026-12-09T10:42:11+05:30 run 0226/810 equal b4 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.72ms dropped=0 vus_max=1500/1500
+2026-12-09T10:46:48+05:30 run 0227/810 equal b4 nestjs health 75% 5250
+health rate=5250 reqs=945005 p99=0.66ms dropped=0 vus_max=1500/1500
+2026-12-09T10:51:25+05:30 run 0228/810 equal b4 express health 100% 7000
+health rate=7000 reqs=1260003 p99=11.40ms dropped=0 vus_max=1500/1500
+2026-12-09T10:56:03+05:30 run 0229/810 equal b4 fastapi me 50% 1000
+me rate=1000 reqs=180003 p99=1.60ms dropped=0 vus_max=1000/1000
+2026-12-09T11:00:41+05:30 run 0230/810 equal b4 express create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=12.76ms dropped=0 vus_max=1500/1500
+2026-12-09T11:05:18+05:30 run 0231/810 equal b4 fastapi login 50% 12
+login rate=12 reqs=2162 p99=68.62ms dropped=0 vus_max=50/50
+2026-12-09T11:09:56+05:30 run 0232/810 equal b4 fastapi health 50% 3500
+health rate=3500 reqs=630003 p99=0.81ms dropped=0 vus_max=1500/1500
+2026-12-09T11:14:33+05:30 run 0233/810 equal b4 fastapi health 75% 5250
+health rate=5250 reqs=945002 p99=0.91ms dropped=0 vus_max=1500/1500
+2026-12-09T11:19:11+05:30 run 0234/810 equal b4 nestjs create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.01ms dropped=0 vus_max=500/500
+2026-12-09T11:23:49+05:30 run 0235/810 equal b4 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=1.12ms dropped=0 vus_max=1250/1250
+2026-12-09T11:28:27+05:30 run 0236/810 equal b4 express create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.81ms dropped=0 vus_max=500/500
+2026-12-09T11:33:05+05:30 run 0237/810 equal b4 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=391.62ms dropped=0 vus_max=1500/1500
+2026-12-09T11:37:44+05:30 run 0238/810 equal b4 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225003 p99=0.77ms dropped=0 vus_max=1250/1250
+2026-12-09T11:42:22+05:30 run 0239/810 equal b4 nestjs me 75% 1500
+me rate=1500 reqs=270003 p99=1.04ms dropped=0 vus_max=1500/1500
+2026-12-09T11:46:59+05:30 run 0240/810 equal b4 express list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=1.96ms dropped=0 vus_max=1200/1200
+2026-12-09T11:51:36+05:30 run 0241/810 equal b4 fastapi health 100% 7000
+health rate=7000 reqs=1253645 p99=381.10ms dropped=6358 vus_max=1500/1500
+2026-12-09T11:56:15+05:30 run 0242/810 equal b4 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.76ms dropped=0 vus_max=625/625
+2026-12-09T12:00:52+05:30 run 0243/810 equal b4 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.96ms dropped=0 vus_max=500/500
+2026-12-09T12:05:29+05:30 run 0244/810 equal b4 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-09T12:10:06+05:30 run 0245/810 equal b4 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.98ms dropped=0 vus_max=1200/1200
+2026-12-09T12:14:43+05:30 run 0246/810 equal b4 nestjs create_user 100% 2000
+create_user rate=2000 reqs=360001 p99=6.82ms dropped=0 vus_max=1500/1500
+2026-12-09T12:19:21+05:30 run 0247/810 equal b4 nestjs login 50% 12
+login rate=12 reqs=2162 p99=60.94ms dropped=0 vus_max=50/50
+2026-12-09T12:23:58+05:30 run 0248/810 equal b4 express create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.12ms dropped=0 vus_max=1000/1000
+2026-12-09T12:28:36+05:30 run 0249/810 equal b4 express health 50% 3500
+health rate=3500 reqs=630005 p99=0.80ms dropped=0 vus_max=1500/1500
+2026-12-09T12:33:13+05:30 run 0250/810 equal b4 fastapi me 25% 500
+me rate=500 reqs=90002 p99=1.44ms dropped=0 vus_max=500/500
+2026-12-09T12:37:51+05:30 run 0251/810 equal b4 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=0.85ms dropped=0 vus_max=1250/1250
+2026-12-09T12:42:28+05:30 run 0252/810 equal b4 fastapi me 75% 1500
+me rate=1500 reqs=270003 p99=3.20ms dropped=0 vus_max=1500/1500
+2026-12-09T12:47:06+05:30 run 0253/810 equal b4 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=1.04ms dropped=0 vus_max=1500/1500
+2026-12-09T12:51:43+05:30 run 0254/810 equal b4 express health 25% 1750
+health rate=1750 reqs=315003 p99=0.39ms dropped=0 vus_max=1500/1500
+2026-12-09T12:56:21+05:30 run 0255/810 equal b4 nestjs me 100% 2000
+me rate=2000 reqs=360003 p99=1.00ms dropped=0 vus_max=1500/1500
+2026-12-09T13:00:58+05:30 run 0256/810 equal b4 nestjs list_users 25% 400
+list_users rate=400 reqs=72001 p99=1.50ms dropped=0 vus_max=400/400
+2026-12-09T13:05:35+05:30 run 0257/810 equal b4 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.99ms dropped=0 vus_max=1000/1000
+2026-12-09T13:10:12+05:30 run 0258/810 equal b4 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-09T13:14:49+05:30 run 0259/810 equal b4 fastapi create_user 100% 2000
+create_user rate=2000 reqs=357777 p99=3600.37ms dropped=2225 vus_max=1500/1500
+2026-12-09T13:19:27+05:30 run 0260/810 equal b4 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-09T13:24:06+05:30 run 0261/810 equal b4 fastapi login 25% 6
+login rate=6 reqs=1082 p99=68.65ms dropped=0 vus_max=50/50
+2026-12-09T13:28:44+05:30 run 0262/810 equal b4 express list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.19ms dropped=0 vus_max=800/800
+2026-12-09T13:33:21+05:30 run 0263/810 equal b4 nestjs login 75% 19
+login rate=19 reqs=3422 p99=65.63ms dropped=0 vus_max=50/50
+2026-12-09T13:37:58+05:30 run 0264/810 equal b4 fastapi login 75% 19
+login rate=19 reqs=3422 p99=72.72ms dropped=0 vus_max=50/50
+2026-12-09T13:42:36+05:30 run 0265/810 equal b4 nestjs me 50% 1000
+me rate=1000 reqs=180003 p99=1.00ms dropped=0 vus_max=1000/1000
+2026-12-09T13:47:13+05:30 run 0266/810 equal b4 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.43ms dropped=0 vus_max=400/400
+2026-12-09T13:51:50+05:30 run 0267/810 equal b4 express me 25% 500
+me rate=500 reqs=90003 p99=0.90ms dropped=0 vus_max=500/500
+2026-12-09T13:56:27+05:30 run 0268/810 equal b4 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=4.09ms dropped=0 vus_max=1200/1200
+2026-12-09T14:01:04+05:30 run 0269/810 equal b4 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=2.18ms dropped=0 vus_max=1500/1500
+2026-12-09T14:05:42+05:30 run 0270/810 equal b4 nestjs login 25% 6
+login rate=6 reqs=1082 p99=61.51ms dropped=0 vus_max=50/50
+2026-12-09T14:10:19+05:30 run 0271/810 equal b4 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=3.08ms dropped=0 vus_max=1500/1500
+2026-12-09T14:14:56+05:30 run 0272/810 equal b4 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.35ms dropped=0 vus_max=1000/1000
+2026-12-09T14:19:34+05:30 run 0273/810 equal b4 express health 75% 5250
+health rate=5250 reqs=944803 p99=0.78ms dropped=205 vus_max=1500/1500
+2026-12-09T14:24:12+05:30 run 0274/810 equal b4 fastapi create_user 25% 500
+create_user rate=500 reqs=90001 p99=2.03ms dropped=0 vus_max=500/500
+2026-12-09T14:28:50+05:30 run 0275/810 equal b4 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=16.23ms dropped=0 vus_max=1500/1500
+2026-12-09T14:33:27+05:30 run 0276/810 equal b4 fastapi me 100% 2000
+me rate=2000 reqs=357332 p99=4207.41ms dropped=2670 vus_max=1500/1500
+2026-12-09T14:38:04+05:30 run 0277/810 equal b4 fastapi list_users 50% 800
+list_users rate=800 reqs=144002 p99=2.45ms dropped=0 vus_max=800/800
+2026-12-09T14:42:42+05:30 run 0278/810 equal b4 express create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=8.25ms dropped=0 vus_max=1500/1500
+2026-12-09T14:47:19+05:30 run 0279/810 equal b4 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=1.06ms dropped=0 vus_max=625/625
+2026-12-09T14:51:59+05:30 run 0280/810 equal b4 express login 25% 6
+login rate=6 reqs=1082 p99=61.38ms dropped=0 vus_max=50/50
+2026-12-09T14:56:36+05:30 run 0281/810 equal b4 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.07ms dropped=0 vus_max=400/400
+2026-12-09T15:01:14+05:30 run 0282/810 equal b4 express login 75% 19
+login rate=19 reqs=3422 p99=66.15ms dropped=0 vus_max=50/50
+2026-12-09T15:05:51+05:30 run 0283/810 equal b4 nestjs health 50% 3500
+health rate=3500 reqs=630003 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-09T15:10:28+05:30 run 0284/810 equal b4 fastapi login 100% 25
+login rate=25 reqs=4502 p99=303.97ms dropped=0 vus_max=50/50
+2026-12-09T15:15:05+05:30 run 0285/810 equal b4 express list_users 100% 1600
+list_users rate=1600 reqs=288000 p99=3.09ms dropped=0 vus_max=1500/1500
+2026-12-09T15:19:43+05:30 run 0286/810 equal b4 nestjs list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.57ms dropped=0 vus_max=800/800
+2026-12-09T15:24:20+05:30 run 0287/810 equal b4 express me 100% 2000
+me rate=2000 reqs=360003 p99=0.90ms dropped=0 vus_max=1500/1500
+2026-12-09T15:28:57+05:30 run 0288/810 equal b4 express login 100% 25
+login rate=25 reqs=4502 p99=72.49ms dropped=0 vus_max=50/50
+2026-12-09T15:33:34+05:30 run 0289/810 equal b5 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=1.05ms dropped=0 vus_max=625/625
+2026-12-09T15:38:11+05:30 run 0290/810 equal b5 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=3.13ms dropped=0 vus_max=1000/1000
+2026-12-09T15:42:49+05:30 run 0291/810 equal b5 express login 75% 19
+login rate=19 reqs=3422 p99=65.57ms dropped=0 vus_max=50/50
+2026-12-09T15:47:27+05:30 run 0292/810 equal b5 fastapi me 100% 2000
+me rate=2000 reqs=358058 p99=4641.00ms dropped=1945 vus_max=1500/1500
+2026-12-09T15:52:04+05:30 run 0293/810 equal b5 nestjs me 100% 2000
+me rate=2000 reqs=360002 p99=0.96ms dropped=0 vus_max=1500/1500
+2026-12-09T15:56:41+05:30 run 0294/810 equal b5 fastapi health 75% 5250
+health rate=5250 reqs=945003 p99=0.92ms dropped=0 vus_max=1500/1500
+2026-12-09T16:01:19+05:30 run 0295/810 equal b5 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.97ms dropped=0 vus_max=1200/1200
+2026-12-09T16:05:56+05:30 run 0296/810 equal b5 fastapi create_user 100% 2000
+create_user rate=2000 reqs=359873 p99=1340.78ms dropped=130 vus_max=1500/1500
+2026-12-09T16:10:34+05:30 run 0297/810 equal b5 fastapi login 25% 6
+login rate=6 reqs=1082 p99=68.64ms dropped=0 vus_max=50/50
+2026-12-09T16:15:13+05:30 run 0298/810 equal b5 express me 25% 500
+me rate=500 reqs=90003 p99=0.92ms dropped=0 vus_max=500/500
+2026-12-09T16:19:50+05:30 run 0299/810 equal b5 fastapi health 100% 7000
+health rate=7000 reqs=1258024 p99=352.32ms dropped=1979 vus_max=1500/1500
+2026-12-09T16:24:29+05:30 run 0300/810 equal b5 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.94ms dropped=0 vus_max=500/500
+2026-12-09T16:29:06+05:30 run 0301/810 equal b5 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270003 p99=5.40ms dropped=0 vus_max=1500/1500
+2026-12-09T16:33:43+05:30 run 0302/810 equal b5 fastapi me 75% 1500
+me rate=1500 reqs=270004 p99=2.21ms dropped=0 vus_max=1500/1500
+2026-12-09T16:38:22+05:30 run 0303/810 equal b5 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.08ms dropped=0 vus_max=1000/1000
+2026-12-09T16:42:59+05:30 run 0304/810 equal b5 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=132.88ms dropped=0 vus_max=1500/1500
+2026-12-09T16:47:38+05:30 run 0305/810 equal b5 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225000 p99=0.81ms dropped=0 vus_max=1250/1250
+2026-12-09T16:52:15+05:30 run 0306/810 equal b5 nestjs login 75% 19
+login rate=19 reqs=3422 p99=65.93ms dropped=0 vus_max=50/50
+2026-12-09T16:56:52+05:30 run 0307/810 equal b5 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.76ms dropped=0 vus_max=625/625
+2026-12-09T17:01:29+05:30 run 0308/810 equal b5 nestjs health 25% 1750
+health rate=1750 reqs=315000 p99=0.43ms dropped=0 vus_max=1500/1500
+2026-12-09T17:06:06+05:30 run 0309/810 equal b5 nestjs list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.18ms dropped=0 vus_max=800/800
+2026-12-09T17:10:43+05:30 run 0310/810 equal b5 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-09T17:15:21+05:30 run 0311/810 equal b5 express list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.17ms dropped=0 vus_max=800/800
+2026-12-09T17:19:58+05:30 run 0312/810 equal b5 fastapi health 50% 3500
+health rate=3500 reqs=630002 p99=0.80ms dropped=0 vus_max=1500/1500
+2026-12-09T17:24:35+05:30 run 0313/810 equal b5 express create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=5.14ms dropped=0 vus_max=1500/1500
+2026-12-09T17:29:13+05:30 run 0314/810 equal b5 nestjs create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.89ms dropped=0 vus_max=500/500
+2026-12-09T17:33:50+05:30 run 0315/810 equal b5 express list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=2.68ms dropped=0 vus_max=1500/1500
+2026-12-09T17:38:27+05:30 run 0316/810 equal b5 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.49ms dropped=0 vus_max=400/400
+2026-12-09T17:43:05+05:30 run 0317/810 equal b5 nestjs create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=7.71ms dropped=0 vus_max=1500/1500
+2026-12-09T17:47:42+05:30 run 0318/810 equal b5 express health 25% 1750
+health rate=1750 reqs=315002 p99=0.37ms dropped=0 vus_max=1500/1500
+2026-12-09T17:52:21+05:30 run 0319/810 equal b5 express health 100% 7000
+health rate=7000 reqs=1260003 p99=11.55ms dropped=0 vus_max=1500/1500
+2026-12-09T17:56:58+05:30 run 0320/810 equal b5 fastapi create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.09ms dropped=0 vus_max=500/500
+2026-12-09T18:01:36+05:30 run 0321/810 equal b5 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=12.53ms dropped=0 vus_max=1500/1500
+2026-12-09T18:06:14+05:30 run 0322/810 equal b5 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.06ms dropped=0 vus_max=400/400
+2026-12-09T18:10:51+05:30 run 0323/810 equal b5 express health 50% 3500
+health rate=3500 reqs=630002 p99=0.79ms dropped=0 vus_max=1500/1500
+2026-12-09T18:15:29+05:30 run 0324/810 equal b5 express me 100% 2000
+me rate=2000 reqs=360002 p99=0.89ms dropped=0 vus_max=1500/1500
+2026-12-09T18:20:06+05:30 run 0325/810 equal b5 fastapi list_users 50% 800
+list_users rate=800 reqs=144002 p99=2.46ms dropped=0 vus_max=800/800
+2026-12-09T18:24:44+05:30 run 0326/810 equal b5 express login 25% 6
+login rate=6 reqs=1081 p99=61.75ms dropped=0 vus_max=50/50
+2026-12-09T18:29:21+05:30 run 0327/810 equal b5 fastapi me 50% 1000
+me rate=1000 reqs=180002 p99=1.60ms dropped=0 vus_max=1000/1000
+2026-12-09T18:33:59+05:30 run 0328/810 equal b5 nestjs login 50% 12
+login rate=12 reqs=2162 p99=60.92ms dropped=0 vus_max=50/50
+2026-12-09T18:38:36+05:30 run 0329/810 equal b5 express login 100% 25
+login rate=25 reqs=4502 p99=71.42ms dropped=0 vus_max=50/50
+2026-12-09T18:43:13+05:30 run 0330/810 equal b5 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=2.77ms dropped=0 vus_max=1500/1500
+2026-12-09T18:47:50+05:30 run 0331/810 equal b5 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450001 p99=0.65ms dropped=0 vus_max=1500/1500
+2026-12-09T18:52:28+05:30 run 0332/810 equal b5 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=4.16ms dropped=0 vus_max=1200/1200
+2026-12-09T18:57:05+05:30 run 0333/810 equal b5 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=13.59ms dropped=0 vus_max=1500/1500
+2026-12-09T19:01:43+05:30 run 0334/810 equal b5 nestjs health 50% 3500
+health rate=3500 reqs=630000 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-09T19:06:20+05:30 run 0335/810 equal b5 express login 50% 12
+login rate=12 reqs=2162 p99=61.55ms dropped=0 vus_max=50/50
+2026-12-09T19:10:58+05:30 run 0336/810 equal b5 nestjs me 50% 1000
+me rate=1000 reqs=180003 p99=1.04ms dropped=0 vus_max=1000/1000
+2026-12-09T19:15:35+05:30 run 0337/810 equal b5 express list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.94ms dropped=0 vus_max=1200/1200
+2026-12-09T19:20:12+05:30 run 0338/810 equal b5 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.69ms dropped=0 vus_max=1500/1500
+2026-12-09T19:24:49+05:30 run 0339/810 equal b5 fastapi login 75% 19
+login rate=19 reqs=3421 p99=72.74ms dropped=0 vus_max=50/50
+2026-12-09T19:29:28+05:30 run 0340/810 equal b5 express create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.84ms dropped=0 vus_max=500/500
+2026-12-09T19:34:05+05:30 run 0341/810 equal b5 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=1.67ms dropped=0 vus_max=1500/1500
+2026-12-09T19:38:43+05:30 run 0342/810 equal b5 nestjs login 25% 6
+login rate=6 reqs=1082 p99=61.68ms dropped=0 vus_max=50/50
+2026-12-09T19:43:20+05:30 run 0343/810 equal b5 express create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.18ms dropped=0 vus_max=1000/1000
+2026-12-09T19:47:58+05:30 run 0344/810 equal b5 nestjs me 75% 1500
+me rate=1500 reqs=270003 p99=1.03ms dropped=0 vus_max=1500/1500
+2026-12-09T19:52:35+05:30 run 0345/810 equal b5 fastapi login 50% 12
+login rate=12 reqs=2161 p99=68.63ms dropped=0 vus_max=50/50
+2026-12-09T19:57:12+05:30 run 0346/810 equal b5 fastapi login 100% 25
+login rate=25 reqs=4502 p99=74.64ms dropped=0 vus_max=50/50
+2026-12-09T20:01:50+05:30 run 0347/810 equal b5 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.69ms dropped=0 vus_max=1500/1500
+2026-12-09T20:06:27+05:30 run 0348/810 equal b5 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.94ms dropped=0 vus_max=1000/1000
+2026-12-09T20:11:05+05:30 run 0349/810 equal b5 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=26.79ms dropped=0 vus_max=1500/1500
+2026-12-09T20:15:42+05:30 run 0350/810 equal b5 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.75ms dropped=0 vus_max=1500/1500
+2026-12-09T20:20:20+05:30 run 0351/810 equal b5 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.92ms dropped=0 vus_max=1500/1500
+2026-12-09T20:24:57+05:30 run 0352/810 equal b5 express health 75% 5250
+health rate=5250 reqs=945003 p99=0.53ms dropped=0 vus_max=1500/1500
+2026-12-09T20:29:35+05:30 run 0353/810 equal b5 express create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=8.92ms dropped=0 vus_max=1500/1500
+2026-12-09T20:34:12+05:30 run 0354/810 equal b5 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.42ms dropped=0 vus_max=400/400
+2026-12-09T20:38:49+05:30 run 0355/810 equal b5 nestjs health 75% 5250
+health rate=5250 reqs=945002 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-09T20:43:27+05:30 run 0356/810 equal b5 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.74ms dropped=0 vus_max=1250/1250
+2026-12-09T20:48:04+05:30 run 0357/810 equal b5 fastapi me 25% 500
+me rate=500 reqs=90003 p99=1.45ms dropped=0 vus_max=500/500
+2026-12-09T20:52:41+05:30 run 0358/810 equal b5 nestjs login 100% 25
+login rate=25 reqs=4502 p99=71.22ms dropped=0 vus_max=50/50
+2026-12-09T20:57:19+05:30 run 0359/810 equal b5 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=1.12ms dropped=0 vus_max=1250/1250
+2026-12-09T21:01:56+05:30 run 0360/810 equal b5 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-09T21:06:34+05:30 run 0361/810 equal b6 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=1.06ms dropped=0 vus_max=1500/1500
+2026-12-09T21:11:11+05:30 run 0362/810 equal b6 fastapi login 75% 19
+login rate=19 reqs=3422 p99=72.65ms dropped=0 vus_max=50/50
+2026-12-09T21:15:49+05:30 run 0363/810 equal b6 fastapi me 75% 1500
+me rate=1500 reqs=270003 p99=2.01ms dropped=0 vus_max=1500/1500
+2026-12-09T21:20:26+05:30 run 0364/810 equal b6 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-09T21:25:04+05:30 run 0365/810 equal b6 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=2.78ms dropped=0 vus_max=1500/1500
+2026-12-09T21:29:41+05:30 run 0366/810 equal b6 nestjs login 75% 19
+login rate=19 reqs=3422 p99=66.15ms dropped=0 vus_max=50/50
+2026-12-09T21:34:18+05:30 run 0367/810 equal b6 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.43ms dropped=0 vus_max=400/400
+2026-12-09T21:38:56+05:30 run 0368/810 equal b6 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=11.24ms dropped=0 vus_max=1500/1500
+2026-12-09T21:43:33+05:30 run 0369/810 equal b6 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=207.76ms dropped=0 vus_max=1500/1500
+2026-12-09T21:48:11+05:30 run 0370/810 equal b6 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=1.05ms dropped=0 vus_max=625/625
+2026-12-09T21:52:48+05:30 run 0371/810 equal b6 express create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=5.05ms dropped=0 vus_max=1500/1500
+2026-12-09T21:57:26+05:30 run 0372/810 equal b6 nestjs list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.24ms dropped=0 vus_max=800/800
+2026-12-09T22:02:03+05:30 run 0373/810 equal b6 express health 50% 3500
+health rate=3500 reqs=630000 p99=0.84ms dropped=0 vus_max=1500/1500
+2026-12-09T22:06:40+05:30 run 0374/810 equal b6 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=2.00ms dropped=0 vus_max=1200/1200
+2026-12-09T22:11:17+05:30 run 0375/810 equal b6 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.07ms dropped=0 vus_max=400/400
+2026-12-09T22:15:55+05:30 run 0376/810 equal b6 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.95ms dropped=0 vus_max=1500/1500
+2026-12-09T22:20:32+05:30 run 0377/810 equal b6 express login 75% 19
+login rate=19 reqs=3422 p99=66.21ms dropped=0 vus_max=50/50
+2026-12-09T22:25:10+05:30 run 0378/810 equal b6 express me 25% 500
+me rate=500 reqs=90003 p99=0.90ms dropped=0 vus_max=500/500
+2026-12-09T22:29:47+05:30 run 0379/810 equal b6 express create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=8.29ms dropped=0 vus_max=1500/1500
+2026-12-09T22:34:24+05:30 run 0380/810 equal b6 nestjs login 50% 12
+login rate=12 reqs=2162 p99=60.89ms dropped=0 vus_max=50/50
+2026-12-09T22:39:04+05:30 run 0381/810 equal b6 express health 75% 5250
+health rate=5250 reqs=945003 p99=0.55ms dropped=0 vus_max=1500/1500
+2026-12-09T22:43:41+05:30 run 0382/810 equal b6 nestjs create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.07ms dropped=0 vus_max=500/500
+2026-12-09T22:48:19+05:30 run 0383/810 equal b6 express list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.98ms dropped=0 vus_max=1200/1200
+2026-12-09T22:52:56+05:30 run 0384/810 equal b6 fastapi login 100% 25
+login rate=25 reqs=4501 p99=73.94ms dropped=0 vus_max=50/50
+2026-12-09T22:57:34+05:30 run 0385/810 equal b6 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450004 p99=0.66ms dropped=0 vus_max=1500/1500
+2026-12-09T23:02:11+05:30 run 0386/810 equal b6 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=1.13ms dropped=0 vus_max=1250/1250
+2026-12-09T23:06:49+05:30 run 0387/810 equal b6 fastapi create_user 100% 2000
+create_user rate=2000 reqs=360001 p99=759.54ms dropped=0 vus_max=1500/1500
+2026-12-09T23:11:27+05:30 run 0388/810 equal b6 express list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.13ms dropped=0 vus_max=800/800
+2026-12-09T23:16:04+05:30 run 0389/810 equal b6 nestjs health 75% 5250
+health rate=5250 reqs=945003 p99=0.62ms dropped=0 vus_max=1500/1500
+2026-12-09T23:20:42+05:30 run 0390/810 equal b6 nestjs login 100% 25
+login rate=25 reqs=4502 p99=70.51ms dropped=0 vus_max=50/50
+2026-12-09T23:25:19+05:30 run 0391/810 equal b6 nestjs create_user 100% 2000
+create_user rate=2000 reqs=360000 p99=9.94ms dropped=0 vus_max=1500/1500
+2026-12-09T23:29:56+05:30 run 0392/810 equal b6 express me 100% 2000
+me rate=2000 reqs=360003 p99=0.94ms dropped=0 vus_max=1500/1500
+2026-12-09T23:34:36+05:30 run 0393/810 equal b6 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270003 p99=7.80ms dropped=0 vus_max=1500/1500
+2026-12-09T23:39:14+05:30 run 0394/810 equal b6 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.75ms dropped=0 vus_max=625/625
+2026-12-09T23:43:54+05:30 run 0395/810 equal b6 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.46ms dropped=0 vus_max=400/400
+2026-12-09T23:48:31+05:30 run 0396/810 equal b6 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=11.00ms dropped=0 vus_max=1500/1500
+2026-12-09T23:53:08+05:30 run 0397/810 equal b6 fastapi health 100% 7000
+health rate=7000 reqs=1258226 p99=368.64ms dropped=1777 vus_max=1500/1500
+2026-12-09T23:57:47+05:30 run 0398/810 equal b6 nestjs login 25% 6
+login rate=6 reqs=1082 p99=61.67ms dropped=0 vus_max=50/50
+2026-12-10T00:02:24+05:30 run 0399/810 equal b6 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.20ms dropped=0 vus_max=1000/1000
+2026-12-10T00:07:02+05:30 run 0400/810 equal b6 express health 100% 7000
+health rate=7000 reqs=1260003 p99=9.13ms dropped=0 vus_max=1500/1500
+2026-12-10T00:11:39+05:30 run 0401/810 equal b6 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225003 p99=0.76ms dropped=0 vus_max=1250/1250
+2026-12-10T00:16:16+05:30 run 0402/810 equal b6 fastapi create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.11ms dropped=0 vus_max=500/500
+2026-12-10T00:20:54+05:30 run 0403/810 equal b6 express create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.05ms dropped=0 vus_max=1000/1000
+2026-12-10T00:25:31+05:30 run 0404/810 equal b6 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=450001 p99=153.13ms dropped=0 vus_max=1500/1500
+2026-12-10T00:30:10+05:30 run 0405/810 equal b6 fastapi health 50% 3500
+health rate=3500 reqs=630003 p99=0.83ms dropped=0 vus_max=1500/1500
+2026-12-10T00:34:48+05:30 run 0406/810 equal b6 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=4.05ms dropped=0 vus_max=1200/1200
+2026-12-10T00:39:25+05:30 run 0407/810 equal b6 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.75ms dropped=0 vus_max=1500/1500
+2026-12-10T00:44:03+05:30 run 0408/810 equal b6 nestjs health 50% 3500
+health rate=3500 reqs=630002 p99=0.66ms dropped=0 vus_max=1500/1500
+2026-12-10T00:48:40+05:30 run 0409/810 equal b6 nestjs me 50% 1000
+me rate=1000 reqs=180002 p99=0.98ms dropped=0 vus_max=1000/1000
+2026-12-10T00:53:17+05:30 run 0410/810 equal b6 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.66ms dropped=0 vus_max=1500/1500
+2026-12-10T00:57:54+05:30 run 0411/810 equal b6 nestjs health 25% 1750
+health rate=1750 reqs=315003 p99=0.44ms dropped=0 vus_max=1500/1500
+2026-12-10T01:02:32+05:30 run 0412/810 equal b6 fastapi list_users 50% 800
+list_users rate=800 reqs=144002 p99=2.44ms dropped=0 vus_max=800/800
+2026-12-10T01:07:09+05:30 run 0413/810 equal b6 express create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.86ms dropped=0 vus_max=500/500
+2026-12-10T01:11:46+05:30 run 0414/810 equal b6 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.87ms dropped=0 vus_max=1000/1000
+2026-12-10T01:16:24+05:30 run 0415/810 equal b6 fastapi me 25% 500
+me rate=500 reqs=90003 p99=1.02ms dropped=0 vus_max=500/500
+2026-12-10T01:21:02+05:30 run 0416/810 equal b6 nestjs me 100% 2000
+me rate=2000 reqs=360003 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-10T01:25:39+05:30 run 0417/810 equal b6 nestjs me 75% 1500
+me rate=1500 reqs=270003 p99=0.91ms dropped=0 vus_max=1500/1500
+2026-12-10T01:30:16+05:30 run 0418/810 equal b6 fastapi me 50% 1000
+me rate=1000 reqs=180003 p99=1.59ms dropped=0 vus_max=1000/1000
+2026-12-10T01:34:55+05:30 run 0419/810 equal b6 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225003 p99=0.80ms dropped=0 vus_max=1250/1250
+2026-12-10T01:39:32+05:30 run 0420/810 equal b6 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.94ms dropped=0 vus_max=500/500
+2026-12-10T01:44:09+05:30 run 0421/810 equal b6 fastapi login 50% 12
+login rate=12 reqs=2161 p99=68.66ms dropped=0 vus_max=50/50
+2026-12-10T01:48:47+05:30 run 0422/810 equal b6 express login 50% 12
+login rate=12 reqs=2162 p99=61.41ms dropped=0 vus_max=50/50
+2026-12-10T01:53:24+05:30 run 0423/810 equal b6 fastapi health 75% 5250
+health rate=5250 reqs=945002 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-10T01:58:02+05:30 run 0424/810 equal b6 fastapi me 100% 2000
+me rate=2000 reqs=359310 p99=2659.49ms dropped=692 vus_max=1500/1500
+2026-12-10T02:02:39+05:30 run 0425/810 equal b6 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.70ms dropped=0 vus_max=1500/1500
+2026-12-10T02:07:17+05:30 run 0426/810 equal b6 express list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=2.70ms dropped=0 vus_max=1500/1500
+2026-12-10T02:11:54+05:30 run 0427/810 equal b6 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=1.63ms dropped=0 vus_max=1500/1500
+2026-12-10T02:16:32+05:30 run 0428/810 equal b6 fastapi login 25% 6
+login rate=6 reqs=1082 p99=68.64ms dropped=0 vus_max=50/50
+2026-12-10T02:21:09+05:30 run 0429/810 equal b6 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.95ms dropped=0 vus_max=1000/1000
+2026-12-10T02:25:46+05:30 run 0430/810 equal b6 express health 25% 1750
+health rate=1750 reqs=315001 p99=0.36ms dropped=0 vus_max=1500/1500
+2026-12-10T02:30:24+05:30 run 0431/810 equal b6 express login 100% 25
+login rate=25 reqs=4502 p99=71.17ms dropped=0 vus_max=50/50
+2026-12-10T02:35:01+05:30 run 0432/810 equal b6 express login 25% 6
+login rate=6 reqs=1082 p99=61.78ms dropped=0 vus_max=50/50
+2026-12-10T02:39:38+05:30 run 0433/810 equal b7 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=1.11ms dropped=0 vus_max=1250/1250
+2026-12-10T02:44:16+05:30 run 0434/810 equal b7 fastapi me 50% 1000
+me rate=1000 reqs=180003 p99=1.61ms dropped=0 vus_max=1000/1000
+2026-12-10T02:48:53+05:30 run 0435/810 equal b7 express me 100% 2000
+me rate=2000 reqs=360003 p99=0.92ms dropped=0 vus_max=1500/1500
+2026-12-10T02:53:31+05:30 run 0436/810 equal b7 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=0.76ms dropped=0 vus_max=1250/1250
+2026-12-10T02:58:08+05:30 run 0437/810 equal b7 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.94ms dropped=0 vus_max=1000/1000
+2026-12-10T03:02:45+05:30 run 0438/810 equal b7 nestjs login 75% 19
+login rate=19 reqs=3422 p99=65.83ms dropped=0 vus_max=50/50
+2026-12-10T03:07:22+05:30 run 0439/810 equal b7 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.45ms dropped=0 vus_max=400/400
+2026-12-10T03:12:00+05:30 run 0440/810 equal b7 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=4.43ms dropped=0 vus_max=1500/1500
+2026-12-10T03:16:37+05:30 run 0441/810 equal b7 express me 25% 500
+me rate=500 reqs=90003 p99=0.90ms dropped=0 vus_max=500/500
+2026-12-10T03:21:15+05:30 run 0442/810 equal b7 express login 100% 25
+login rate=25 reqs=4502 p99=70.65ms dropped=0 vus_max=50/50
+2026-12-10T03:25:52+05:30 run 0443/810 equal b7 nestjs me 100% 2000
+me rate=2000 reqs=360002 p99=0.98ms dropped=0 vus_max=1500/1500
+2026-12-10T03:30:29+05:30 run 0444/810 equal b7 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337503 p99=1.59ms dropped=0 vus_max=1500/1500
+2026-12-10T03:35:07+05:30 run 0445/810 equal b7 fastapi login 50% 12
+login rate=12 reqs=2162 p99=68.63ms dropped=0 vus_max=50/50
+2026-12-10T03:39:45+05:30 run 0446/810 equal b7 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180003 p99=2.28ms dropped=0 vus_max=1000/1000
+2026-12-10T03:44:22+05:30 run 0447/810 equal b7 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.75ms dropped=0 vus_max=625/625
+2026-12-10T03:49:04+05:30 run 0448/810 equal b7 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=4.18ms dropped=0 vus_max=1200/1200
+2026-12-10T03:53:41+05:30 run 0449/810 equal b7 express create_user 25% 500
+create_user rate=500 reqs=90001 p99=1.85ms dropped=0 vus_max=500/500
+2026-12-10T03:58:19+05:30 run 0450/810 equal b7 fastapi health 100% 7000
+health rate=7000 reqs=1258851 p99=364.21ms dropped=1152 vus_max=1500/1500
+2026-12-10T04:02:59+05:30 run 0451/810 equal b7 nestjs health 50% 3500
+health rate=3500 reqs=630002 p99=0.65ms dropped=0 vus_max=1500/1500
+2026-12-10T04:07:36+05:30 run 0452/810 equal b7 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.47ms dropped=0 vus_max=400/400
+2026-12-10T04:12:14+05:30 run 0453/810 equal b7 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.77ms dropped=0 vus_max=1500/1500
+2026-12-10T04:16:51+05:30 run 0454/810 equal b7 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=0.94ms dropped=0 vus_max=1500/1500
+2026-12-10T04:21:28+05:30 run 0455/810 equal b7 nestjs health 75% 5250
+health rate=5250 reqs=945003 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-10T04:26:06+05:30 run 0456/810 equal b7 express health 25% 1750
+health rate=1750 reqs=315003 p99=0.35ms dropped=0 vus_max=1500/1500
+2026-12-10T04:30:44+05:30 run 0457/810 equal b7 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=8.14ms dropped=0 vus_max=1500/1500
+2026-12-10T04:35:21+05:30 run 0458/810 equal b7 fastapi health 75% 5250
+health rate=5250 reqs=945003 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-10T04:39:59+05:30 run 0459/810 equal b7 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.05ms dropped=0 vus_max=400/400
+2026-12-10T04:44:37+05:30 run 0460/810 equal b7 fastapi create_user 100% 2000
+create_user rate=2000 reqs=359527 p99=2055.12ms dropped=475 vus_max=1500/1500
+2026-12-10T04:49:15+05:30 run 0461/810 equal b7 fastapi me 25% 500
+me rate=500 reqs=90002 p99=1.37ms dropped=0 vus_max=500/500
+2026-12-10T04:53:52+05:30 run 0462/810 equal b7 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=11.96ms dropped=0 vus_max=1500/1500
+2026-12-10T04:58:30+05:30 run 0463/810 equal b7 express login 25% 6
+login rate=6 reqs=1082 p99=62.06ms dropped=0 vus_max=50/50
+2026-12-10T05:03:07+05:30 run 0464/810 equal b7 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.74ms dropped=0 vus_max=1500/1500
+2026-12-10T05:07:44+05:30 run 0465/810 equal b7 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-10T05:12:22+05:30 run 0466/810 equal b7 express health 50% 3500
+health rate=3500 reqs=630002 p99=0.85ms dropped=0 vus_max=1500/1500
+2026-12-10T05:16:59+05:30 run 0467/810 equal b7 express health 100% 7000
+health rate=7000 reqs=1260003 p99=9.62ms dropped=0 vus_max=1500/1500
+2026-12-10T05:21:36+05:30 run 0468/810 equal b7 fastapi login 25% 6
+login rate=6 reqs=1081 p99=68.56ms dropped=0 vus_max=50/50
+2026-12-10T05:26:14+05:30 run 0469/810 equal b7 nestjs create_user 25% 500
+create_user rate=500 reqs=90001 p99=2.07ms dropped=0 vus_max=500/500
+2026-12-10T05:30:51+05:30 run 0470/810 equal b7 express create_user 75% 1500
+create_user rate=1500 reqs=270003 p99=4.97ms dropped=0 vus_max=1500/1500
+2026-12-10T05:35:29+05:30 run 0471/810 equal b7 express login 75% 19
+login rate=19 reqs=3421 p99=65.81ms dropped=0 vus_max=50/50
+2026-12-10T05:40:09+05:30 run 0472/810 equal b7 express list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=2.75ms dropped=0 vus_max=1500/1500
+2026-12-10T05:44:46+05:30 run 0473/810 equal b7 nestjs health 100% 7000
+health rate=7000 reqs=1260002 p99=10.42ms dropped=0 vus_max=1500/1500
+2026-12-10T05:49:23+05:30 run 0474/810 equal b7 fastapi login 100% 25
+login rate=25 reqs=4501 p99=73.86ms dropped=0 vus_max=50/50
+2026-12-10T05:54:01+05:30 run 0475/810 equal b7 nestjs login 100% 25
+login rate=25 reqs=4502 p99=71.24ms dropped=0 vus_max=50/50
+2026-12-10T05:58:39+05:30 run 0476/810 equal b7 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.98ms dropped=0 vus_max=625/625
+2026-12-10T06:03:16+05:30 run 0477/810 equal b7 fastapi me 100% 2000
+me rate=2000 reqs=359259 p99=2806.87ms dropped=744 vus_max=1500/1500
+2026-12-10T06:07:55+05:30 run 0478/810 equal b7 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=89.28ms dropped=0 vus_max=1500/1500
+2026-12-10T06:12:32+05:30 run 0479/810 equal b7 express list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.95ms dropped=0 vus_max=1200/1200
+2026-12-10T06:17:10+05:30 run 0480/810 equal b7 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.88ms dropped=0 vus_max=1000/1000
+2026-12-10T06:21:48+05:30 run 0481/810 equal b7 nestjs me 50% 1000
+me rate=1000 reqs=180003 p99=1.03ms dropped=0 vus_max=1000/1000
+2026-12-10T06:26:25+05:30 run 0482/810 equal b7 express create_user 100% 2000
+create_user rate=2000 reqs=360000 p99=9.16ms dropped=0 vus_max=1500/1500
+2026-12-10T06:31:03+05:30 run 0483/810 equal b7 nestjs login 50% 12
+login rate=12 reqs=2162 p99=60.77ms dropped=0 vus_max=50/50
+2026-12-10T06:35:42+05:30 run 0484/810 equal b7 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.78ms dropped=0 vus_max=1250/1250
+2026-12-10T06:40:19+05:30 run 0485/810 equal b7 express health 75% 5250
+health rate=5250 reqs=945003 p99=0.57ms dropped=0 vus_max=1500/1500
+2026-12-10T06:44:56+05:30 run 0486/810 equal b7 fastapi list_users 50% 800
+list_users rate=800 reqs=144001 p99=2.41ms dropped=0 vus_max=800/800
+2026-12-10T06:49:34+05:30 run 0487/810 equal b7 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.95ms dropped=0 vus_max=500/500
+2026-12-10T06:54:11+05:30 run 0488/810 equal b7 nestjs create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=7.86ms dropped=0 vus_max=1500/1500
+2026-12-10T06:58:49+05:30 run 0489/810 equal b7 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.95ms dropped=0 vus_max=1500/1500
+2026-12-10T07:03:28+05:30 run 0490/810 equal b7 fastapi create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.01ms dropped=0 vus_max=500/500
+2026-12-10T07:08:06+05:30 run 0491/810 equal b7 nestjs login 25% 6
+login rate=6 reqs=1082 p99=61.55ms dropped=0 vus_max=50/50
+2026-12-10T07:12:43+05:30 run 0492/810 equal b7 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288003 p99=2.86ms dropped=0 vus_max=1500/1500
+2026-12-10T07:17:20+05:30 run 0493/810 equal b7 nestjs list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.32ms dropped=0 vus_max=800/800
+2026-12-10T07:21:58+05:30 run 0494/810 equal b7 express list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.14ms dropped=0 vus_max=800/800
+2026-12-10T07:26:35+05:30 run 0495/810 equal b7 fastapi health 50% 3500
+health rate=3500 reqs=630003 p99=0.80ms dropped=0 vus_max=1500/1500
+2026-12-10T07:31:13+05:30 run 0496/810 equal b7 fastapi me 75% 1500
+me rate=1500 reqs=270003 p99=2.12ms dropped=0 vus_max=1500/1500
+2026-12-10T07:35:51+05:30 run 0497/810 equal b7 express create_user 50% 1000
+create_user rate=1000 reqs=180001 p99=2.22ms dropped=0 vus_max=1000/1000
+2026-12-10T07:40:28+05:30 run 0498/810 equal b7 nestjs me 75% 1500
+me rate=1500 reqs=270003 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-10T07:45:06+05:30 run 0499/810 equal b7 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-10T07:49:43+05:30 run 0500/810 equal b7 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450001 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-10T07:54:20+05:30 run 0501/810 equal b7 fastapi login 75% 19
+login rate=19 reqs=3422 p99=72.70ms dropped=0 vus_max=50/50
+2026-12-10T07:58:58+05:30 run 0502/810 equal b7 nestjs health 25% 1750
+health rate=1750 reqs=315001 p99=0.42ms dropped=0 vus_max=1500/1500
+2026-12-10T08:03:35+05:30 run 0503/810 equal b7 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.98ms dropped=0 vus_max=1200/1200
+2026-12-10T08:08:13+05:30 run 0504/810 equal b7 express login 50% 12
+login rate=12 reqs=2162 p99=61.32ms dropped=0 vus_max=50/50
+2026-12-10T08:12:50+05:30 run 0505/810 equal b8 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=0.96ms dropped=0 vus_max=1500/1500
+2026-12-10T08:17:28+05:30 run 0506/810 equal b8 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=1.01ms dropped=0 vus_max=625/625
+2026-12-10T08:22:06+05:30 run 0507/810 equal b8 nestjs health 50% 3500
+health rate=3500 reqs=630005 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-10T08:26:43+05:30 run 0508/810 equal b8 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180001 p99=2.87ms dropped=0 vus_max=1000/1000
+2026-12-10T08:31:21+05:30 run 0509/810 equal b8 express me 25% 500
+me rate=500 reqs=90003 p99=0.89ms dropped=0 vus_max=500/500
+2026-12-10T08:35:58+05:30 run 0510/810 equal b8 express list_users 100% 1600
+list_users rate=1600 reqs=288003 p99=2.59ms dropped=0 vus_max=1500/1500
+2026-12-10T08:40:36+05:30 run 0511/810 equal b8 nestjs create_user 25% 500
+create_user rate=500 reqs=90001 p99=1.83ms dropped=0 vus_max=500/500
+2026-12-10T08:45:13+05:30 run 0512/810 equal b8 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337503 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-10T08:49:50+05:30 run 0513/810 equal b8 fastapi health 50% 3500
+health rate=3500 reqs=630002 p99=0.78ms dropped=0 vus_max=1500/1500
+2026-12-10T08:54:28+05:30 run 0514/810 equal b8 fastapi me 100% 2000
+me rate=2000 reqs=358094 p99=4013.50ms dropped=1910 vus_max=1500/1500
+2026-12-10T08:59:06+05:30 run 0515/810 equal b8 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-10T09:03:43+05:30 run 0516/810 equal b8 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450001 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-10T09:08:21+05:30 run 0517/810 equal b8 express create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.87ms dropped=0 vus_max=500/500
+2026-12-10T09:12:58+05:30 run 0518/810 equal b8 express list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.11ms dropped=0 vus_max=800/800
+2026-12-10T09:17:35+05:30 run 0519/810 equal b8 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-10T09:22:12+05:30 run 0520/810 equal b8 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=2.90ms dropped=0 vus_max=1500/1500
+2026-12-10T09:26:50+05:30 run 0521/810 equal b8 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.75ms dropped=0 vus_max=1500/1500
+2026-12-10T09:31:27+05:30 run 0522/810 equal b8 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=13.08ms dropped=0 vus_max=1500/1500
+2026-12-10T09:36:05+05:30 run 0523/810 equal b8 express create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.06ms dropped=0 vus_max=1000/1000
+2026-12-10T09:40:42+05:30 run 0524/810 equal b8 fastapi login 100% 25
+login rate=25 reqs=4502 p99=74.27ms dropped=0 vus_max=50/50
+2026-12-10T09:45:22+05:30 run 0525/810 equal b8 nestjs create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=7.23ms dropped=0 vus_max=1500/1500
+2026-12-10T09:50:00+05:30 run 0526/810 equal b8 express login 25% 6
+login rate=6 reqs=1081 p99=61.44ms dropped=0 vus_max=50/50
+2026-12-10T09:54:39+05:30 run 0527/810 equal b8 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=11.20ms dropped=0 vus_max=1500/1500
+2026-12-10T09:59:16+05:30 run 0528/810 equal b8 nestjs login 25% 6
+login rate=6 reqs=1081 p99=61.51ms dropped=0 vus_max=50/50
+2026-12-10T10:03:54+05:30 run 0529/810 equal b8 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=1.65ms dropped=0 vus_max=1500/1500
+2026-12-10T10:08:32+05:30 run 0530/810 equal b8 express me 100% 2000
+me rate=2000 reqs=360003 p99=0.94ms dropped=0 vus_max=1500/1500
+2026-12-10T10:13:09+05:30 run 0531/810 equal b8 express health 75% 5250
+health rate=5250 reqs=945002 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-10T10:17:46+05:30 run 0532/810 equal b8 fastapi create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.11ms dropped=0 vus_max=500/500
+2026-12-10T10:22:24+05:30 run 0533/810 equal b8 nestjs health 25% 1750
+health rate=1750 reqs=315000 p99=0.47ms dropped=0 vus_max=1500/1500
+2026-12-10T10:27:02+05:30 run 0534/810 equal b8 fastapi me 25% 500
+me rate=500 reqs=90003 p99=1.43ms dropped=0 vus_max=500/500
+2026-12-10T10:31:39+05:30 run 0535/810 equal b8 fastapi login 25% 6
+login rate=6 reqs=1082 p99=68.65ms dropped=0 vus_max=50/50
+2026-12-10T10:36:17+05:30 run 0536/810 equal b8 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=4.16ms dropped=0 vus_max=1200/1200
+2026-12-10T10:40:55+05:30 run 0537/810 equal b8 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.96ms dropped=0 vus_max=1000/1000
+2026-12-10T10:45:32+05:30 run 0538/810 equal b8 fastapi health 75% 5250
+health rate=5250 reqs=945003 p99=0.95ms dropped=0 vus_max=1500/1500
+2026-12-10T10:50:10+05:30 run 0539/810 equal b8 fastapi me 75% 1500
+me rate=1500 reqs=270004 p99=2.06ms dropped=0 vus_max=1500/1500
+2026-12-10T10:54:48+05:30 run 0540/810 equal b8 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.42ms dropped=0 vus_max=400/400
+2026-12-10T10:59:25+05:30 run 0541/810 equal b8 fastapi login 50% 12
+login rate=12 reqs=2162 p99=68.66ms dropped=0 vus_max=50/50
+2026-12-10T11:04:03+05:30 run 0542/810 equal b8 nestjs me 75% 1500
+me rate=1500 reqs=270003 p99=1.04ms dropped=0 vus_max=1500/1500
+2026-12-10T11:08:40+05:30 run 0543/810 equal b8 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=1.13ms dropped=0 vus_max=1250/1250
+2026-12-10T11:13:18+05:30 run 0544/810 equal b8 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.95ms dropped=0 vus_max=500/500
+2026-12-10T11:17:55+05:30 run 0545/810 equal b8 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.83ms dropped=0 vus_max=1250/1250
+2026-12-10T11:22:33+05:30 run 0546/810 equal b8 fastapi list_users 50% 800
+list_users rate=800 reqs=144002 p99=2.48ms dropped=0 vus_max=800/800
+2026-12-10T11:27:11+05:30 run 0547/810 equal b8 express create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=8.38ms dropped=0 vus_max=1500/1500
+2026-12-10T11:31:48+05:30 run 0548/810 equal b8 fastapi login 75% 19
+login rate=19 reqs=3421 p99=72.66ms dropped=0 vus_max=50/50
+2026-12-10T11:36:26+05:30 run 0549/810 equal b8 nestjs me 100% 2000
+me rate=2000 reqs=360003 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-10T11:41:04+05:30 run 0550/810 equal b8 express health 100% 7000
+health rate=7000 reqs=1260003 p99=12.03ms dropped=0 vus_max=1500/1500
+2026-12-10T11:45:41+05:30 run 0551/810 equal b8 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.50ms dropped=0 vus_max=1000/1000
+2026-12-10T11:50:18+05:30 run 0552/810 equal b8 nestjs login 75% 19
+login rate=19 reqs=3422 p99=65.65ms dropped=0 vus_max=50/50
+2026-12-10T11:54:56+05:30 run 0553/810 equal b8 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=4.70ms dropped=0 vus_max=1500/1500
+2026-12-10T11:59:33+05:30 run 0554/810 equal b8 express health 25% 1750
+health rate=1750 reqs=315002 p99=0.37ms dropped=0 vus_max=1500/1500
+2026-12-10T12:04:15+05:30 run 0555/810 equal b8 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.96ms dropped=0 vus_max=1200/1200
+2026-12-10T12:08:52+05:30 run 0556/810 equal b8 express login 75% 19
+login rate=19 reqs=3422 p99=66.14ms dropped=0 vus_max=50/50
+2026-12-10T12:13:30+05:30 run 0557/810 equal b8 fastapi create_user 100% 2000
+create_user rate=2000 reqs=357094 p99=3742.50ms dropped=2908 vus_max=1500/1500
+2026-12-10T12:18:09+05:30 run 0558/810 equal b8 nestjs health 75% 5250
+health rate=5250 reqs=945002 p99=0.63ms dropped=0 vus_max=1500/1500
+2026-12-10T12:22:48+05:30 run 0559/810 equal b8 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.99ms dropped=0 vus_max=400/400
+2026-12-10T12:27:25+05:30 run 0560/810 equal b8 nestjs me 50% 1000
+me rate=1000 reqs=180003 p99=0.97ms dropped=0 vus_max=1000/1000
+2026-12-10T12:32:02+05:30 run 0561/810 equal b8 fastapi me 50% 1000
+me rate=1000 reqs=180003 p99=1.64ms dropped=0 vus_max=1000/1000
+2026-12-10T12:36:40+05:30 run 0562/810 equal b8 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.76ms dropped=0 vus_max=625/625
+2026-12-10T12:41:18+05:30 run 0563/810 equal b8 nestjs login 50% 12
+login rate=12 reqs=2161 p99=60.95ms dropped=0 vus_max=50/50
+2026-12-10T12:45:55+05:30 run 0564/810 equal b8 express login 100% 25
+login rate=25 reqs=4502 p99=71.48ms dropped=0 vus_max=50/50
+2026-12-10T12:50:32+05:30 run 0565/810 equal b8 nestjs login 100% 25
+login rate=25 reqs=4502 p99=70.50ms dropped=0 vus_max=50/50
+2026-12-10T12:55:09+05:30 run 0566/810 equal b8 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=10.34ms dropped=0 vus_max=1500/1500
+2026-12-10T12:59:47+05:30 run 0567/810 equal b8 express list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=1.97ms dropped=0 vus_max=1200/1200
+2026-12-10T13:04:26+05:30 run 0568/810 equal b8 express create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=6.30ms dropped=0 vus_max=1500/1500
+2026-12-10T13:09:03+05:30 run 0569/810 equal b8 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.49ms dropped=0 vus_max=400/400
+2026-12-10T13:13:41+05:30 run 0570/810 equal b8 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=449682 p99=1477.96ms dropped=320 vus_max=1500/1500
+2026-12-10T13:18:19+05:30 run 0571/810 equal b8 express login 50% 12
+login rate=12 reqs=2162 p99=61.05ms dropped=0 vus_max=50/50
+2026-12-10T13:22:57+05:30 run 0572/810 equal b8 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=0.75ms dropped=0 vus_max=1250/1250
+2026-12-10T13:27:34+05:30 run 0573/810 equal b8 express health 50% 3500
+health rate=3500 reqs=630003 p99=0.82ms dropped=0 vus_max=1500/1500
+2026-12-10T13:32:11+05:30 run 0574/810 equal b8 nestjs list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.18ms dropped=0 vus_max=800/800
+2026-12-10T13:36:49+05:30 run 0575/810 equal b8 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.69ms dropped=0 vus_max=1500/1500
+2026-12-10T13:41:26+05:30 run 0576/810 equal b8 fastapi health 100% 7000
+health rate=7000 reqs=1251881 p99=389.35ms dropped=8122 vus_max=1500/1500
+2026-12-10T13:46:06+05:30 run 0577/810 equal b9 fastapi me 100% 2000
+me rate=2000 reqs=358212 p99=3983.41ms dropped=1789 vus_max=1500/1500
+2026-12-10T13:50:43+05:30 run 0578/810 equal b9 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450001 p99=0.63ms dropped=0 vus_max=1500/1500
+2026-12-10T13:55:21+05:30 run 0579/810 equal b9 nestjs me 75% 1500
+me rate=1500 reqs=270004 p99=0.99ms dropped=0 vus_max=1500/1500
+2026-12-10T13:59:58+05:30 run 0580/810 equal b9 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.04ms dropped=0 vus_max=400/400
+2026-12-10T14:04:36+05:30 run 0581/810 equal b9 fastapi create_user 25% 500
+create_user rate=500 reqs=90002 p99=2.00ms dropped=0 vus_max=500/500
+2026-12-10T14:09:14+05:30 run 0582/810 equal b9 express login 25% 6
+login rate=6 reqs=1082 p99=61.32ms dropped=0 vus_max=50/50
+2026-12-10T14:13:52+05:30 run 0583/810 equal b9 fastapi login 100% 25
+login rate=25 reqs=4502 p99=73.86ms dropped=0 vus_max=50/50
+2026-12-10T14:18:30+05:30 run 0584/810 equal b9 nestjs list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.29ms dropped=0 vus_max=800/800
+2026-12-10T14:23:08+05:30 run 0585/810 equal b9 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=11.34ms dropped=0 vus_max=1500/1500
+2026-12-10T14:27:45+05:30 run 0586/810 equal b9 nestjs create_user 100% 2000
+create_user rate=2000 reqs=360003 p99=7.40ms dropped=0 vus_max=1500/1500
+2026-12-10T14:32:23+05:30 run 0587/810 equal b9 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=16.26ms dropped=0 vus_max=1500/1500
+2026-12-10T14:37:01+05:30 run 0588/810 equal b9 fastapi me 25% 500
+me rate=500 reqs=90003 p99=1.45ms dropped=0 vus_max=500/500
+2026-12-10T14:41:39+05:30 run 0589/810 equal b9 fastapi login 50% 12
+login rate=12 reqs=2161 p99=68.67ms dropped=0 vus_max=50/50
+2026-12-10T14:46:16+05:30 run 0590/810 equal b9 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337501 p99=0.71ms dropped=0 vus_max=1500/1500
+2026-12-10T14:50:54+05:30 run 0591/810 equal b9 express me 50% 1000
+me rate=1000 reqs=180003 p99=0.96ms dropped=0 vus_max=1000/1000
+2026-12-10T14:55:31+05:30 run 0592/810 equal b9 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-10T15:00:09+05:30 run 0593/810 equal b9 fastapi create_user 100% 2000
+create_user rate=2000 reqs=357426 p99=3435.07ms dropped=2576 vus_max=1500/1500
+2026-12-10T15:04:47+05:30 run 0594/810 equal b9 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=3.20ms dropped=0 vus_max=1000/1000
+2026-12-10T15:09:29+05:30 run 0595/810 equal b9 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=5.02ms dropped=0 vus_max=1500/1500
+2026-12-10T15:14:10+05:30 run 0596/810 equal b9 express create_user 50% 1000
+create_user rate=1000 reqs=180001 p99=1.97ms dropped=0 vus_max=1000/1000
+2026-12-10T15:18:50+05:30 run 0597/810 equal b9 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=2.85ms dropped=0 vus_max=1500/1500
+2026-12-10T15:23:29+05:30 run 0598/810 equal b9 nestjs create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.87ms dropped=0 vus_max=500/500
+2026-12-10T15:28:07+05:30 run 0599/810 equal b9 express login 100% 25
+login rate=25 reqs=4501 p99=70.76ms dropped=0 vus_max=50/50
+2026-12-10T15:32:47+05:30 run 0600/810 equal b9 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.69ms dropped=0 vus_max=1500/1500
+2026-12-10T15:37:24+05:30 run 0601/810 equal b9 express create_user 100% 2000
+create_user rate=2000 reqs=360001 p99=8.53ms dropped=0 vus_max=1500/1500
+2026-12-10T15:42:02+05:30 run 0602/810 equal b9 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.93ms dropped=0 vus_max=1500/1500
+2026-12-10T15:46:41+05:30 run 0603/810 equal b9 express login 75% 19
+login rate=19 reqs=3421 p99=65.96ms dropped=0 vus_max=50/50
+2026-12-10T15:51:18+05:30 run 0604/810 equal b9 nestjs login 50% 12
+login rate=12 reqs=2162 p99=60.88ms dropped=0 vus_max=50/50
+2026-12-10T15:55:56+05:30 run 0605/810 equal b9 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=4.11ms dropped=0 vus_max=1200/1200
+2026-12-10T16:00:33+05:30 run 0606/810 equal b9 nestjs login 100% 25
+login rate=25 reqs=4502 p99=71.40ms dropped=0 vus_max=50/50
+2026-12-10T16:05:11+05:30 run 0607/810 equal b9 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.49ms dropped=0 vus_max=400/400
+2026-12-10T16:09:48+05:30 run 0608/810 equal b9 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.76ms dropped=0 vus_max=625/625
+2026-12-10T16:14:26+05:30 run 0609/810 equal b9 fastapi health 50% 3500
+health rate=3500 reqs=630003 p99=0.80ms dropped=0 vus_max=1500/1500
+2026-12-10T16:19:04+05:30 run 0610/810 equal b9 nestjs login 75% 19
+login rate=19 reqs=3422 p99=66.18ms dropped=0 vus_max=50/50
+2026-12-10T16:23:41+05:30 run 0611/810 equal b9 nestjs health 75% 5250
+health rate=5250 reqs=945002 p99=0.64ms dropped=0 vus_max=1500/1500
+2026-12-10T16:28:19+05:30 run 0612/810 equal b9 express list_users 100% 1600
+list_users rate=1600 reqs=288001 p99=2.66ms dropped=0 vus_max=1500/1500
+2026-12-10T16:32:56+05:30 run 0613/810 equal b9 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.98ms dropped=0 vus_max=1200/1200
+2026-12-10T16:37:34+05:30 run 0614/810 equal b9 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=1.67ms dropped=0 vus_max=1500/1500
+2026-12-10T16:42:12+05:30 run 0615/810 equal b9 nestjs health 50% 3500
+health rate=3500 reqs=630002 p99=0.57ms dropped=0 vus_max=1500/1500
+2026-12-10T16:46:49+05:30 run 0616/810 equal b9 express list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.15ms dropped=0 vus_max=800/800
+2026-12-10T16:51:26+05:30 run 0617/810 equal b9 express create_user 75% 1500
+create_user rate=1500 reqs=270003 p99=6.57ms dropped=0 vus_max=1500/1500
+2026-12-10T16:56:04+05:30 run 0618/810 equal b9 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.44ms dropped=0 vus_max=400/400
+2026-12-10T17:00:42+05:30 run 0619/810 equal b9 fastapi me 50% 1000
+me rate=1000 reqs=180003 p99=1.62ms dropped=0 vus_max=1000/1000
+2026-12-10T17:05:20+05:30 run 0620/810 equal b9 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.95ms dropped=0 vus_max=500/500
+2026-12-10T17:09:57+05:30 run 0621/810 equal b9 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.91ms dropped=0 vus_max=625/625
+2026-12-10T17:14:35+05:30 run 0622/810 equal b9 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=0.98ms dropped=0 vus_max=1500/1500
+2026-12-10T17:19:12+05:30 run 0623/810 equal b9 express create_user 25% 500
+create_user rate=500 reqs=90001 p99=1.88ms dropped=0 vus_max=500/500
+2026-12-10T17:23:50+05:30 run 0624/810 equal b9 express health 25% 1750
+health rate=1750 reqs=315002 p99=0.36ms dropped=0 vus_max=1500/1500
+2026-12-10T17:28:27+05:30 run 0625/810 equal b9 fastapi login 75% 19
+login rate=19 reqs=3421 p99=72.73ms dropped=0 vus_max=50/50
+2026-12-10T17:33:05+05:30 run 0626/810 equal b9 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.76ms dropped=0 vus_max=1500/1500
+2026-12-10T17:37:43+05:30 run 0627/810 equal b9 nestjs health 25% 1750
+health rate=1750 reqs=315002 p99=0.40ms dropped=0 vus_max=1500/1500
+2026-12-10T17:42:20+05:30 run 0628/810 equal b9 fastapi health 75% 5250
+health rate=5250 reqs=945003 p99=0.90ms dropped=0 vus_max=1500/1500
+2026-12-10T17:46:58+05:30 run 0629/810 equal b9 express list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.98ms dropped=0 vus_max=1200/1200
+2026-12-10T17:51:36+05:30 run 0630/810 equal b9 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=1.11ms dropped=0 vus_max=1250/1250
+2026-12-10T17:56:14+05:30 run 0631/810 equal b9 nestjs me 50% 1000
+me rate=1000 reqs=180003 p99=1.03ms dropped=0 vus_max=1000/1000
+2026-12-10T18:00:51+05:30 run 0632/810 equal b9 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=50.46ms dropped=0 vus_max=1500/1500
+2026-12-10T18:05:29+05:30 run 0633/810 equal b9 fastapi login 25% 6
+login rate=6 reqs=1082 p99=68.59ms dropped=0 vus_max=50/50
+2026-12-10T18:10:07+05:30 run 0634/810 equal b9 express health 50% 3500
+health rate=3500 reqs=630004 p99=0.80ms dropped=0 vus_max=1500/1500
+2026-12-10T18:14:44+05:30 run 0635/810 equal b9 express health 75% 5250
+health rate=5250 reqs=944997 p99=0.51ms dropped=0 vus_max=1500/1500
+2026-12-10T18:19:22+05:30 run 0636/810 equal b9 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225001 p99=0.74ms dropped=0 vus_max=1250/1250
+2026-12-10T18:23:59+05:30 run 0637/810 equal b9 express me 25% 500
+me rate=500 reqs=90003 p99=0.90ms dropped=0 vus_max=500/500
+2026-12-10T18:28:37+05:30 run 0638/810 equal b9 fastapi me 75% 1500
+me rate=1500 reqs=270002 p99=2.05ms dropped=0 vus_max=1500/1500
+2026-12-10T18:33:15+05:30 run 0639/810 equal b9 fastapi list_users 50% 800
+list_users rate=800 reqs=144001 p99=2.48ms dropped=0 vus_max=800/800
+2026-12-10T18:37:52+05:30 run 0640/810 equal b9 express login 50% 12
+login rate=12 reqs=2161 p99=61.30ms dropped=0 vus_max=50/50
+2026-12-10T18:42:30+05:30 run 0641/810 equal b9 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270001 p99=9.25ms dropped=0 vus_max=1500/1500
+2026-12-10T18:47:08+05:30 run 0642/810 equal b9 fastapi health 100% 7000
+health rate=7000 reqs=1257765 p99=361.50ms dropped=2238 vus_max=1500/1500
+2026-12-10T18:51:47+05:30 run 0643/810 equal b9 express me 100% 2000
+me rate=2000 reqs=360003 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-10T18:56:24+05:30 run 0644/810 equal b9 nestjs login 25% 6
+login rate=6 reqs=1082 p99=61.54ms dropped=0 vus_max=50/50
+2026-12-10T19:01:01+05:30 run 0645/810 equal b9 express health 100% 7000
+health rate=7000 reqs=1260003 p99=10.36ms dropped=0 vus_max=1500/1500
+2026-12-10T19:05:39+05:30 run 0646/810 equal b9 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.82ms dropped=0 vus_max=1250/1250
+2026-12-10T19:10:16+05:30 run 0647/810 equal b9 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180001 p99=2.09ms dropped=0 vus_max=1000/1000
+2026-12-10T19:14:54+05:30 run 0648/810 equal b9 nestjs me 100% 2000
+me rate=2000 reqs=360003 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-10T19:19:32+05:30 run 0649/810 equal b10 express health 25% 1750
+health rate=1750 reqs=315003 p99=0.36ms dropped=0 vus_max=1500/1500
+2026-12-10T19:24:10+05:30 run 0650/810 equal b10 express user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=0.72ms dropped=0 vus_max=625/625
+2026-12-10T19:28:47+05:30 run 0651/810 equal b10 fastapi health 25% 1750
+health rate=1750 reqs=315002 p99=0.99ms dropped=0 vus_max=1500/1500
+2026-12-10T19:33:25+05:30 run 0652/810 equal b10 fastapi list_users 25% 400
+list_users rate=400 reqs=72002 p99=2.08ms dropped=0 vus_max=400/400
+2026-12-10T19:38:03+05:30 run 0653/810 equal b10 fastapi list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=4.17ms dropped=0 vus_max=1200/1200
+2026-12-10T19:42:42+05:30 run 0654/810 equal b10 fastapi me 75% 1500
+me rate=1500 reqs=270003 p99=2.19ms dropped=0 vus_max=1500/1500
+2026-12-10T19:47:20+05:30 run 0655/810 equal b10 nestjs login 75% 19
+login rate=19 reqs=3422 p99=65.79ms dropped=0 vus_max=50/50
+2026-12-10T19:51:57+05:30 run 0656/810 equal b10 fastapi login 25% 6
+login rate=6 reqs=1081 p99=68.63ms dropped=0 vus_max=50/50
+2026-12-10T19:56:36+05:30 run 0657/810 equal b10 fastapi login 50% 12
+login rate=12 reqs=2162 p99=68.65ms dropped=0 vus_max=50/50
+2026-12-10T20:01:14+05:30 run 0658/810 equal b10 express health 100% 7000
+health rate=7000 reqs=1260003 p99=11.77ms dropped=0 vus_max=1500/1500
+2026-12-10T20:05:51+05:30 run 0659/810 equal b10 express login 75% 19
+login rate=19 reqs=3422 p99=66.16ms dropped=0 vus_max=50/50
+2026-12-10T20:10:29+05:30 run 0660/810 equal b10 fastapi me 25% 500
+me rate=500 reqs=90003 p99=1.43ms dropped=0 vus_max=500/500
+2026-12-10T20:15:07+05:30 run 0661/810 equal b10 nestjs me 25% 500
+me rate=500 reqs=90003 p99=0.93ms dropped=0 vus_max=500/500
+2026-12-10T20:19:44+05:30 run 0662/810 equal b10 nestjs user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.84ms dropped=0 vus_max=1250/1250
+2026-12-10T20:24:22+05:30 run 0663/810 equal b10 nestjs list_users 100% 1600
+list_users rate=1600 reqs=288002 p99=2.78ms dropped=0 vus_max=1500/1500
+2026-12-10T20:29:00+05:30 run 0664/810 equal b10 fastapi create_user 25% 500
+create_user rate=500 reqs=90001 p99=2.03ms dropped=0 vus_max=500/500
+2026-12-10T20:33:37+05:30 run 0665/810 equal b10 nestjs list_users 75% 1200
+list_users rate=1200 reqs=216001 p99=2.01ms dropped=0 vus_max=1200/1200
+2026-12-10T20:38:15+05:30 run 0666/810 equal b10 express login 25% 6
+login rate=6 reqs=1081 p99=61.75ms dropped=0 vus_max=50/50
+2026-12-10T20:42:53+05:30 run 0667/810 equal b10 fastapi health 50% 3500
+health rate=3500 reqs=630003 p99=0.79ms dropped=0 vus_max=1500/1500
+2026-12-10T20:47:31+05:30 run 0668/810 equal b10 express list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.45ms dropped=0 vus_max=400/400
+2026-12-10T20:52:08+05:30 run 0669/810 equal b10 fastapi health 100% 7000
+health rate=7000 reqs=1256084 p99=360.34ms dropped=4127 vus_max=1500/1500
+2026-12-10T20:56:47+05:30 run 0670/810 equal b10 nestjs create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.81ms dropped=0 vus_max=500/500
+2026-12-10T21:01:25+05:30 run 0671/810 equal b10 fastapi list_users 50% 800
+list_users rate=800 reqs=144002 p99=2.44ms dropped=0 vus_max=800/800
+2026-12-10T21:06:03+05:30 run 0672/810 equal b10 express create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.07ms dropped=0 vus_max=1000/1000
+2026-12-10T21:10:40+05:30 run 0673/810 equal b10 nestjs user_by_id 25% 625
+user_by_id rate=625 reqs=112501 p99=0.75ms dropped=0 vus_max=625/625
+2026-12-10T21:15:19+05:30 run 0674/810 equal b10 nestjs login 100% 25
+login rate=25 reqs=4501 p99=71.41ms dropped=0 vus_max=50/50
+2026-12-10T21:19:57+05:30 run 0675/810 equal b10 express user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.63ms dropped=0 vus_max=1500/1500
+2026-12-10T21:24:35+05:30 run 0676/810 equal b10 nestjs create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=5.32ms dropped=0 vus_max=1500/1500
+2026-12-10T21:29:12+05:30 run 0677/810 equal b10 nestjs health 75% 5250
+health rate=5250 reqs=945005 p99=0.66ms dropped=0 vus_max=1500/1500
+2026-12-10T21:33:52+05:30 run 0678/810 equal b10 express list_users 100% 1600
+list_users rate=1600 reqs=288003 p99=2.73ms dropped=0 vus_max=1500/1500
+2026-12-10T21:38:29+05:30 run 0679/810 equal b10 express login 100% 25
+login rate=25 reqs=4501 p99=70.87ms dropped=0 vus_max=50/50
+2026-12-10T21:43:07+05:30 run 0680/810 equal b10 fastapi create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=2.93ms dropped=0 vus_max=1000/1000
+2026-12-10T21:47:45+05:30 run 0681/810 equal b10 nestjs list_users 50% 800
+list_users rate=800 reqs=144002 p99=1.30ms dropped=0 vus_max=800/800
+2026-12-10T21:52:22+05:30 run 0682/810 equal b10 fastapi user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=40.22ms dropped=0 vus_max=1500/1500
+2026-12-10T21:57:00+05:30 run 0683/810 equal b10 fastapi login 100% 25
+login rate=25 reqs=4502 p99=73.93ms dropped=0 vus_max=50/50
+2026-12-10T22:01:38+05:30 run 0684/810 equal b10 express me 50% 1000
+me rate=1000 reqs=180002 p99=0.96ms dropped=0 vus_max=1000/1000
+2026-12-10T22:06:16+05:30 run 0685/810 equal b10 nestjs create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=7.56ms dropped=0 vus_max=1500/1500
+2026-12-10T22:10:54+05:30 run 0686/810 equal b10 express create_user 100% 2000
+create_user rate=2000 reqs=360002 p99=11.41ms dropped=0 vus_max=1500/1500
+2026-12-10T22:15:35+05:30 run 0687/810 equal b10 express me 100% 2000
+me rate=2000 reqs=360003 p99=0.92ms dropped=0 vus_max=1500/1500
+2026-12-10T22:20:15+05:30 run 0688/810 equal b10 express me 75% 1500
+me rate=1500 reqs=270003 p99=0.92ms dropped=0 vus_max=1500/1500
+2026-12-10T22:24:52+05:30 run 0689/810 equal b10 nestjs user_by_id 75% 1875
+user_by_id rate=1875 reqs=337500 p99=0.75ms dropped=0 vus_max=1500/1500
+2026-12-10T22:29:30+05:30 run 0690/810 equal b10 nestjs login 25% 6
+login rate=6 reqs=1081 p99=61.44ms dropped=0 vus_max=50/50
+2026-12-10T22:34:08+05:30 run 0691/810 equal b10 express list_users 75% 1200
+list_users rate=1200 reqs=216002 p99=1.96ms dropped=0 vus_max=1200/1200
+2026-12-10T22:38:45+05:30 run 0692/810 equal b10 fastapi user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=1.64ms dropped=0 vus_max=1500/1500
+2026-12-10T22:43:23+05:30 run 0693/810 equal b10 nestjs list_users 25% 400
+list_users rate=400 reqs=72002 p99=1.47ms dropped=0 vus_max=400/400
+2026-12-10T22:48:01+05:30 run 0694/810 equal b10 nestjs create_user 50% 1000
+create_user rate=1000 reqs=180002 p99=3.65ms dropped=0 vus_max=1000/1000
+2026-12-10T22:52:39+05:30 run 0695/810 equal b10 express create_user 25% 500
+create_user rate=500 reqs=90002 p99=1.79ms dropped=0 vus_max=500/500
+2026-12-10T22:57:16+05:30 run 0696/810 equal b10 express health 75% 5250
+health rate=5250 reqs=945003 p99=0.54ms dropped=0 vus_max=1500/1500
+2026-12-10T23:01:54+05:30 run 0697/810 equal b10 express login 50% 12
+login rate=12 reqs=2162 p99=61.15ms dropped=0 vus_max=50/50
+2026-12-10T23:06:31+05:30 run 0698/810 equal b10 fastapi list_users 100% 1600
+list_users rate=1600 reqs=288003 p99=9.66ms dropped=0 vus_max=1500/1500
+2026-12-10T23:11:09+05:30 run 0699/810 equal b10 nestjs health 50% 3500
+health rate=3500 reqs=630003 p99=0.61ms dropped=0 vus_max=1500/1500
+2026-12-10T23:15:47+05:30 run 0700/810 equal b10 nestjs me 50% 1000
+me rate=1000 reqs=180003 p99=1.03ms dropped=0 vus_max=1000/1000
+2026-12-10T23:20:25+05:30 run 0701/810 equal b10 nestjs user_by_id 100% 2500
+user_by_id rate=2500 reqs=450002 p99=0.70ms dropped=0 vus_max=1500/1500
+2026-12-10T23:25:02+05:30 run 0702/810 equal b10 fastapi health 75% 5250
+health rate=5250 reqs=945002 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-10T23:29:40+05:30 run 0703/810 equal b10 fastapi me 100% 2000
+me rate=2000 reqs=359782 p99=2107.12ms dropped=221 vus_max=1500/1500
+2026-12-10T23:34:18+05:30 run 0704/810 equal b10 express user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=0.73ms dropped=0 vus_max=1250/1250
+2026-12-10T23:38:56+05:30 run 0705/810 equal b10 express health 50% 3500
+health rate=3500 reqs=630005 p99=0.81ms dropped=0 vus_max=1500/1500
+2026-12-10T23:43:33+05:30 run 0706/810 equal b10 fastapi me 50% 1000
+me rate=1000 reqs=180003 p99=1.60ms dropped=0 vus_max=1000/1000
+2026-12-10T23:48:12+05:30 run 0707/810 equal b10 express me 25% 500
+me rate=500 reqs=90003 p99=0.91ms dropped=0 vus_max=500/500
+2026-12-10T23:52:49+05:30 run 0708/810 equal b10 fastapi create_user 100% 2000
+create_user rate=2000 reqs=357366 p99=2254.15ms dropped=2634 vus_max=1500/1500
+2026-12-10T23:57:28+05:30 run 0709/810 equal b10 fastapi user_by_id 25% 625
+user_by_id rate=625 reqs=112502 p99=1.05ms dropped=0 vus_max=625/625
+2026-12-11T00:02:08+05:30 run 0710/810 equal b10 express create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=5.81ms dropped=0 vus_max=1500/1500
+2026-12-11T00:06:46+05:30 run 0711/810 equal b10 fastapi user_by_id 50% 1250
+user_by_id rate=1250 reqs=225002 p99=1.11ms dropped=0 vus_max=1250/1250
+2026-12-11T00:11:25+05:30 run 0712/810 equal b10 nestjs login 50% 12
+login rate=12 reqs=2162 p99=60.87ms dropped=0 vus_max=50/50
+2026-12-11T00:16:02+05:30 run 0713/810 equal b10 nestjs me 100% 2000
+me rate=2000 reqs=360003 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-11T00:20:40+05:30 run 0714/810 equal b10 nestjs health 100% 7000
+health rate=7000 reqs=1260003 p99=10.88ms dropped=0 vus_max=1500/1500
+2026-12-11T00:25:18+05:30 run 0715/810 equal b10 nestjs health 25% 1750
+health rate=1750 reqs=315001 p99=0.41ms dropped=0 vus_max=1500/1500
+2026-12-11T00:29:55+05:30 run 0716/810 equal b10 fastapi create_user 75% 1500
+create_user rate=1500 reqs=270002 p99=15.31ms dropped=0 vus_max=1500/1500
+2026-12-11T00:34:34+05:30 run 0717/810 equal b10 express user_by_id 75% 1875
+user_by_id rate=1875 reqs=337502 p99=0.67ms dropped=0 vus_max=1500/1500
+2026-12-11T00:39:13+05:30 run 0718/810 equal b10 fastapi login 75% 19
+login rate=19 reqs=3421 p99=72.72ms dropped=0 vus_max=50/50
+2026-12-11T00:43:51+05:30 run 0719/810 equal b10 nestjs me 75% 1500
+me rate=1500 reqs=270004 p99=0.97ms dropped=0 vus_max=1500/1500
+2026-12-11T00:48:28+05:30 run 0720/810 equal b10 express list_users 50% 800
+list_users rate=800 reqs=144001 p99=1.25ms dropped=0 vus_max=800/800
+2026-12-11T00:53:06+05:30 run 0721/810 capacity b1 express health cap 14000
+health rate=14000 reqs=2515307 p99=88.47ms dropped=4715 vus_max=1500/1500
+2026-12-11T00:57:44+05:30 run 0722/810 capacity b1 fastapi login cap 25
+login rate=25 reqs=4502 p99=74.07ms dropped=0 vus_max=50/50
+2026-12-11T01:02:22+05:30 run 0723/810 capacity b1 express list_users cap 2000
+list_users rate=2000 reqs=360003 p99=4.57ms dropped=0 vus_max=1500/1500
+2026-12-11T01:07:00+05:30 run 0724/810 capacity b1 fastapi user_by_id cap 2500
+user_by_id rate=2500 reqs=450002 p99=59.29ms dropped=0 vus_max=1500/1500
+2026-12-11T01:11:38+05:30 run 0725/810 capacity b1 express user_by_id cap 10000
+user_by_id rate=10000 reqs=1543685 p99=223.46ms dropped=256317 vus_max=1500/1500
+2026-12-11T01:16:16+05:30 run 0726/810 capacity b1 nestjs me cap 5000
+me rate=5000 reqs=871732 p99=352.83ms dropped=28271 vus_max=1500/1500
+2026-12-11T01:20:54+05:30 run 0727/810 capacity b1 nestjs list_users cap 2000
+list_users rate=2000 reqs=360002 p99=4.36ms dropped=0 vus_max=1500/1500
+2026-12-11T01:25:31+05:30 run 0728/810 capacity b1 nestjs health cap 14000
+health rate=14000 reqs=2518510 p99=88.45ms dropped=1512 vus_max=1500/1500
+2026-12-11T01:30:10+05:30 run 0729/810 capacity b1 express create_user cap 4000
+create_user rate=4000 reqs=716545 p99=428.42ms dropped=3457 vus_max=1500/1500
+2026-12-11T01:34:48+05:30 run 0730/810 capacity b1 express me cap 6000
+me rate=6000 reqs=983565 p99=324.79ms dropped=96442 vus_max=1500/1500
+2026-12-11T01:39:27+05:30 run 0731/810 capacity b1 fastapi create_user cap 2000
+create_user rate=2000 reqs=357539 p99=3041.01ms dropped=2462 vus_max=1500/1500
+2026-12-11T01:44:06+05:30 run 0732/810 capacity b1 express login cap 25
+login rate=25 reqs=4502 p99=71.55ms dropped=0 vus_max=50/50
+2026-12-11T01:48:44+05:30 run 0733/810 capacity b1 fastapi health cap 7000
+health rate=7000 reqs=1258812 p99=352.27ms dropped=1191 vus_max=1500/1500
+2026-12-11T01:53:23+05:30 run 0734/810 capacity b1 nestjs create_user cap 4800
+create_user rate=4800 reqs=856975 p99=392.11ms dropped=7028 vus_max=1500/1500
+2026-12-11T01:58:02+05:30 run 0735/810 capacity b1 fastapi me cap 2000
+me rate=2000 reqs=357975 p99=4952.71ms dropped=2027 vus_max=1500/1500
+2026-12-11T02:02:41+05:30 run 0736/810 capacity b1 fastapi list_users cap 1600
+list_users rate=1600 reqs=288001 p99=13.57ms dropped=0 vus_max=1500/1500
+2026-12-11T02:07:19+05:30 run 0737/810 capacity b1 nestjs login cap 25
+login rate=25 reqs=4502 p99=71.03ms dropped=0 vus_max=50/50
+2026-12-11T02:11:57+05:30 run 0738/810 capacity b1 nestjs user_by_id cap 8000
+user_by_id rate=8000 reqs=1432317 p99=221.13ms dropped=7685 vus_max=1500/1500
+2026-12-11T02:16:35+05:30 run 0739/810 capacity b2 nestjs user_by_id cap 8000
+user_by_id rate=8000 reqs=1313573 p99=263.40ms dropped=126474 vus_max=1500/1500
+2026-12-11T02:21:14+05:30 run 0740/810 capacity b2 fastapi user_by_id cap 2500
+user_by_id rate=2500 reqs=450002 p99=572.64ms dropped=0 vus_max=1500/1500
+2026-12-11T02:25:52+05:30 run 0741/810 capacity b2 express user_by_id cap 10000
+user_by_id rate=10000 reqs=1537355 p99=224.49ms dropped=262646 vus_max=1500/1500
+2026-12-11T02:30:30+05:30 run 0742/810 capacity b2 fastapi login cap 25
+login rate=25 reqs=4501 p99=74.36ms dropped=0 vus_max=50/50
+2026-12-11T02:35:08+05:30 run 0743/810 capacity b2 fastapi me cap 2000
+me rate=2000 reqs=359336 p99=2685.33ms dropped=668 vus_max=1500/1500
+2026-12-11T02:39:46+05:30 run 0744/810 capacity b2 express list_users cap 2000
+list_users rate=2000 reqs=360001 p99=5.54ms dropped=0 vus_max=1500/1500
+2026-12-11T02:44:23+05:30 run 0745/810 capacity b2 express me cap 6000
+me rate=6000 reqs=985929 p99=323.60ms dropped=94077 vus_max=1500/1500
+2026-12-11T02:49:02+05:30 run 0746/810 capacity b2 nestjs list_users cap 2000
+list_users rate=2000 reqs=360002 p99=5.25ms dropped=0 vus_max=1500/1500
+2026-12-11T02:53:40+05:30 run 0747/810 capacity b2 fastapi health cap 7000
+health rate=7000 reqs=1257217 p99=363.54ms dropped=2784 vus_max=1500/1500
+2026-12-11T02:58:19+05:30 run 0748/810 capacity b2 fastapi create_user cap 2000
+create_user rate=2000 reqs=357945 p99=2087.33ms dropped=2059 vus_max=1500/1500
+2026-12-11T03:02:57+05:30 run 0749/810 capacity b2 nestjs me cap 5000
+me rate=5000 reqs=885382 p99=358.59ms dropped=14621 vus_max=1500/1500
+2026-12-11T03:07:37+05:30 run 0750/810 capacity b2 fastapi list_users cap 1600
+list_users rate=1600 reqs=288002 p99=11.19ms dropped=0 vus_max=1500/1500
+2026-12-11T03:12:15+05:30 run 0751/810 capacity b2 nestjs login cap 25
+login rate=25 reqs=4501 p99=70.91ms dropped=0 vus_max=50/50
+2026-12-11T03:16:53+05:30 run 0752/810 capacity b2 nestjs health cap 14000
+health rate=14000 reqs=2518392 p99=91.17ms dropped=1630 vus_max=1500/1500
+2026-12-11T03:21:31+05:30 run 0753/810 capacity b2 nestjs create_user cap 4800
+create_user rate=4800 reqs=859151 p99=376.75ms dropped=4852 vus_max=1500/1500
+2026-12-11T03:26:09+05:30 run 0754/810 capacity b2 express login cap 25
+login rate=25 reqs=4501 p99=71.35ms dropped=0 vus_max=50/50
+2026-12-11T03:30:47+05:30 run 0755/810 capacity b2 express health cap 14000
+health rate=14000 reqs=2518739 p99=87.76ms dropped=1283 vus_max=1500/1500
+2026-12-11T03:35:25+05:30 run 0756/810 capacity b2 express create_user cap 4000
+create_user rate=4000 reqs=719157 p99=302.18ms dropped=845 vus_max=1500/1500
+2026-12-11T03:40:01+05:30 run 0757/810 capacity b3 fastapi health cap 7000
+health rate=7000 reqs=1259734 p99=347.20ms dropped=269 vus_max=1500/1500
+2026-12-11T03:44:44+05:30 run 0758/810 capacity b3 express user_by_id cap 10000
+user_by_id rate=10000 reqs=1547307 p99=223.06ms dropped=252697 vus_max=1500/1500
+2026-12-11T03:49:21+05:30 run 0759/810 capacity b3 nestjs list_users cap 2000
+list_users rate=2000 reqs=360002 p99=4.79ms dropped=0 vus_max=1500/1500
+2026-12-11T03:53:58+05:30 run 0760/810 capacity b3 nestjs create_user cap 4800
+create_user rate=4800 reqs=790885 p99=1148.24ms dropped=73118 vus_max=1500/1500
+2026-12-11T03:58:35+05:30 run 0761/810 capacity b3 fastapi me cap 2000
+me rate=2000 reqs=359087 p99=3297.02ms dropped=917 vus_max=1500/1500
+2026-12-11T04:03:13+05:30 run 0762/810 capacity b3 express me cap 6000
+me rate=6000 reqs=993031 p99=320.75ms dropped=86976 vus_max=1500/1500
+2026-12-11T04:07:51+05:30 run 0763/810 capacity b3 fastapi login cap 25
+login rate=25 reqs=4502 p99=74.15ms dropped=0 vus_max=50/50
+2026-12-11T04:12:28+05:30 run 0764/810 capacity b3 fastapi user_by_id cap 2500
+user_by_id rate=2500 reqs=450001 p99=601.63ms dropped=0 vus_max=1500/1500
+2026-12-11T04:17:05+05:30 run 0765/810 capacity b3 express login cap 25
+login rate=25 reqs=4502 p99=71.31ms dropped=0 vus_max=50/50
+2026-12-11T04:21:42+05:30 run 0766/810 capacity b3 nestjs login cap 25
+login rate=25 reqs=4501 p99=70.88ms dropped=0 vus_max=50/50
+2026-12-11T04:26:19+05:30 run 0767/810 capacity b3 fastapi list_users cap 1600
+list_users rate=1600 reqs=288003 p99=12.29ms dropped=0 vus_max=1500/1500
+2026-12-11T04:30:56+05:30 run 0768/810 capacity b3 fastapi create_user cap 2000
+create_user rate=2000 reqs=357125 p99=3388.61ms dropped=2878 vus_max=1500/1500
+2026-12-11T04:35:33+05:30 run 0769/810 capacity b3 express health cap 14000
+health rate=14000 reqs=2517806 p99=89.63ms dropped=2216 vus_max=1500/1500
+2026-12-11T04:40:11+05:30 run 0770/810 capacity b3 express create_user cap 4000
+create_user rate=4000 reqs=717627 p99=395.15ms dropped=2373 vus_max=1500/1500
+2026-12-11T04:44:48+05:30 run 0771/810 capacity b3 nestjs user_by_id cap 8000
+user_by_id rate=8000 reqs=1410474 p99=244.87ms dropped=29528 vus_max=1500/1500
+2026-12-11T04:49:26+05:30 run 0772/810 capacity b3 express list_users cap 2000
+list_users rate=2000 reqs=360001 p99=4.43ms dropped=0 vus_max=1500/1500
+2026-12-11T04:54:02+05:30 run 0773/810 capacity b3 nestjs me cap 5000
+me rate=5000 reqs=879153 p99=375.65ms dropped=20850 vus_max=1500/1500
+2026-12-11T04:58:39+05:30 run 0774/810 capacity b3 nestjs health cap 14000
+health rate=14000 reqs=2518139 p99=90.10ms dropped=1883 vus_max=1500/1500
+2026-12-11T05:03:17+05:30 run 0775/810 capacity b4 express health cap 14000
+health rate=14000 reqs=2519234 p99=89.39ms dropped=788 vus_max=1500/1500
+2026-12-11T05:07:54+05:30 run 0776/810 capacity b4 nestjs login cap 25
+login rate=25 reqs=4501 p99=71.36ms dropped=0 vus_max=50/50
+2026-12-11T05:12:31+05:30 run 0777/810 capacity b4 express list_users cap 2000
+list_users rate=2000 reqs=360003 p99=6.23ms dropped=0 vus_max=1500/1500
+2026-12-11T05:17:08+05:30 run 0778/810 capacity b4 express login cap 25
+login rate=25 reqs=4502 p99=70.07ms dropped=0 vus_max=50/50
+2026-12-11T05:21:44+05:30 run 0779/810 capacity b4 express me cap 6000
+me rate=6000 reqs=992870 p99=347.07ms dropped=87137 vus_max=1500/1500
+2026-12-11T05:26:22+05:30 run 0780/810 capacity b4 nestjs health cap 14000
+health rate=14000 reqs=2518591 p99=89.14ms dropped=1431 vus_max=1500/1500
+2026-12-11T05:30:59+05:30 run 0781/810 capacity b4 express create_user cap 4000
+create_user rate=4000 reqs=716809 p99=437.08ms dropped=3193 vus_max=1500/1500
+2026-12-11T05:35:36+05:30 run 0782/810 capacity b4 fastapi login cap 25
+login rate=25 reqs=4502 p99=74.01ms dropped=0 vus_max=50/50
+2026-12-11T05:40:14+05:30 run 0783/810 capacity b4 express user_by_id cap 10000
+user_by_id rate=10000 reqs=1550788 p99=222.84ms dropped=249214 vus_max=1500/1500
+2026-12-11T05:44:52+05:30 run 0784/810 capacity b4 fastapi user_by_id cap 2500
+user_by_id rate=2500 reqs=449898 p99=997.93ms dropped=103 vus_max=1500/1500
+2026-12-11T05:49:29+05:30 run 0785/810 capacity b4 fastapi list_users cap 1600
+list_users rate=1600 reqs=288001 p99=11.37ms dropped=0 vus_max=1500/1500
+2026-12-11T05:54:06+05:30 run 0786/810 capacity b4 nestjs list_users cap 2000
+list_users rate=2000 reqs=360002 p99=4.49ms dropped=0 vus_max=1500/1500
+2026-12-11T05:58:43+05:30 run 0787/810 capacity b4 nestjs user_by_id cap 8000
+user_by_id rate=8000 reqs=1346507 p99=268.94ms dropped=93496 vus_max=1500/1500
+2026-12-11T06:03:21+05:30 run 0788/810 capacity b4 fastapi me cap 2000
+me rate=2000 reqs=357810 p99=4212.98ms dropped=2193 vus_max=1500/1500
+2026-12-11T06:07:58+05:30 run 0789/810 capacity b4 nestjs me cap 5000
+me rate=5000 reqs=875152 p99=348.70ms dropped=24851 vus_max=1500/1500
+2026-12-11T06:12:36+05:30 run 0790/810 capacity b4 fastapi create_user cap 2000
+create_user rate=2000 reqs=359385 p99=1262.89ms dropped=617 vus_max=1500/1500
+2026-12-11T06:17:13+05:30 run 0791/810 capacity b4 nestjs create_user cap 4800
+create_user rate=4800 reqs=861037 p99=358.26ms dropped=2966 vus_max=1500/1500
+2026-12-11T06:21:51+05:30 run 0792/810 capacity b4 fastapi health cap 7000
+health rate=7000 reqs=1257989 p99=369.26ms dropped=2014 vus_max=1500/1500
+2026-12-11T06:26:33+05:30 run 0793/810 capacity b5 express user_by_id cap 10000
+user_by_id rate=10000 reqs=1548283 p99=224.67ms dropped=251719 vus_max=1500/1500
+2026-12-11T06:31:11+05:30 run 0794/810 capacity b5 fastapi me cap 2000
+me rate=2000 reqs=357636 p99=4817.85ms dropped=2368 vus_max=1500/1500
+2026-12-11T06:35:48+05:30 run 0795/810 capacity b5 fastapi user_by_id cap 2500
+user_by_id rate=2500 reqs=450001 p99=60.76ms dropped=0 vus_max=1500/1500
+2026-12-11T06:40:24+05:30 run 0796/810 capacity b5 nestjs login cap 25
+login rate=25 reqs=4502 p99=71.30ms dropped=0 vus_max=50/50
+2026-12-11T06:45:01+05:30 run 0797/810 capacity b5 nestjs create_user cap 4800
+create_user rate=4800 reqs=743921 p99=1344.74ms dropped=120082 vus_max=1500/1500
+2026-12-11T06:49:38+05:30 run 0798/810 capacity b5 fastapi health cap 7000
+health rate=7000 reqs=1258858 p99=352.05ms dropped=1145 vus_max=1500/1500
+2026-12-11T06:54:17+05:30 run 0799/810 capacity b5 nestjs me cap 5000
+me rate=5000 reqs=874593 p99=355.35ms dropped=25413 vus_max=1500/1500
+2026-12-11T06:58:53+05:30 run 0800/810 capacity b5 express me cap 6000
+me rate=6000 reqs=990870 p99=324.64ms dropped=89137 vus_max=1500/1500
+2026-12-11T07:03:31+05:30 run 0801/810 capacity b5 nestjs user_by_id cap 8000
+user_by_id rate=8000 reqs=1427817 p99=239.44ms dropped=12185 vus_max=1500/1500
+2026-12-11T07:08:09+05:30 run 0802/810 capacity b5 express create_user cap 4000
+create_user rate=4000 reqs=716978 p99=413.25ms dropped=3024 vus_max=1500/1500
+2026-12-11T07:12:46+05:30 run 0803/810 capacity b5 nestjs health cap 14000
+health rate=14000 reqs=2517894 p99=89.24ms dropped=2128 vus_max=1500/1500
+2026-12-11T07:17:24+05:30 run 0804/810 capacity b5 fastapi list_users cap 1600
+list_users rate=1600 reqs=288002 p99=12.49ms dropped=0 vus_max=1500/1500
+2026-12-11T07:22:01+05:30 run 0805/810 capacity b5 nestjs list_users cap 2000
+list_users rate=2000 reqs=360003 p99=5.01ms dropped=0 vus_max=1500/1500
+2026-12-11T07:26:38+05:30 run 0806/810 capacity b5 express list_users cap 2000
+list_users rate=2000 reqs=360001 p99=4.63ms dropped=0 vus_max=1500/1500
+2026-12-11T07:31:15+05:30 run 0807/810 capacity b5 fastapi login cap 25
+login rate=25 reqs=4502 p99=73.96ms dropped=0 vus_max=50/50
+2026-12-11T07:35:52+05:30 run 0808/810 capacity b5 express login cap 25
+login rate=25 reqs=4502 p99=70.65ms dropped=0 vus_max=50/50
+2026-12-11T07:40:29+05:30 run 0809/810 capacity b5 fastapi create_user cap 2000
+create_user rate=2000 reqs=326904 p99=3889.60ms dropped=33096 vus_max=1500/1500
+2026-12-11T07:45:07+05:30 run 0810/810 capacity b5 express health cap 14000
+health rate=14000 reqs=2518101 p99=89.10ms dropped=1921 vus_max=1500/1500
+2026-12-11T07:49:47+05:30 campaign end: 810/810 done

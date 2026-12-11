@@ -1,0 +1,1 @@
+create_user rate=500 reqs=30002 p99=3.12ms dropped=0 vus_max=500/500

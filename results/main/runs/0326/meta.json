@@ -1,0 +1,3 @@
+{"framework":"express","endpoint":"login","rate":6,"warm_s":60,"meas_s":180,
+ "start":"2026-12-09T18:24:44+05:30","end":"2026-12-09T18:29:01+05:30","cpu_temp_start":"41.0","cpu_temp_end":"37.0",
+ "api_ip":"172.18.0.3","git":"f903592","kernel":"7.0.0-48-generic"}

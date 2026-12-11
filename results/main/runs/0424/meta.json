@@ -1,0 +1,3 @@
+{"framework":"fastapi","endpoint":"me","rate":2000,"warm_s":60,"meas_s":180,
+ "start":"2026-12-10T01:58:02+05:30","end":"2026-12-10T02:02:19+05:30","cpu_temp_start":"42.0","cpu_temp_end":"44.0",
+ "api_ip":"172.18.0.3","git":"f903592","kernel":"7.0.0-48-generic"}

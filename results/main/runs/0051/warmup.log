@@ -1,0 +1,1 @@
+list_users rate=1200 reqs=72002 p99=6.21ms dropped=0 vus_max=1200/1200
