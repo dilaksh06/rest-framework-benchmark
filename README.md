@@ -2,7 +2,7 @@
 
 Replication package for the paper
 
-> D. Kamalathasan and S. Vijayanathan, "Framework Overhead in Practice: A Comparative Performance
+> D. Kamalathasan, "Framework Overhead in Practice: A Comparative Performance
 > Study of Express.js, NestJS and FastAPI REST APIs."
 
 Archived version: [doi:10.5281/zenodo.25079558](https://doi.org/10.5281/zenodo.25079558)
@@ -106,5 +106,5 @@ CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)).
 See [CITATION.cff](CITATION.cff), or cite the archived version
 doi:10.5281/zenodo.25079558.
 
-Contact: Dilakshan Kamalathasan and Senthooran Vijayanathan, Department of Information and Communication
+Contact: Dilakshan Kamalathasan, Department of Information and Communication
 Technology, University of Vavuniya, Sri Lanka - kamalathasandilakshan@gmail.com

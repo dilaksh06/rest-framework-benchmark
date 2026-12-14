@@ -11,7 +11,7 @@ link to the licence and indicate if changes were made.
 Licence summary: https://creativecommons.org/licenses/by/4.0/
 Full legal text:  https://creativecommons.org/licenses/by/4.0/legalcode
 
-Please cite: D. Kamalathasan and S. Vijayanathan, "Framework Overhead in Practice: A Comparative
+Please cite: D. Kamalathasan, "Framework Overhead in Practice: A Comparative
 Performance Study of Express.js, NestJS and FastAPI REST APIs" - replication
 package, Zenodo, doi:10.5281/zenodo.25079558.
 
