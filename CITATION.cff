@@ -7,6 +7,9 @@ authors:
     given-names: Dilakshan
     email: kamalathasandilakshan@gmail.com
     affiliation: "Department of Information and Communication Technology, University of Vavuniya, Sri Lanka"
+  - family-names: Vijayanathan
+    given-names: Senthooran
+    affiliation: "Department of Information and Communication Technology, University of Vavuniya, Sri Lanka"
 doi: 10.5281/zenodo.25079558
 repository-code: "https://github.com/dilaksh06/rest-framework-benchmark"
 license: MIT
