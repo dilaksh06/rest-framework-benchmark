@@ -242,32 +242,40 @@ def quality(df, out):
 
 
 # ---------------------------------------------------------------- figures
+STYLE = {"font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8, "xtick.labelsize": 7,
+         "ytick.labelsize": 7, "legend.fontsize": 8, "axes.spines.top": False,
+         "axes.spines.right": False, "pdf.fonttype": 42}
+
+
 def fig_throughput(eq, cap, out):
-    """Maximum sustained throughput: median achieved throughput of the 5 capacity runs.
-    '>=' marks configurations that delivered (almost) the whole offered rate, i.e. the
-    true capacity may be higher (the offered rate was the pilot's limit)."""
-    fig, axes = plt.subplots(1, 6, figsize=(12, 3.4))
-    for ax, ep in zip(axes, EPS):
-        for j, fw in enumerate(FWS):
-            c = cap[(cap.endpoint == ep) & (cap.framework == fw)]
-            med = c.throughput.median()
-            q1, q3 = np.percentile(c.throughput, [25, 75])
-            ax.bar(j, med, 0.7, color=FW_COLOR[fw], yerr=[[med - q1], [q3 - med]], capsize=3)
-            lower = med >= 0.99 * c.rate.iloc[0]
-            ax.text(j, med * 1.02, (">=" if lower else "") + f"{med:,.0f}", ha="center", va="bottom",
-                    fontsize=6.5, rotation=90)
-        ax.set_xticks(range(3))
-        ax.set_xticklabels([FW_LABEL[f] for f in FWS], fontsize=7, rotation=45)
-        ax.set_title(EP_LABEL[ep], fontsize=9)
-        ax.set_ylim(0, cap[cap.endpoint == ep].throughput.max() * 1.35)
-        ax.tick_params(axis="y", labelsize=7)
-    axes[0].set_ylabel("throughput (req/s)", fontsize=8)
-    fig.suptitle("Maximum sustained throughput (capacity experiment, median and IQR of 5 runs; "
-                 ">= : the whole offered rate was served, so the capacity may be higher)", fontsize=9)
-    fig.tight_layout()
-    for ext in ("png", "pdf"):
-        fig.savefig(f"{out}/fig1_throughput.{ext}", dpi=200)
-    plt.close(fig)
+    """Maximum sustained throughput: median achieved throughput of the 5 capacity runs, with IQR.
+    A label starting with the sign >= marks configurations that delivered (almost) the whole offered
+    rate, i.e. the true capacity may be higher (the offered rate was the pilot's limit)."""
+    with plt.rc_context(STYLE):
+        fig, axes = plt.subplots(2, 3, figsize=(7.2, 4.8))
+        for ax, ep in zip(axes.flat, EPS):
+            top = cap[cap.endpoint == ep].throughput.max()
+            for j, fw in enumerate(FWS):
+                c = cap[(cap.endpoint == ep) & (cap.framework == fw)]
+                med = c.throughput.median()
+                q1, q3 = np.percentile(c.throughput, [25, 75])
+                ax.bar(j, med, 0.65, color=FW_COLOR[fw], yerr=[[med - q1], [q3 - med]], capsize=2,
+                       error_kw=dict(linewidth=0.8))
+                lower = med >= 0.99 * c.rate.iloc[0]
+                ax.text(j, q3 + top * 0.03, ("\u2265" if lower else "") + f"{med:,.0f}", ha="center",
+                        va="bottom", fontsize=7)
+            ax.set_xticks(range(3))
+            ax.set_xticklabels([FW_LABEL[f] for f in FWS])
+            ax.tick_params(axis="x", length=0)
+            ax.set_title(EP_LABEL[ep], loc="left")
+            ax.set_ylim(0, top * 1.2)
+            ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _p: f"{v:,.0f}"))
+        for ax in axes[:, 0]:
+            ax.set_ylabel("Throughput (req/s)")
+        fig.tight_layout(h_pad=1.4, w_pad=1.0)
+        for ext in ("png", "pdf"):
+            fig.savefig(f"{out}/fig1_throughput.{ext}", dpi=300)
+        plt.close(fig)
 
 
 def _log_ms(v, _pos=None):
@@ -281,9 +289,7 @@ def fig_latency(eq, out):
     """p99 latency of every run: one box (median, quartiles, whiskers 1.5 IQR) per framework and
     load level, with the 10 runs as dots; log scale; dashed line = 250 ms objective."""
     from matplotlib.ticker import LogLocator, FuncFormatter, NullFormatter
-    plt.rcParams.update({"font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
-                         "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 8,
-                         "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42})
+    plt.rcParams.update(STYLE)
     fig, axes = plt.subplots(2, 3, figsize=(7.2, 5.4))
     rng = np.random.default_rng(1)
     for ax, ep in zip(axes.flat, EPS):
@@ -330,23 +336,29 @@ def fig_latency(eq, out):
 
 
 def fig_cpu(eq, out):
-    fig, ax = plt.subplots(figsize=(8, 3.6))
-    w = 0.27
-    x = np.arange(len(EPS))
-    for j, fw in enumerate(FWS):
-        g = eq[(eq.framework == fw) & (eq.level == "50%")]
-        med = [g[g.endpoint == ep].api_cpu_ms_per_req.median() for ep in EPS]
-        ax.bar(x + (j - 1) * w, med, w, color=FW_COLOR[fw], label=FW_LABEL[fw])
-    ax.set_xticks(x)
-    ax.set_xticklabels([EP_LABEL[e] for e in EPS], fontsize=8)
-    ax.set_yscale("log")
-    ax.set_ylabel("API CPU time per request (ms)", fontsize=8)
-    ax.set_title("CPU cost per request at the 50 % load level (median of 10 runs, log scale)", fontsize=9)
-    ax.legend(fontsize=7)
-    fig.tight_layout()
-    for ext in ("png", "pdf"):
-        fig.savefig(f"{out}/fig_cpu_per_request.{ext}", dpi=200)
-    plt.close(fig)
+    """CPU time per request at the 50 % level: median of 10 runs, log scale."""
+    with plt.rc_context(STYLE):
+        fig, ax = plt.subplots(figsize=(7.2, 3.0))
+        w = 0.27
+        x = np.arange(len(EPS))
+        for j, fw in enumerate(FWS):
+            g = eq[(eq.framework == fw) & (eq.level == "50%")]
+            med = [g[g.endpoint == ep].api_cpu_ms_per_req.median() for ep in EPS]
+            ax.bar(x + (j - 1) * w, med, w, color=FW_COLOR[fw], label=FW_LABEL[fw])
+        ax.set_xticks(x)
+        ax.set_xticklabels([EP_LABEL[e] for e in EPS])
+        ax.tick_params(axis="x", length=0)
+        ax.set_yscale("log")
+        from matplotlib.ticker import LogLocator, FuncFormatter, NullFormatter
+        ax.yaxis.set_major_locator(LogLocator(base=10, subs=(1.0, 2.0, 5.0)))
+        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _p: f"{v:g}"))
+        ax.yaxis.set_minor_formatter(NullFormatter())
+        ax.set_ylabel("API CPU time per request\n(ms, log scale)")
+        ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.14), ncol=3, frameon=False)
+        fig.tight_layout()
+        for ext in ("png", "pdf"):
+            fig.savefig(f"{out}/fig_cpu_per_request.{ext}", dpi=300)
+        plt.close(fig)
 
 
 # ---------------------------------------------------------------- main
