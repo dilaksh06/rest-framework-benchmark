@@ -32,7 +32,7 @@ from scipy.stats import mannwhitneyu
 
 FWS = ["express", "nestjs", "fastapi"]
 FW_LABEL = {"express": "Express.js", "nestjs": "NestJS", "fastapi": "FastAPI"}
-FW_COLOR = {"express": "#1f77b4", "nestjs": "#d62728", "fastapi": "#2ca02c"}
+FW_COLOR = {"express": "#0072B2", "nestjs": "#D55E00", "fastapi": "#009E73"}   # Okabe-Ito, colour-blind safe
 EPS = ["health", "user_by_id", "list_users", "create_user", "login", "me"]
 EP_LABEL = {"health": "GET /health", "user_by_id": "GET /users/:id", "list_users": "GET /users?page=",
             "create_user": "POST /users", "login": "POST /login", "me": "GET /me"}
@@ -270,35 +270,63 @@ def fig_throughput(eq, cap, out):
     plt.close(fig)
 
 
+def _log_ms(v, _pos=None):
+    """Tick label for a log axis in ms: 0.5, 1, 2, 10, 200, 1k, 2k ..."""
+    if v >= 1000:
+        return f"{v / 1000:g}k"
+    return f"{v:g}"
+
+
 def fig_latency(eq, out):
-    fig, axes = plt.subplots(2, 3, figsize=(11, 6.5))
+    """p99 latency of every run: one box (median, quartiles, whiskers 1.5 IQR) per framework and
+    load level, with the 10 runs as dots; log scale; dashed line = 250 ms objective."""
+    from matplotlib.ticker import LogLocator, FuncFormatter, NullFormatter
+    plt.rcParams.update({"font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
+                         "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 8,
+                         "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42})
+    fig, axes = plt.subplots(2, 3, figsize=(7.2, 5.4))
+    rng = np.random.default_rng(1)
     for ax, ep in zip(axes.flat, EPS):
-        data, pos, cols = [], [], []
         for i, lv in enumerate(LEVELS):
             for j, fw in enumerate(FWS):
-                g = eq[(eq.endpoint == ep) & (eq.level == lv) & (eq.framework == fw)]
-                data.append(g.p99.values)
-                pos.append(i * 4 + j)
-                cols.append(FW_COLOR[fw])
-        bp = ax.boxplot(data, positions=pos, widths=0.8, patch_artist=True, showfliers=True,
-                        flierprops=dict(markersize=2))
-        for patch, c in zip(bp["boxes"], cols):
-            patch.set_facecolor(c)
-            patch.set_alpha(0.6)
+                y = eq[(eq.endpoint == ep) & (eq.level == lv) & (eq.framework == fw)].p99.values
+                x = i * 4 + j
+                ax.boxplot([y], positions=[x], widths=0.75, patch_artist=True, showfliers=False,
+                           boxprops=dict(facecolor="white", edgecolor=FW_COLOR[fw], linewidth=1),
+                           whiskerprops=dict(color=FW_COLOR[fw], linewidth=0.8),
+                           capprops=dict(color=FW_COLOR[fw], linewidth=0.8),
+                           medianprops=dict(color="black", linewidth=1.4))
+                ax.scatter(x + rng.uniform(-0.22, 0.22, len(y)), y, s=5, color=FW_COLOR[fw],
+                           alpha=0.8, linewidths=0, zorder=3)
+            if i < 3:
+                ax.axvline(i * 4 + 3, color="#DDDDDD", linewidth=0.6, zorder=0)
+        ax.set_yscale("log")
+        lo, hi = ax.get_ylim()
+        ax.set_ylim(lo / 1.15, hi * 1.15)
+        if lo / 1.15 < SLO_MS < hi * 1.15:
+            ax.axhline(SLO_MS, color="#777777", linestyle="--", linewidth=0.8, zorder=1)
+        ax.yaxis.set_major_locator(LogLocator(base=10, subs=(1.0, 2.0, 5.0)))
+        ax.yaxis.set_major_formatter(FuncFormatter(_log_ms))
+        ax.yaxis.set_minor_formatter(NullFormatter())
         rates = [int(eq[(eq.endpoint == ep) & (eq.level == lv)].rate.iloc[0]) for lv in LEVELS]
         ax.set_xticks([i * 4 + 1 for i in range(4)])
-        ax.set_xticklabels([f"{lv}\n{r}/s" for lv, r in zip(LEVELS, rates)], fontsize=7)
-        ax.set_yscale("log")
-        ax.set_title(EP_LABEL[ep], fontsize=10)
-        ax.set_ylabel("p99 latency (ms)", fontsize=8)
-        ax.tick_params(axis="y", labelsize=7)
-    handles = [plt.Rectangle((0, 0), 1, 1, color=FW_COLOR[f], alpha=0.6) for f in FWS]
-    axes.flat[0].legend(handles, [FW_LABEL[f] for f in FWS], fontsize=7)
-    fig.suptitle("p99 latency per load level (10 runs per box, log scale)", fontsize=10)
-    fig.tight_layout()
+        ax.set_xticklabels([f"{lv}\n{r:,}/s" for lv, r in zip(LEVELS, rates)])
+        ax.tick_params(axis="x", length=0)
+        ax.set_xlim(-0.8, 14.8)
+        ax.set_title(EP_LABEL[ep], loc="left")
+    for ax in axes[:, 0]:
+        ax.set_ylabel("p99 latency (ms, log scale)")
+    handles = [plt.Line2D([], [], marker="s", linestyle="", markersize=7, markerfacecolor="white",
+                          markeredgecolor=FW_COLOR[f], label=FW_LABEL[f]) for f in FWS]
+    handles.append(plt.Line2D([], [], color="#777777", linestyle="--", linewidth=0.8,
+                              label="250 ms objective"))
+    fig.legend(handles=handles, loc="upper center", ncol=4, frameon=False, bbox_to_anchor=(0.5, 1.0))
+    fig.tight_layout(rect=(0, 0, 1, 0.95), h_pad=1.6, w_pad=1.0)
     for ext in ("png", "pdf"):
-        fig.savefig(f"{out}/fig2_latency.{ext}", dpi=200)
+        fig.savefig(f"{out}/fig2_latency.{ext}", dpi=300)
     plt.close(fig)
+    plt.rcParams.update(plt.rcParamsDefault)
+    matplotlib.use("Agg")
 
 
 def fig_cpu(eq, out):
